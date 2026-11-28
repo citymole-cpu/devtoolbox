@@ -1568,3 +1568,119 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   }
 }
 };
+
+export interface CountdownTranslation {
+  subtitle: string;
+  customDuration: string;
+  hours: string;
+  minutes: string;
+  seconds: string;
+  presetsLabel: string;
+  presetMinute: string;
+  start: string;
+  pause: string;
+  resume: string;
+  reset: string;
+  fullscreen: string;
+  exitFullscreen: string;
+  fullscreenHint: string;
+  elapsedProgress: string;
+  remaining: string;
+  timeUpTitle: string;
+  timeUpSubtitle: string;
+  dismissAlert: string;
+  restartTimer: string;
+  dismissAnyHint: string;
+  errInvalidNumber: string;
+  errHoursRange: string;
+  errMinutesRange: string;
+  errSecondsRange: string;
+  errZeroDuration: string;
+}
+
+export const countdownTranslations: Record<Language, CountdownTranslation> = {
+  'zh-CN': {
+    subtitle: '会议发言与活动倒计时',
+    customDuration: '自定义时长',
+    hours: '时 (0–23)',
+    minutes: '分 (0–59)',
+    seconds: '秒 (0–59)',
+    presetsLabel: '快捷预设',
+    presetMinute: '{n} 分钟',
+    start: '开始',
+    pause: '暂停',
+    resume: '继续',
+    reset: '重置',
+    fullscreen: '全屏显示',
+    exitFullscreen: '退出全屏',
+    fullscreenHint: '按 Esc 或点击按钮退出大屏模式',
+    elapsedProgress: '已过进度',
+    remaining: '剩余时间',
+    timeUpTitle: '时间到！',
+    timeUpSubtitle: '倒计时已归零，提示音已播放',
+    dismissAlert: '关闭提示',
+    restartTimer: '重新计时',
+    dismissAnyHint: '点击任意按钮或按 Esc 关闭',
+    errInvalidNumber: '请输入有效的非负整数',
+    errHoursRange: '小时须在 0–23 之间',
+    errMinutesRange: '分钟须在 0–59 之间',
+    errSecondsRange: '秒数须在 0–59 之间',
+    errZeroDuration: '倒计时总时长须大于 0 秒',
+  },
+  'en-US': {
+    subtitle: 'Meeting & Presentation Countdown',
+    customDuration: 'Custom Duration',
+    hours: 'Hours (0–23)',
+    minutes: 'Minutes (0–59)',
+    seconds: 'Seconds (0–59)',
+    presetsLabel: 'Quick Presets',
+    presetMinute: '{n} min',
+    start: 'Start',
+    pause: 'Pause',
+    resume: 'Resume',
+    reset: 'Reset',
+    fullscreen: 'Fullscreen',
+    exitFullscreen: 'Exit Fullscreen',
+    fullscreenHint: 'Press Esc or click button to exit fullscreen',
+    elapsedProgress: 'Elapsed',
+    remaining: 'Remaining',
+    timeUpTitle: "Time's Up!",
+    timeUpSubtitle: 'Countdown reached zero with 3 alert beeps',
+    dismissAlert: 'Dismiss',
+    restartTimer: 'Restart',
+    dismissAnyHint: 'Click any button or press Esc to dismiss',
+    errInvalidNumber: 'Please enter valid non-negative integers',
+    errHoursRange: 'Hours must be between 0 and 23',
+    errMinutesRange: 'Minutes must be between 0 and 59',
+    errSecondsRange: 'Seconds must be between 0 and 59',
+    errZeroDuration: 'Total duration must be greater than 0 seconds',
+  },
+  'ja-JP': {
+    subtitle: '会議・プレゼン用カウントダウン',
+    customDuration: 'カスタム時間',
+    hours: '時間 (0–23)',
+    minutes: '分 (0–59)',
+    seconds: '秒 (0–59)',
+    presetsLabel: 'クイック設定',
+    presetMinute: '{n} 分',
+    start: '開始',
+    pause: '一時停止',
+    resume: '再開',
+    reset: 'リセット',
+    fullscreen: '全画面表示',
+    exitFullscreen: '全画面を終了',
+    fullscreenHint: 'Esc キーまたはボタンで全画面を終了',
+    elapsedProgress: '経過',
+    remaining: '残り',
+    timeUpTitle: '時間です！',
+    timeUpSubtitle: 'カウントダウンが終了しました',
+    dismissAlert: '閉じる',
+    restartTimer: 'もう一度',
+    dismissAnyHint: 'いずれかのボタンまたは Esc キーで閉じる',
+    errInvalidNumber: '0以上の整数を入力してください',
+    errHoursRange: '時間は 0〜23 の範囲で入力してください',
+    errMinutesRange: '分は 0〜59 の範囲で入力してください',
+    errSecondsRange: '秒は 0〜59 の範囲で入力してください',
+    errZeroDuration: '合計時間は 1 秒以上にしてください',
+  },
+};
