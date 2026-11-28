@@ -183,6 +183,7 @@ const CarLoanCalculator = lazy(() => import('./pages/misc/CarLoanCalculator'))
 const CompoundInterest = lazy(() => import('./pages/misc/CompoundInterest'))
 const SavingsGoalCalculator = lazy(() => import('./pages/misc/SavingsGoalCalculator'))
 const DiscountCalculator = lazy(() => import('./pages/misc/DiscountCalculator'))
+const TipCalculator = lazy(() => import('./pages/misc/TipCalculator'))
 const DateCalculator = lazy(() => import('./pages/misc/DateCalculator'))
 const AgeCalculator = lazy(() => import('./pages/misc/AgeCalculator'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
@@ -373,6 +374,7 @@ export default function App() {
         <Route path="/misc/compound-interest" element={<CompoundInterest />} />
         <Route path="/misc/savings-goal-calculator" element={<SavingsGoalCalculator />} />
         <Route path="/misc/discount-calculator" element={<DiscountCalculator />} />
+        <Route path="/misc/tip-calculator" element={<TipCalculator />} />
         <Route path="/misc/date-calculator" element={<DateCalculator />} />
         <Route path="/misc/age-calculator" element={<AgeCalculator />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
