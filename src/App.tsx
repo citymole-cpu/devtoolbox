@@ -185,6 +185,7 @@ const CarLoanCalculator = lazy(() => import('./pages/misc/CarLoanCalculator'))
 const CompoundInterest = lazy(() => import('./pages/misc/CompoundInterest'))
 const SavingsGoalCalculator = lazy(() => import('./pages/misc/SavingsGoalCalculator'))
 const DepositInterestCalculator = lazy(() => import('./pages/misc/DepositInterestCalculator'))
+const CurrencyConverter = lazy(() => import('./pages/misc/CurrencyConverter'))
 const DiscountCalculator = lazy(() => import('./pages/misc/DiscountCalculator'))
 const TipCalculator = lazy(() => import('./pages/misc/TipCalculator'))
 const SalaryCalculator = lazy(() => import('./pages/misc/SalaryCalculator'))
@@ -386,6 +387,7 @@ export default function App() {
         <Route path="/misc/compound-interest" element={<CompoundInterest />} />
         <Route path="/misc/savings-goal-calculator" element={<SavingsGoalCalculator />} />
         <Route path="/misc/deposit-interest-calculator" element={<DepositInterestCalculator />} />
+        <Route path="/misc/currency-converter" element={<CurrencyConverter />} />
         <Route path="/misc/discount-calculator" element={<DiscountCalculator />} />
         <Route path="/misc/tip-calculator" element={<TipCalculator />} />
         <Route path="/misc/salary-calculator" element={<SalaryCalculator />} />
