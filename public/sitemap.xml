@@ -481,6 +481,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/deposit-interest-calculator</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/discount-calculator</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
