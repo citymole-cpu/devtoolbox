@@ -48,6 +48,7 @@ import {
   Fuel,
   CalendarHeart,
   Moon,
+  CreditCard,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -296,6 +297,7 @@ export const categories: CategoryInfo[] = [
       { id: 'discount-calculator', name: '折扣计算器', description: '输入原价与折扣率/百分比，实时计算折后价、节省金额与比例，支持多件商品汇总与满 X 减 Y 满减模式', path: '/misc/discount-calculator', icon: Percent, keywords: ['折扣计算器', '打折计算', '折后价', '满减计算', '百分比折扣', '促销计算', '省钱计算', 'discount', 'discount calculator', 'sale price', 'percent off', '割引計算'] },
       { id: 'tip-calculator', name: '小费计算器', description: '输入账单金额、小费比例与分摊人数，实时计算小费金额、总金额与人均分摊，支持服务质量快捷档位与四舍五入', path: '/misc/tip-calculator', icon: Coins, keywords: ['小费计算器', '小费', '账单分摊', 'aa制', '人均分摊', '餐饮小费', 'tip', 'tip calculator', 'bill split', 'gratuity', 'チップ計算'] },
       { id: 'salary-calculator', name: '薪资计算器', description: '输入税前月薪、社保公积金比例、专项附加扣除与起征点，按中国七级超额累进税率表实时计算税后到手工资、工资条明细与年薪换算', path: '/misc/salary-calculator', icon: Wallet, keywords: ['薪资计算器', '工资计算器', '税后工资', '个税计算器', '五险一金', '社保公积金', '个人所得税', '年薪换算', 'salary', 'salary calculator', 'income tax', 'take home pay', '給与計算', '手取り計算'] },
+      { id: 'credit-card-installment', name: '信用卡分期计算器', description: '输入分期金额、分期期数与每期手续费率，实时计算每期还款额、每期手续费、总手续费、总还款额与 IRR 估算实际年化利率，并对比一次性还清成本', path: '/misc/credit-card-installment', icon: CreditCard, keywords: ['信用卡分期', '信用卡分期计算器', '分期付款', '分期手续费', '实际年化利率', 'IRR', '账单分期', '消费分期', 'credit card installment', 'installment calculator', 'apr', 'クレジットカード分割', '分割手数料'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },

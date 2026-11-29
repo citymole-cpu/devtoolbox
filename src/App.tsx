@@ -186,6 +186,7 @@ const SavingsGoalCalculator = lazy(() => import('./pages/misc/SavingsGoalCalcula
 const DiscountCalculator = lazy(() => import('./pages/misc/DiscountCalculator'))
 const TipCalculator = lazy(() => import('./pages/misc/TipCalculator'))
 const SalaryCalculator = lazy(() => import('./pages/misc/SalaryCalculator'))
+const CreditCardInstallment = lazy(() => import('./pages/misc/CreditCardInstallment'))
 const DateCalculator = lazy(() => import('./pages/misc/DateCalculator'))
 const AgeCalculator = lazy(() => import('./pages/misc/AgeCalculator'))
 const DueDateCalculator = lazy(() => import('./pages/misc/DueDateCalculator'))
@@ -383,6 +384,7 @@ export default function App() {
         <Route path="/misc/discount-calculator" element={<DiscountCalculator />} />
         <Route path="/misc/tip-calculator" element={<TipCalculator />} />
         <Route path="/misc/salary-calculator" element={<SalaryCalculator />} />
+        <Route path="/misc/credit-card-installment" element={<CreditCardInstallment />} />
         <Route path="/misc/date-calculator" element={<DateCalculator />} />
         <Route path="/misc/age-calculator" element={<AgeCalculator />} />
         <Route path="/misc/due-date-calculator" element={<DueDateCalculator />} />
