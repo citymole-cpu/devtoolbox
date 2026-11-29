@@ -45,6 +45,7 @@ import {
   PiggyBank,
   Wallet,
   Baby,
+  Fuel,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -287,6 +288,7 @@ export const categories: CategoryInfo[] = [
       { id: 'renovation-calc', name: '装修建材用量计算器', description: '家庭装修地砖、墙砖、木地板、壁纸、乳胶漆涂料精准耗量与预算估算', path: '/misc/renovation-calc', icon: Home, keywords: ['地砖计算', '墙砖计算', '地板用量', '壁纸计算', '涂料计算', '装修计算器'] },
       { id: 'mortgage-calculator', name: '房贷计算器', description: '等额本息与等额本金房贷月供、总利息、还款明细与提前还款试算', path: '/misc/mortgage-calculator', icon: Calculator, keywords: ['房贷计算器', '贷款计算器', '等额本息', '等额本金', '月供计算', '房贷利率', '提前还款', 'mortgage', 'mortgage calculator', 'loan calculator', '住宅ローン'] },
       { id: 'car-loan-calculator', name: '车贷计算器', description: '输入车价、首付比例、贷款年限与年利率，计算等额本息与等额本金月供、总利息、还款总额与前 12 期明细', path: '/misc/car-loan-calculator', icon: Car, keywords: ['车贷计算器', '汽车贷款', '买车分期', '首付比例', '等额本息', '等额本金', '月供计算', 'car loan', 'auto loan', 'car loan calculator', '自動車ローン'] },
+      { id: 'fuel-calculator', name: '油耗计算器', description: '支持加油记录与行程预算双模式，实时计算百公里油耗、每公里油费、每公里油耗与行程总油费，含油价/车型预设与排量油耗评价', path: '/misc/fuel-calculator', icon: Fuel, keywords: ['油耗计算器', '百公里油耗', '每公里油费', '行程油费', '加油记录', '油价计算', '汽车油耗', 'fuel calculator', 'fuel consumption', 'gas mileage', 'trip fuel cost', '燃費計算', 'ガソリン代'] },
       { id: 'compound-interest', name: '复利计算器', description: '输入本金、年利率、投资年限、复利频率与每月定投，计算到期本息总额、总利息与逐年增长明细及曲线图', path: '/misc/compound-interest', icon: TrendingUp, keywords: ['复利计算器', '复利', '投资收益', '理财计算器', '定投计算器', '本息总额', '年金终值', 'compound interest', 'compound interest calculator', 'investment calculator', 'dca', '複利計算機'] },
       { id: 'savings-goal-calculator', name: '储蓄目标计算器', description: '输入目标金额、储蓄年限、预期年化收益与已有存款，反推每月需存金额并生成逐年储蓄计划明细', path: '/misc/savings-goal-calculator', icon: PiggyBank, keywords: ['储蓄目标', '储蓄目标计算器', '存钱计划', '月存金额', '定投反推', '理财目标', '存款目标', 'savings goal', 'savings goal calculator', 'monthly savings', '貯蓄目標計算'] },
       { id: 'discount-calculator', name: '折扣计算器', description: '输入原价与折扣率/百分比，实时计算折后价、节省金额与比例，支持多件商品汇总与满 X 减 Y 满减模式', path: '/misc/discount-calculator', icon: Percent, keywords: ['折扣计算器', '打折计算', '折后价', '满减计算', '百分比折扣', '促销计算', '省钱计算', 'discount', 'discount calculator', 'sale price', 'percent off', '割引計算'] },

@@ -189,6 +189,7 @@ const SalaryCalculator = lazy(() => import('./pages/misc/SalaryCalculator'))
 const DateCalculator = lazy(() => import('./pages/misc/DateCalculator'))
 const AgeCalculator = lazy(() => import('./pages/misc/AgeCalculator'))
 const DueDateCalculator = lazy(() => import('./pages/misc/DueDateCalculator'))
+const FuelCalculator = lazy(() => import('./pages/misc/FuelCalculator'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -383,6 +384,7 @@ export default function App() {
         <Route path="/misc/date-calculator" element={<DateCalculator />} />
         <Route path="/misc/age-calculator" element={<AgeCalculator />} />
         <Route path="/misc/due-date-calculator" element={<DueDateCalculator />} />
+        <Route path="/misc/fuel-calculator" element={<FuelCalculator />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
