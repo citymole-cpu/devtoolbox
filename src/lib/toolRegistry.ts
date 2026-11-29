@@ -47,6 +47,7 @@ import {
   Baby,
   Fuel,
   CalendarHeart,
+  Moon,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -309,6 +310,7 @@ export const categories: CategoryInfo[] = [
       { id: 'age-calculator', name: '年龄计算器', description: '输入出生日期，实时计算精确周岁（岁/月/天）、总天数、总周数、总月数、下个生日倒计时、出生星期几及生肖星座', path: '/misc/age-calculator', icon: Cake, keywords: ['年龄计算器', '年龄计算', '周岁计算', '生日倒计时', '出生天数', '生肖', '星座', 'age calculator', 'birthday countdown', 'exact age', 'zodiac', '年齢計算', '生年月日'] },
       { id: 'due-date-calculator', name: '预产期计算器', description: '输入末次月经日期与平均月经周期，按 280 天规则实时推算预产期、当前孕周、三阶段划分与关键产检时间点', path: '/misc/due-date-calculator', icon: Baby, keywords: ['预产期计算器', '预产期', '孕周计算', '怀孕天数', '末次月经', '产检时间表', 'NT', '唐筛', '大排畸', '糖耐', 'due date calculator', 'pregnancy calculator', 'gestational age', '出産予定日', '妊娠週数'] },
       { id: 'ovulation-calculator', name: '排卵期计算器', description: '输入末次月经第一天与平均月经周期，实时推算排卵日、易孕期、下次月经日、当前周期阶段与未来 3 个周期预测表', path: '/misc/ovulation-calculator', icon: CalendarHeart, keywords: ['排卵期计算器', '排卵日', '易孕期', '安全期', '备孕', '末次月经', '月经周期', '黄体期', '卵泡期', 'ovulation calculator', 'fertile window', 'fertility calculator', '排卵日計算', '妊娠しやすい時期'] },
+      { id: 'sleep-cycle-calculator', name: '睡眠周期计算器', description: '按 90 分钟睡眠周期与入睡缓冲时间，支持按起床时间反推入睡时间与按现在入睡推算起床时间，标注 5–6 周期推荐方案', path: '/misc/sleep-cycle-calculator', icon: Moon, keywords: ['睡眠周期计算器', '睡眠周期', '入睡时间', '起床时间', '90分钟睡眠', 'REM', '睡眠计算器', 'sleep cycle', 'sleep calculator', 'bedtime calculator', 'wake up time', '睡眠サイクル', '就寝時間'] },
       { id: 'keycode-tester', name: '键盘 KeyCode 测试', description: '按下任意键捕捉 event.key/code/keyCode 与全键盘编码速查', path: '/misc/keycode', icon: Keyboard, keywords: ['keycode', '键盘测试', '按键码', 'key', 'code', 'which'] },
       { id: 'chart-generator', name: '轻量数据图表生成器', description: '在线可视化配置饼图、柱状图、折线图、环形图并导出 SVG/PNG', path: '/misc/charts', icon: BarChart3, keywords: ['图表', '饼图', '柱状图', '折线图', 'chart', '可视化'] },
       { id: 'perception-lab', name: '反应速度与色盲自测', description: '电竞级毫秒反应速度变色测速与经典假同色图卡色盲色弱自测', path: '/misc/perception', icon: Zap, keywords: ['反应速度', '色盲测试', '色弱', '眼力测试', '测速'] },
