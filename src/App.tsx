@@ -203,6 +203,7 @@ const WaterBillCalculator = lazy(() => import('./pages/misc/WaterBillCalculator'
 const GasBillCalculator = lazy(() => import('./pages/misc/GasBillCalculator'))
 const RentSplitCalculator = lazy(() => import('./pages/misc/RentSplitCalculator'))
 const HousePurchaseTaxCalculator = lazy(() => import('./pages/misc/HousePurchaseTaxCalculator'))
+const PensionCalculator = lazy(() => import('./pages/misc/PensionCalculator'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -411,6 +412,7 @@ export default function App() {
         <Route path="/misc/gas-bill-calculator" element={<GasBillCalculator />} />
         <Route path="/misc/rent-split-calculator" element={<RentSplitCalculator />} />
         <Route path="/misc/house-purchase-tax-calculator" element={<HousePurchaseTaxCalculator />} />
+        <Route path="/misc/pension-calculator" element={<PensionCalculator />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
