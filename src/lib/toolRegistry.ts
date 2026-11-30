@@ -52,6 +52,7 @@ import {
   CreditCard,
   Plane,
   Landmark,
+  Droplets,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -306,6 +307,7 @@ export const categories: CategoryInfo[] = [
       { id: 'credit-card-installment', name: '信用卡分期计算器', description: '输入分期金额、分期期数与每期手续费率，实时计算每期还款额、每期手续费、总手续费、总还款额与 IRR 估算实际年化利率，并对比一次性还清成本', path: '/misc/credit-card-installment', icon: CreditCard, keywords: ['信用卡分期', '信用卡分期计算器', '分期付款', '分期手续费', '实际年化利率', 'IRR', '账单分期', '消费分期', 'credit card installment', 'installment calculator', 'apr', 'クレジットカード分割', '分割手数料'] },
       { id: 'travel-budget-calculator', name: '旅行预算计算器', description: '按旅行天数与出行人数拆分交通、住宿、餐饮、门票与购物开支，提供经济/舒适/豪华三档参考套餐、分项占比图与超预算标红提醒', path: '/misc/travel-budget-calculator', icon: Plane, keywords: ['旅行预算', '旅行预算计算器', '旅游费用', '出行预算', '人均预算', '旅游开销', 'travel budget', 'trip budget', 'travel budget calculator', 'vacation cost', '旅行予算', '旅行費用計算'] },
       { id: 'electricity-bill-calculator', name: '电费计算器', description: '支持三档阶梯电价与峰谷分时电价计算，可自定义各档与峰谷单价，自动对比分时与阶梯哪种更划算，并支持与上月电费增减对比', path: '/misc/electricity-bill-calculator', icon: Zap, keywords: ['电费计算器', '阶梯电价', '峰谷电价', '分时电价', '用电量计算', '居民电费', 'electricity bill calculator', 'tiered electricity', 'time of use', 'tou tariff', '電気代計算', '従量電灯'] },
+      { id: 'water-bill-calculator', name: '水费计算器', description: '按三档阶梯水价计算本月水费与平均水价，支持自定义各档单价、按人数算人均用水与水费及上月对比', path: '/misc/water-bill-calculator', icon: Droplets, keywords: ['水费计算器', '阶梯水价', '水费计算', '人均水费', '用水量', '居民水费', '污水处理费', 'water bill calculator', 'tiered water rate', 'water usage', '水道代計算', '水道料金'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
