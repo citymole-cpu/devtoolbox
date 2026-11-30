@@ -57,6 +57,7 @@ import {
   Gift,
   DoorOpen,
   Building2,
+  CalendarClock,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -317,6 +318,7 @@ export const categories: CategoryInfo[] = [
       { id: 'rent-split-calculator', name: '房租分摊计算器', description: '输入总房租、公共费用（水电网燃气等）与 2–6 间房间面积及入住人数，并排对比按面积分摊与按人头分摊的每间金额、单价、人均费用及差额', path: '/misc/rent-split-calculator', icon: DoorOpen, keywords: ['房租分摊计算器', '合租分摊', '房租均摊', '按面积分摊', '按人头分摊', '水电费分摊', '室友AA', 'rent split calculator', 'roommate rent calculator', 'split rent by area', '家賃按分', 'シェアハウス家賃計算'] },
       { id: 'house-purchase-tax-calculator', name: '购房税费计算器', description: '输入房屋总价、建筑面积、房屋性质、是否首套房、持有年限与房屋原值，实时计算契税、增值税与个人所得税（支持满五唯一免征及差额 20% 与全额 1% 并排对比）并统计税后总成本', path: '/misc/house-purchase-tax-calculator', icon: Building2, keywords: ['购房税费计算器', '买房税费', '契税计算器', '二手房税费', '增值税', '个人所得税', '满五唯一', '差额20%', 'house purchase tax', 'property tax calculator', 'deed tax', '不動産取得税', '住宅購入税金'] },
       { id: 'pension-calculator', name: '养老金测算计算器', description: '按现行参考规则输入当前年龄、计划退休年龄、月平均工资、当地社平工资、缴费年限、个人账户余额与缴费档位，估算基础养老金与个人账户养老金月领/年领金额、替代率及提前/延迟 5 年对比', path: '/misc/pension-calculator', icon: ShieldCheck, keywords: ['养老金计算器', '养老金测算', '退休金计算', '基础养老金', '个人账户养老金', '计发月数', '养老金替代率', '延迟退休', 'pension calculator', 'retirement pension', 'social security', '年金計算', '退職年金'] },
+      { id: 'retirement-age-calculator', name: '退休年龄计算器', description: '输入出生年月与性别（男职工/女干部/女工人），按现行渐进式延迟退休参考规则计算法定退休年龄、预计退休年月、距退休剩余时间与是否已到退休年龄，并对比三类人群', path: '/misc/retirement-age-calculator', icon: CalendarClock, keywords: ['退休年龄计算器', '延迟退休', '法定退休年龄', '退休时间', '退休年月', '男职工', '女干部', '女工人', 'retirement age calculator', 'delayed retirement', 'statutory retirement', '退職年齢計算', '定年延長'] },
       { id: 'vehicle-purchase-tax-calculator', name: '车辆购置税计算器', description: '输入裸车价（支持含税价与不含税价两种口径）与车辆类型（燃油车、新能源车、摩托车），按 10% 法定税率及新能源参考免税/减半政策计算应缴购置税、含税落地总价与税价占比', path: '/misc/vehicle-purchase-tax-calculator', icon: Car, keywords: ['车辆购置税', '购置税计算器', '买车税费', '汽车购置税', '新能源免税', '含税价换算', '落地价计算', 'vehicle purchase tax', 'car tax calculator', 'auto tax', '自動車取得税', '車両購入税'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
