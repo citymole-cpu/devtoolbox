@@ -107,9 +107,9 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 185 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 186 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 185 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 186 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -173,9 +173,9 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '185 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '186 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 185 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 186 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -239,9 +239,9 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など185の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など186の必須ツールをオフラインで一括提供。',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 185 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 186 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -931,6 +931,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "salary-calculator": {
     "name": "Salary Calculator",
     "description": "Calculate monthly take-home pay, social security & housing fund deductions, China 7-tier progressive income tax, payslip breakdown, and annual conversion"
+  },
+  "income-tax-calculator": {
+    "name": "Individual Income Tax Calculator",
+    "description": "Calculate China individual income tax under both cumulative monthly withholding and annual settlement with pre-tax/post-tax toggle, social security, 6 special additional deductions, tier breakdown, and 12-month schedule"
   },
   "year-end-bonus-calculator": {
     "name": "Year-End Bonus Calculator",
@@ -1673,6 +1677,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "salary-calculator": {
     "name": "給与手取り計算機",
     "description": "税引前月収・社保公積金負担率・特別付加控除・基礎控除から中国7段階累進所得税、手取り給与、給与明細、年収換算をリアルタイム試算"
+  },
+  "income-tax-calculator": {
+    "name": "個人所得税計算機",
+    "description": "税引前・税引後月収の切替、五険一金と6項目の特別付加控除に対応し、現行7段階累進税率による月次累計源泉徴収と年度精算の税額、段階別内訳、年間12ヶ月明細をリアルタイム算出"
   },
   "year-end-bonus-calculator": {
     "name": "賞与（年終奨）税額計算機",

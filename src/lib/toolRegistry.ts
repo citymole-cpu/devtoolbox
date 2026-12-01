@@ -58,6 +58,7 @@ import {
   DoorOpen,
   Building2,
   CalendarClock,
+  Receipt,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -310,6 +311,7 @@ export const categories: CategoryInfo[] = [
       { id: 'discount-calculator', name: '折扣计算器', description: '输入原价与折扣率/百分比，实时计算折后价、节省金额与比例，支持多件商品汇总与满 X 减 Y 满减模式', path: '/misc/discount-calculator', icon: Percent, keywords: ['折扣计算器', '打折计算', '折后价', '满减计算', '百分比折扣', '促销计算', '省钱计算', 'discount', 'discount calculator', 'sale price', 'percent off', '割引計算'] },
       { id: 'tip-calculator', name: '小费计算器', description: '输入账单金额、小费比例与分摊人数，实时计算小费金额、总金额与人均分摊，支持服务质量快捷档位与四舍五入', path: '/misc/tip-calculator', icon: Coins, keywords: ['小费计算器', '小费', '账单分摊', 'aa制', '人均分摊', '餐饮小费', 'tip', 'tip calculator', 'bill split', 'gratuity', 'チップ計算'] },
       { id: 'salary-calculator', name: '薪资计算器', description: '输入税前月薪、社保公积金比例、专项附加扣除与起征点，按中国七级超额累进税率表实时计算税后到手工资、工资条明细与年薪换算', path: '/misc/salary-calculator', icon: Wallet, keywords: ['薪资计算器', '工资计算器', '税后工资', '个税计算器', '五险一金', '社保公积金', '个人所得税', '年薪换算', 'salary', 'salary calculator', 'income tax', 'take home pay', '給与計算', '手取り計算'] },
+      { id: 'income-tax-calculator', name: '个人所得税计算器', description: '支持税前/税后月工资口径切换，填写五险一金与六项专项附加扣除，按现行七级超额累进税率表计算月度累计预扣预缴与年度汇算清缴个税、各级税额明细及全年 12 个月预扣表', path: '/misc/income-tax-calculator', icon: Receipt, keywords: ['个人所得税计算器', '个税计算器', '累计预扣法', '年度汇算清缴', '专项附加扣除', '税前税后反推', '七级超额累进税率', 'income tax calculator', 'iit calculator', 'cumulative withholding', '個人所得税計算', '源泉徴収'] },
       { id: 'year-end-bonus-calculator', name: '年终奖计算器', description: '输入年终奖税前金额，并排对比单独计税与并入综合所得两种个税方式，实时计算应纳税额、税后到手、实际税率与节税方案，支持月薪估算与临界点提醒', path: '/misc/year-end-bonus-calculator', icon: Gift, keywords: ['年终奖计算器', '年终奖个税', '全年一次性奖金', '单独计税', '并入综合所得', '年终奖临界点', '个税对比', 'year end bonus', 'bonus tax calculator', 'annual bonus', '賞与計算', '年末賞与', '手取り計算'] },
       { id: 'credit-card-installment', name: '信用卡分期计算器', description: '输入分期金额、分期期数与每期手续费率，实时计算每期还款额、每期手续费、总手续费、总还款额与 IRR 估算实际年化利率，并对比一次性还清成本', path: '/misc/credit-card-installment', icon: CreditCard, keywords: ['信用卡分期', '信用卡分期计算器', '分期付款', '分期手续费', '实际年化利率', 'IRR', '账单分期', '消费分期', 'credit card installment', 'installment calculator', 'apr', 'クレジットカード分割', '分割手数料'] },
       { id: 'travel-budget-calculator', name: '旅行预算计算器', description: '按旅行天数与出行人数拆分交通、住宿、餐饮、门票与购物开支，提供经济/舒适/豪华三档参考套餐、分项占比图与超预算标红提醒', path: '/misc/travel-budget-calculator', icon: Plane, keywords: ['旅行预算', '旅行预算计算器', '旅游费用', '出行预算', '人均预算', '旅游开销', 'travel budget', 'trip budget', 'travel budget calculator', 'vacation cost', '旅行予算', '旅行費用計算'] },
