@@ -59,6 +59,7 @@ import {
   Building2,
   CalendarClock,
   Receipt,
+  Activity,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -344,6 +345,7 @@ export const categories: CategoryInfo[] = [
       { id: 'ovulation-calculator', name: '排卵期计算器', description: '输入末次月经第一天与平均月经周期，实时推算排卵日、易孕期、下次月经日、当前周期阶段与未来 3 个周期预测表', path: '/misc/ovulation-calculator', icon: CalendarHeart, keywords: ['排卵期计算器', '排卵日', '易孕期', '安全期', '备孕', '末次月经', '月经周期', '黄体期', '卵泡期', 'ovulation calculator', 'fertile window', 'fertility calculator', '排卵日計算', '妊娠しやすい時期'] },
       { id: 'sleep-cycle-calculator', name: '睡眠周期计算器', description: '按 90 分钟睡眠周期与入睡缓冲时间，支持按起床时间反推入睡时间与按现在入睡推算起床时间，标注 5–6 周期推荐方案', path: '/misc/sleep-cycle-calculator', icon: Moon, keywords: ['睡眠周期计算器', '睡眠周期', '入睡时间', '起床时间', '90分钟睡眠', 'REM', '睡眠计算器', 'sleep cycle', 'sleep calculator', 'bedtime calculator', 'wake up time', '睡眠サイクル', '就寝時間'] },
       { id: 'daily-calorie-calculator', name: '每日热量需求计算器', description: '按 Mifflin-St Jeor 公式计算基础代谢率（BMR）与每日总消耗（TDEE），提供减重/维持/增重三档目标热量及碳水/蛋白质/脂肪营养素克数拆分', path: '/misc/daily-calorie-calculator', icon: Flame, keywords: ['每日热量计算器', '热量需求计算器', 'BMR计算器', 'TDEE计算器', '基础代谢率', '减脂热量', '增肌热量', '三大营养素', 'Mifflin-St Jeor', 'daily calorie calculator', 'tdee calculator', 'bmr calculator', 'macro calculator', '消費カロリー計算', '基礎代謝量', 'TDEE計算'] },
+      { id: 'exercise-calorie-calculator', name: '运动卡路里消耗计算器', description: '按 MET 代谢当量公式估算慢走、快走、慢跑、跑步、骑行、游泳、跳绳、瑜伽等 12 种常见运动热量消耗，支持多项运动叠加汇总、米饭碗数换算与消耗占比条形图', path: '/misc/exercise-calorie-calculator', icon: Activity, keywords: ['运动卡路里计算器', '运动热量消耗', 'MET计算器', '代谢当量', '跑步消耗', '跳绳热量', '游泳卡路里', '运动减肥', 'exercise calorie calculator', 'met calculator', 'calories burned', 'workout calorie', '運動消費カロリー', '消費カロリー計算', 'METs計算'] },
       { id: 'keycode-tester', name: '键盘 KeyCode 测试', description: '按下任意键捕捉 event.key/code/keyCode 与全键盘编码速查', path: '/misc/keycode', icon: Keyboard, keywords: ['keycode', '键盘测试', '按键码', 'key', 'code', 'which'] },
       { id: 'chart-generator', name: '轻量数据图表生成器', description: '在线可视化配置饼图、柱状图、折线图、环形图并导出 SVG/PNG', path: '/misc/charts', icon: BarChart3, keywords: ['图表', '饼图', '柱状图', '折线图', 'chart', '可视化'] },
       { id: 'perception-lab', name: '反应速度与色盲自测', description: '电竞级毫秒反应速度变色测速与经典假同色图卡色盲色弱自测', path: '/misc/perception', icon: Zap, keywords: ['反应速度', '色盲测试', '色弱', '眼力测试', '测速'] },
