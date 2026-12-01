@@ -193,6 +193,7 @@ const TipCalculator = lazy(() => import('./pages/misc/TipCalculator'))
 const SalaryCalculator = lazy(() => import('./pages/misc/SalaryCalculator'))
 const OvertimePayCalculator = lazy(() => import('./pages/misc/OvertimePayCalculator'))
 const IncomeTaxCalculator = lazy(() => import('./pages/misc/IncomeTaxCalculator'))
+const LaborRemunerationTaxCalculator = lazy(() => import('./pages/misc/LaborRemunerationTaxCalculator'))
 const YearEndBonusCalculator = lazy(() => import('./pages/misc/YearEndBonusCalculator'))
 const CreditCardInstallment = lazy(() => import('./pages/misc/CreditCardInstallment'))
 const TravelBudgetCalculator = lazy(() => import('./pages/misc/TravelBudgetCalculator'))
@@ -411,6 +412,7 @@ export default function App() {
         <Route path="/misc/salary-calculator" element={<SalaryCalculator />} />
         <Route path="/misc/overtime-pay-calculator" element={<OvertimePayCalculator />} />
         <Route path="/misc/income-tax-calculator" element={<IncomeTaxCalculator />} />
+        <Route path="/misc/labor-remuneration-tax-calculator" element={<LaborRemunerationTaxCalculator />} />
         <Route path="/misc/year-end-bonus-calculator" element={<YearEndBonusCalculator />} />
         <Route path="/misc/credit-card-installment" element={<CreditCardInstallment />} />
         <Route path="/misc/travel-budget-calculator" element={<TravelBudgetCalculator />} />
