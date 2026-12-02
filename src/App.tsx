@@ -198,6 +198,7 @@ const LaborRemunerationTaxCalculator = lazy(() => import('./pages/misc/LaborRemu
 const SpecialDeductionCalculator = lazy(() => import('./pages/misc/SpecialDeductionCalculator'))
 const VatCalculator = lazy(() => import('./pages/misc/VatCalculator'))
 const YearEndBonusCalculator = lazy(() => import('./pages/misc/YearEndBonusCalculator'))
+const YearEndBonusTaxComparison = lazy(() => import('./pages/misc/YearEndBonusTaxComparison'))
 const CreditCardInstallment = lazy(() => import('./pages/misc/CreditCardInstallment'))
 const TravelBudgetCalculator = lazy(() => import('./pages/misc/TravelBudgetCalculator'))
 const DateCalculator = lazy(() => import('./pages/misc/DateCalculator'))
@@ -423,6 +424,7 @@ export default function App() {
         <Route path="/misc/special-deduction-calculator" element={<SpecialDeductionCalculator />} />
         <Route path="/misc/vat-calculator" element={<VatCalculator />} />
         <Route path="/misc/year-end-bonus-calculator" element={<YearEndBonusCalculator />} />
+        <Route path="/misc/year-end-bonus-tax-comparison" element={<YearEndBonusTaxComparison />} />
         <Route path="/misc/credit-card-installment" element={<CreditCardInstallment />} />
         <Route path="/misc/travel-budget-calculator" element={<TravelBudgetCalculator />} />
         <Route path="/misc/date-calculator" element={<DateCalculator />} />
