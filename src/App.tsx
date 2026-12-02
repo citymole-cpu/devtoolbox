@@ -214,6 +214,7 @@ const WaterBillCalculator = lazy(() => import('./pages/misc/WaterBillCalculator'
 const GasBillCalculator = lazy(() => import('./pages/misc/GasBillCalculator'))
 const RentSplitCalculator = lazy(() => import('./pages/misc/RentSplitCalculator'))
 const HousePurchaseTaxCalculator = lazy(() => import('./pages/misc/HousePurchaseTaxCalculator'))
+const RentVsBuyCalculator = lazy(() => import('./pages/misc/RentVsBuyCalculator'))
 const PensionCalculator = lazy(() => import('./pages/misc/PensionCalculator'))
 const SocialInsuranceCalculator = lazy(() => import('./pages/misc/SocialInsuranceCalculator'))
 const RetirementAgeCalculator = lazy(() => import('./pages/misc/RetirementAgeCalculator'))
@@ -438,6 +439,7 @@ export default function App() {
         <Route path="/misc/gas-bill-calculator" element={<GasBillCalculator />} />
         <Route path="/misc/rent-split-calculator" element={<RentSplitCalculator />} />
         <Route path="/misc/house-purchase-tax-calculator" element={<HousePurchaseTaxCalculator />} />
+        <Route path="/misc/rent-vs-buy-calculator" element={<RentVsBuyCalculator />} />
         <Route path="/misc/pension-calculator" element={<PensionCalculator />} />
         <Route path="/misc/social-insurance-calculator" element={<SocialInsuranceCalculator />} />
         <Route path="/misc/retirement-age-calculator" element={<RetirementAgeCalculator />} />
