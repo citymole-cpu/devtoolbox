@@ -4,7 +4,7 @@ import { categories, getToolById, type ToolInfo } from '../lib/toolRegistry'
 import { useI18n } from '../components/I18nProvider'
 import { useToolPreferences } from '../components/ToolPreferencesProvider'
 import { AdSlot } from '../components/AdSlot'
-import { Wrench, Search, Zap, Shield, Moon, Star, Clock, Trash2 } from 'lucide-react'
+import { Wrench, Search, Zap, Shield, Moon, Star, Clock, Trash2, Chrome } from 'lucide-react'
 
 function ToolCard({ tool }: { tool: ToolInfo }) {
   const { t, getToolName, getToolDesc } = useI18n()
@@ -100,6 +100,19 @@ export default function Home() {
             <Search className="w-4 h-4 text-blue-500" />
             <span>{t.featureSearch}</span>
           </div>
+        </div>
+
+        {/* Chrome extension */}
+        <div className="mt-6">
+          <a
+            href="https://chromewebstore.google.com/detail/devtoolbox-companion/bbfekalmbfbodafjkklieipjanjlcjif"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 text-white font-medium hover:bg-brand-700 transition-colors"
+          >
+            <Chrome className="w-4 h-4" />
+            <span>{t.getExtension}</span>
+          </a>
         </div>
       </div>
 
