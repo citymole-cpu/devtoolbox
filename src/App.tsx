@@ -221,6 +221,7 @@ const SocialInsuranceCalculator = lazy(() => import('./pages/misc/SocialInsuranc
 const RetirementAgeCalculator = lazy(() => import('./pages/misc/RetirementAgeCalculator'))
 const VehiclePurchaseTaxCalculator = lazy(() => import('./pages/misc/VehiclePurchaseTaxCalculator'))
 const CarTotalCostCalculator = lazy(() => import('./pages/misc/CarTotalCostCalculator'))
+const GasVsEvCostCalculator = lazy(() => import('./pages/misc/GasVsEvCostCalculator'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -447,6 +448,7 @@ export default function App() {
         <Route path="/misc/retirement-age-calculator" element={<RetirementAgeCalculator />} />
         <Route path="/misc/vehicle-purchase-tax-calculator" element={<VehiclePurchaseTaxCalculator />} />
         <Route path="/misc/car-total-cost-calculator" element={<CarTotalCostCalculator />} />
+        <Route path="/misc/gas-vs-ev-cost-calculator" element={<GasVsEvCostCalculator />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
