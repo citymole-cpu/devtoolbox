@@ -182,6 +182,7 @@ const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
 const RenovationCalc = lazy(() => import('./pages/misc/RenovationCalc'))
 const MortgageCalculator = lazy(() => import('./pages/misc/MortgageCalculator'))
 const MortgagePrepaymentCalculator = lazy(() => import('./pages/misc/MortgagePrepaymentCalculator'))
+const MortgageRepaymentComparison = lazy(() => import('./pages/misc/MortgageRepaymentComparison'))
 const HousingFundLoanCalculator = lazy(() => import('./pages/misc/HousingFundLoanCalculator'))
 const CarLoanCalculator = lazy(() => import('./pages/misc/CarLoanCalculator'))
 const CompoundInterest = lazy(() => import('./pages/misc/CompoundInterest'))
@@ -402,6 +403,7 @@ export default function App() {
         <Route path="/misc/renovation-calc" element={<RenovationCalc />} />
         <Route path="/misc/mortgage-calculator" element={<MortgageCalculator />} />
         <Route path="/misc/mortgage-prepayment-calculator" element={<MortgagePrepaymentCalculator />} />
+        <Route path="/misc/mortgage-repayment-comparison" element={<MortgageRepaymentComparison />} />
         <Route path="/misc/housing-fund-loan-calculator" element={<HousingFundLoanCalculator />} />
         <Route path="/misc/car-loan-calculator" element={<CarLoanCalculator />} />
         <Route path="/misc/compound-interest" element={<CompoundInterest />} />
