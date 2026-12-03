@@ -61,6 +61,7 @@ import {
   Route,
   Receipt,
   Activity,
+  PawPrint,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -336,6 +337,7 @@ export const categories: CategoryInfo[] = [
       { id: 'car-total-cost-calculator', name: '购车落地价计算器', description: '输入裸车价、车辆类型（燃油/新能源/摩托车）、交强险与商业险保额、上牌费及其他费用，一次算清购置税、保险合计、落地总价与费用构成占比，并对比同车价燃油与新能源落地差异', path: '/misc/car-total-cost-calculator', icon: Car, keywords: ['购车落地价', '买车落地价计算器', '全款落地价', '汽车购置税', '车险计算', '交强险', '商业险', '上牌费', 'car total cost', 'on-road price calculator', 'car cost breakdown', '乗り出し価格計算', '新車諸費用'] },
       { id: 'gas-vs-ev-cost-calculator', name: '油车 vs 电车使用成本对比计算器', description: '输入油车油耗油价、电车电耗与家充/公共充电电价、年行驶里程、购车价差与保养/保险差额，对比油车与电车年度使用成本、回本年限、持有 N 年总成本与逐年累计成本折线图', path: '/misc/gas-vs-ev-cost-calculator', icon: Scale, keywords: ['油车电车对比', '油车vs电车', '电动车省钱计算', '新能源用车成本', '回本年限', '家用充电', '公共充电', 'gas vs ev', 'ev vs gas calculator', 'electric car cost', 'ガソリン車vsEV', '電気自動車コスト比較'] },
       { id: 'commute-cost-calculator', name: '通勤成本对比计算器', description: '按单程通勤距离与每月通勤天数对比开车、地铁/公交、骑行/电动车三种通勤方式的月度与年度成本、单程耗时及最省钱结论，支持油车/电车、停车费与过路费、地铁单程/月卡对比', path: '/misc/commute-cost-calculator', icon: Route, keywords: ['通勤成本', '通勤费用计算器', '开车还是坐地铁', '上下班通勤对比', '地铁月卡', '电动车通勤', 'commute cost calculator', 'commuting cost comparison', 'drive vs transit', '通勤コスト計算', '交通費比較', '通勤費比較'] },
+      { id: 'pet-cost-calculator', name: '宠物饲养成本计算器', description: '按宠物类型（猫/狗/其他）、体型与预计饲养年限估算每月粮费、零食玩具、医疗疫苗、洗护保险及一次性费用，输出月均/年度/全生命周期总成本、分项占比图与按年累计成本曲线', path: '/misc/pet-cost-calculator', icon: PawPrint, keywords: ['宠物饲养成本', '养猫成本', '养狗成本', '宠物花费计算器', '猫粮狗粮预算', '宠物医疗预算', '领养预算', 'pet cost calculator', 'pet ownership cost', 'dog cost', 'cat cost', 'ペット飼育費用', 'ペット費用計算', '犬猫コスト'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
