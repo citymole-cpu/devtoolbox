@@ -64,6 +64,7 @@ import {
   PawPrint,
   PieChart,
   Heart,
+  GraduationCap,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -344,6 +345,7 @@ export const categories: CategoryInfo[] = [
       { id: 'pet-cost-calculator', name: '宠物饲养成本计算器', description: '按宠物类型（猫/狗/其他）、体型与预计饲养年限估算每月粮费、零食玩具、医疗疫苗、洗护保险及一次性费用，输出月均/年度/全生命周期总成本、分项占比图与按年累计成本曲线', path: '/misc/pet-cost-calculator', icon: PawPrint, keywords: ['宠物饲养成本', '养猫成本', '养狗成本', '宠物花费计算器', '猫粮狗粮预算', '宠物医疗预算', '领养预算', 'pet cost calculator', 'pet ownership cost', 'dog cost', 'cat cost', 'ペット飼育費用', 'ペット費用計算', '犬猫コスト'] },
       { id: 'renovation-budget-planner', name: '装修预算规划计算器', description: '按房屋面积、装修档次（简装/中档/精装/豪装）、城市系数与半包/全包方式估算装修总预算、每平米单价与 6 大分项明细，支持分项自定义覆盖、占比环形图、半包全包差额对比、分阶段付款进度建议及 10% 不可预见费提醒', path: '/misc/renovation-budget-planner', icon: Paintbrush, keywords: ['装修预算', '装修预算计算器', '装修花费', '半包全包对比', '硬装软装预算', '装修付款进度', '家装预算', 'renovation budget planner', 'home renovation calculator', 'remodeling budget', 'リフォーム予算', '内装費用計算'] },
       { id: 'wedding-budget-planner', name: '婚礼预算规划计算器', description: '按婚礼桌数或宾客人数、档次（简约/中档/高档/豪华）、城市等级与婚礼形式（室内/草坪/酒店/目的地）估算婚礼总预算与 7 大分项明细，支持分项自定义覆盖、占比环形图、人均礼金收入与净支出测算、不同档次对比及 10% 不可预见费提醒', path: '/misc/wedding-budget-planner', icon: Heart, keywords: ['婚礼预算', '婚礼预算计算器', '结婚费用计算', '婚宴预算', '婚庆预算', '礼金回本计算', '结婚开销', 'wedding budget planner', 'wedding cost calculator', 'wedding budget breakdown', '結婚式予算', '挙式費用計算', 'ご祝儀計算'] },
+      { id: 'education-fund-planner', name: '教育金储备规划计算器', description: '按孩子当前年龄、目标教育阶段（幼儿园/小学/中学/大学本科/出国留学）、学费年涨幅、已有储蓄、预期收益率与每月定投额估算教育金总需求、资金缺口、建议月定投额、达标年龄与按年累计储蓄曲线', path: '/misc/education-fund-planner', icon: GraduationCap, keywords: ['教育金储备规划计算器', '教育基金计算器', '子女教育金规划', '学费通胀测算', '教育定投计算器', '出国留学预算', '大学学费储备', 'education fund planner', 'college savings calculator', 'education savings plan', '教育資金計画', '学資積立計算', '教育費シミュレーション'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
