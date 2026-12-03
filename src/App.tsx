@@ -233,6 +233,7 @@ const WeddingBudgetPlanner = lazy(() => import('./pages/misc/WeddingBudgetPlanne
 const EducationFundPlanner = lazy(() => import('./pages/misc/EducationFundPlanner'))
 const EmergencyFundPlanner = lazy(() => import('./pages/misc/EmergencyFundPlanner'))
 const DownPaymentSavingsPlanner = lazy(() => import('./pages/misc/DownPaymentSavingsPlanner'))
+const InsuranceBudgetPlanner = lazy(() => import('./pages/misc/InsuranceBudgetPlanner'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -471,6 +472,7 @@ export default function App() {
         <Route path="/misc/education-fund-planner" element={<EducationFundPlanner />} />
         <Route path="/misc/emergency-fund-planner" element={<EmergencyFundPlanner />} />
         <Route path="/misc/down-payment-savings-planner" element={<DownPaymentSavingsPlanner />} />
+        <Route path="/misc/insurance-budget-planner" element={<InsuranceBudgetPlanner />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
