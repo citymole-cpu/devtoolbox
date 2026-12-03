@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 201 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 202 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 201 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 202 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '201 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '202 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 201 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 202 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など201の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など202の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 201 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 202 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1060,6 +1060,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "name": "Gas vs. EV Cost Calculator",
     "description": "Compare annual operating cost, payback period, and N-year cumulative cost between a gasoline car and an EV with home/public charging rates, purchase price gap, and maintenance/insurance differences"
   },
+  "used-car-value-estimator": {
+    "name": "Used Car Residual Value Estimator",
+    "description": "Estimate current resale value, retention rate, cumulative and annual depreciation by original price, brand retention tier, age, mileage, condition, and accident history, with a Year 0–N curve and condition range"
+  },
   "commute-cost-calculator": {
     "name": "Commute Cost Calculator",
     "description": "Compare monthly and annual costs, one-way travel time, and cheapest option across Driving (gas/EV, parking, tolls), Subway/Bus (single fare or monthly pass), and Cycling/E-Bike"
@@ -1865,6 +1869,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "gas-vs-ev-cost-calculator": {
     "name": "ガソリン車 vs EV コスト比較計算機",
     "description": "ガソリン車の燃費・燃料単価と EV の電費・自宅/公共充電単価、年間走行距離、車両価格差、整備/保険差額から年間維持費・回収年数・N年累計コスト比較と推移グラフを算出"
+  },
+  "used-car-value-estimator": {
+    "name": "中古車残価・リセールバリュー試算ツール",
+    "description": "新車価格・ブランド残価区分（高リセール日系/ドイツ系中位/標準/EV）・車齢・走行距離・車両状態・事故歴から推定残価・残価率・累計/年平均値落ち額を算出し、年別残価推移カーブと状態別レンジを表示"
   },
   "commute-cost-calculator": {
     "name": "通勤コスト比較計算機",

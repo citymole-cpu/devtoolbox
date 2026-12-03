@@ -224,6 +224,7 @@ const RetirementAgeCalculator = lazy(() => import('./pages/misc/RetirementAgeCal
 const VehiclePurchaseTaxCalculator = lazy(() => import('./pages/misc/VehiclePurchaseTaxCalculator'))
 const CarTotalCostCalculator = lazy(() => import('./pages/misc/CarTotalCostCalculator'))
 const GasVsEvCostCalculator = lazy(() => import('./pages/misc/GasVsEvCostCalculator'))
+const UsedCarValueEstimator = lazy(() => import('./pages/misc/UsedCarValueEstimator'))
 const CommuteCostCalculator = lazy(() => import('./pages/misc/CommuteCostCalculator'))
 const PetCostCalculator = lazy(() => import('./pages/misc/PetCostCalculator'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
@@ -455,6 +456,7 @@ export default function App() {
         <Route path="/misc/vehicle-purchase-tax-calculator" element={<VehiclePurchaseTaxCalculator />} />
         <Route path="/misc/car-total-cost-calculator" element={<CarTotalCostCalculator />} />
         <Route path="/misc/gas-vs-ev-cost-calculator" element={<GasVsEvCostCalculator />} />
+        <Route path="/misc/used-car-value-estimator" element={<UsedCarValueEstimator />} />
         <Route path="/misc/commute-cost-calculator" element={<CommuteCostCalculator />} />
         <Route path="/misc/pet-cost-calculator" element={<PetCostCalculator />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
