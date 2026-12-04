@@ -65,6 +65,7 @@ import {
   PieChart,
   Heart,
   GraduationCap,
+  Repeat,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -354,6 +355,7 @@ export const categories: CategoryInfo[] = [
       { id: 'dividend-yield-calculator', name: '股票分红收益率计算器', description: '按持股数量、买入均价、当前股价、每股年分红（支持税前/税后切换与 A 股持股期限红利税 20%/10%/0% 分档）、分红增长率、股价涨幅与持有年限，测算当前股息率、成本股息率、年税后分红、分红再投资复利总回报与年化回报、1–10 年分红累计与持仓市值变化及不同分红增长率对比', path: '/misc/dividend-yield-calculator', icon: TrendingUp, keywords: ['股票分红收益率计算器', '股息率计算器', '分红再投资计算器', '红利税计算', 'A股红利税', '成本股息率', '复利回报', '高股息投资', 'dividend yield calculator', 'drip calculator', 'dividend reinvestment', 'yield on cost', '配当利回り計算', '配当再投資', '株式配当シミュレーション'] },
       { id: 'car-insurance-calculator', name: '车险保费估算器', description: '按车辆购置价、车龄折旧、座位数、车主年龄驾龄、连续未出险年数、出险次数与城市档位，估算交强险与商业险各险种年保费明细、100万/200万/300万三者险对比、新能源车与燃油车保费差异及次年出险影响', path: '/misc/car-insurance-calculator', icon: ShieldCheck, keywords: ['车险保费估算器', '车险计算器', '交强险计算', '商业险保费', '车损险', '三者险保额对比', '未出险优惠', '新能源车险', 'car insurance calculator', 'auto insurance estimator', 'compulsory car insurance', '自動車保険計算', '車両保険シミュレーション'] },
       { id: 'net-worth-calculator', name: '家庭净资产计算器', description: '汇总家庭现金存款、理财投资、房产、车辆、公积金等资产与房贷、车贷、信用卡等负债，测算净资产、资产负债率、流动资产占比、同龄人中位数参考区间及财务健康度评分与配置建议', path: '/misc/net-worth-calculator', icon: Wallet, keywords: ['家庭净资产计算器', '净资产计算器', '资产负债表', '资产负债率', '财务健康度', '流动资产占比', '家庭资产配置', '同龄净资产', 'net worth calculator', 'household net worth', 'balance sheet calculator', 'debt to asset ratio', '純資産計算', '世帯純資産', 'バランスシート'] },
+      { id: 'subscription-cost-calculator', name: '订阅服务年度成本计算器', description: '汇总视频、音乐、云盘、软件、健身、杂志等所有订阅的月/年总支出与分类占比环形图，按使用频率自动标红月均使用 <1 次的闲置订阅并测算砍掉闲置年省金额、年付 vs 月付省钱对比及月度预算联动建议', path: '/misc/subscription-cost-calculator', icon: Repeat, keywords: ['订阅服务年度成本计算器', '订阅管理', '会员费用统计', '年度订阅账单', '闲置订阅识别', '年付月付对比', '单次使用成本', 'subscription cost calculator', 'subscription tracker', 'annual subscription cost', 'unused subscription', 'サブスク管理', 'サブスク年間コスト', '固定費見直し'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },

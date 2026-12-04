@@ -238,6 +238,7 @@ const InsuranceBudgetPlanner = lazy(() => import('./pages/misc/InsuranceBudgetPl
 const DividendYieldCalculator = lazy(() => import('./pages/misc/DividendYieldCalculator'))
 const CarInsuranceCalculator = lazy(() => import('./pages/misc/CarInsuranceCalculator'))
 const NetWorthCalculator = lazy(() => import('./pages/misc/NetWorthCalculator'))
+const SubscriptionCostCalculator = lazy(() => import('./pages/misc/SubscriptionCostCalculator'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -481,6 +482,7 @@ export default function App() {
         <Route path="/misc/dividend-yield-calculator" element={<DividendYieldCalculator />} />
         <Route path="/misc/car-insurance-calculator" element={<CarInsuranceCalculator />} />
         <Route path="/misc/net-worth-calculator" element={<NetWorthCalculator />} />
+        <Route path="/misc/subscription-cost-calculator" element={<SubscriptionCostCalculator />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
