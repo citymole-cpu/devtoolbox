@@ -241,6 +241,7 @@ const NetWorthCalculator = lazy(() => import('./pages/misc/NetWorthCalculator'))
 const SubscriptionCostCalculator = lazy(() => import('./pages/misc/SubscriptionCostCalculator'))
 const TakeoutVsCookingCalculator = lazy(() => import('./pages/misc/TakeoutVsCookingCalculator'))
 const GymMembershipCalculator = lazy(() => import('./pages/misc/GymMembershipCalculator'))
+const CoffeeTeaAnnualCostCalculator = lazy(() => import('./pages/misc/CoffeeTeaAnnualCostCalculator'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -487,6 +488,7 @@ export default function App() {
         <Route path="/misc/subscription-cost-calculator" element={<SubscriptionCostCalculator />} />
         <Route path="/misc/takeout-vs-cooking-calculator" element={<TakeoutVsCookingCalculator />} />
         <Route path="/misc/gym-membership-calculator" element={<GymMembershipCalculator />} />
+        <Route path="/misc/coffee-tea-annual-cost-calculator" element={<CoffeeTeaAnnualCostCalculator />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
