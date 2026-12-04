@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 215 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 216 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 215 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 216 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '215 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '216 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 215 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 216 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など215の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など216の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 215 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 216 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1139,6 +1139,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "takeout-vs-cooking-calculator": {
     "name": "Takeout vs. Home Cooking Cost Calculator",
     "description": "Compare monthly and annual takeout vs. home cooking costs on both cash-only and time-adjusted bases—with optimal hybrid ratio recommendations, high-takeout oil/salt alerts, and hourly wage sensitivity analysis"
+  },
+  "gym-membership-calculator": {
+    "name": "Gym Membership Value Calculator",
+    "description": "Compare gym annual, monthly, and drop-in passes against home workouts and outdoor running—with adherence-adjusted per-visit cost, annual breakeven visits, commute cost reversal check, and 3-year cumulative cost curve"
   }
 },
   'ja-JP': {
@@ -2001,6 +2005,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "takeout-vs-cooking-calculator": {
     "name": "外食・デリバリー vs 自炊コスト比較計算機",
     "description": "月間の外食回数・平均価格と自炊の食材費・調理時間・時給換算・光熱費から、現金ベースと時間コスト込みの両基準で月額/年額コストと節約額を比較し、最適な併用比率・健康アラート・時給感度分析を算出"
+  },
+  "gym-membership-calculator": {
+    "name": "ジム会員コスパ比較計算機",
+    "description": "ジムの年会員・月会員・都度払いと宅トレ・屋外ランニングを比較し、継続率反映後の実質1回単価、年会員の損益分岐回数、通勤コストによる逆転判定、3年間累計コスト推移曲線を算出"
   }
 }
 };

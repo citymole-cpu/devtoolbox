@@ -67,6 +67,7 @@ import {
   GraduationCap,
   Repeat,
   Utensils,
+  Dumbbell,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -358,6 +359,7 @@ export const categories: CategoryInfo[] = [
       { id: 'net-worth-calculator', name: '家庭净资产计算器', description: '汇总家庭现金存款、理财投资、房产、车辆、公积金等资产与房贷、车贷、信用卡等负债，测算净资产、资产负债率、流动资产占比、同龄人中位数参考区间及财务健康度评分与配置建议', path: '/misc/net-worth-calculator', icon: Wallet, keywords: ['家庭净资产计算器', '净资产计算器', '资产负债表', '资产负债率', '财务健康度', '流动资产占比', '家庭资产配置', '同龄净资产', 'net worth calculator', 'household net worth', 'balance sheet calculator', 'debt to asset ratio', '純資産計算', '世帯純資産', 'バランスシート'] },
       { id: 'subscription-cost-calculator', name: '订阅服务年度成本计算器', description: '汇总视频、音乐、云盘、软件、健身、杂志等所有订阅的月/年总支出与分类占比环形图，按使用频率自动标红月均使用 <1 次的闲置订阅并测算砍掉闲置年省金额、年付 vs 月付省钱对比及月度预算联动建议', path: '/misc/subscription-cost-calculator', icon: Repeat, keywords: ['订阅服务年度成本计算器', '订阅管理', '会员费用统计', '年度订阅账单', '闲置订阅识别', '年付月付对比', '单次使用成本', 'subscription cost calculator', 'subscription tracker', 'annual subscription cost', 'unused subscription', 'サブスク管理', 'サブスク年間コスト', '固定費見直し'] },
       { id: 'takeout-vs-cooking-calculator', name: '外卖 vs 自炊成本对比计算器', description: '输入每月外卖次数与客单价、自炊食材与水电厨具成本、单次做饭耗时与时薪估算，对比现金与含时间成本两种口径下的月/年支出与年省金额，输出最优混合比例建议、高频外卖健康提醒与时间成本敏感性分析', path: '/misc/takeout-vs-cooking-calculator', icon: Utensils, keywords: ['外卖自炊对比', '外卖vs自炊', '自己做饭省多少钱', '做饭时间成本', '备餐省钱', '餐饮开支对比', 'takeout vs cooking', 'cooking vs takeout calculator', 'meal prep savings', '自炊vs外食', '自炊コスト比較', '食費節約'] },
+      { id: 'gym-membership-calculator', name: '健身会员性价比计算器', description: '对比健身房年卡/月卡/次卡与居家健身、户外跑步的年总成本、按坚持率折算的实际单次成本、年卡回本最低去馆次数、不同坚持率临界点、通勤成本反转分析及 3 年累计成本曲线', path: '/misc/gym-membership-calculator', icon: Dumbbell, keywords: ['健身会员性价比计算器', '健身房年卡划算吗', '健身房回本次数', '年卡月卡次卡对比', '居家健身vs健身房', '健身成本计算器', 'gym membership calculator', 'gym vs home workout', 'gym breakeven visits', 'ジム会員コスパ', 'ジム年会費計算', '宅トレ比較'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
