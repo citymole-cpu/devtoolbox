@@ -68,6 +68,7 @@ import {
   Repeat,
   Utensils,
   Dumbbell,
+  Truck,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -362,6 +363,7 @@ export const categories: CategoryInfo[] = [
       { id: 'gym-membership-calculator', name: '健身会员性价比计算器', description: '对比健身房年卡/月卡/次卡与居家健身、户外跑步的年总成本、按坚持率折算的实际单次成本、年卡回本最低去馆次数、不同坚持率临界点、通勤成本反转分析及 3 年累计成本曲线', path: '/misc/gym-membership-calculator', icon: Dumbbell, keywords: ['健身会员性价比计算器', '健身房年卡划算吗', '健身房回本次数', '年卡月卡次卡对比', '居家健身vs健身房', '健身成本计算器', 'gym membership calculator', 'gym vs home workout', 'gym breakeven visits', 'ジム会員コスパ', 'ジム年会費計算', '宅トレ比較'] },
       { id: 'coffee-tea-annual-cost-calculator', name: '咖啡奶茶年度支出计算器', description: '按每周购买天数、咖啡与奶茶每日杯数及单杯均价（按 52 周计）测算当前年/月支出、单杯均价，并对比自制（豆茶+牛奶+耗材）与外带+会员券包方案年省金额，附减少购买频率省钱阶梯、月收入占比评级与控糖咖啡因提醒', path: '/misc/coffee-tea-annual-cost-calculator', icon: Coffee, keywords: ['咖啡奶茶年度支出计算器', '咖啡支出计算器', '奶茶花费统计', '拿铁因子计算', '自制咖啡成本', '咖啡券包对比', '年省多少钱', 'coffee tea annual cost calculator', 'coffee cost calculator', 'latte factor', 'bubble tea budget', 'コーヒー年間コスト', 'カフェ代節約', 'ラテマネー計算'] },
       { id: 'credit-card-cashback-calculator', name: '信用卡返现与积分价值计算器', description: '对比最多 3 张信用卡的分类返现（餐饮/超市/交通/其他）、积分规则与每万分估值、年费与免年费条件（刷满金额/次数），测算年净收益、最划算推荐、免年费缺口、月消费临界点与积分过期浪费提醒', path: '/misc/credit-card-cashback-calculator', icon: CreditCard, keywords: ['信用卡返现计算器', '信用卡积分价值', '信用卡对比', '免年费计算', '返现净收益', '分类返现', '积分过期提醒', 'credit card cashback calculator', 'credit card rewards calculator', 'points value', 'annual fee breakeven', 'クレジットカード還元計算', 'ポイント価値比較', '年会費損益分岐'] },
+      { id: 'moving-cost-calculator', name: '搬家成本计算器', description: '对比自己搬、请搬家公司与货拉拉式平台下单三种方式的总成本与优劣临界点，并测算搬家一次性总支出（含押金中介费）、新旧房租差额回本周期及搬家 Checklist 省钱提示', path: '/misc/moving-cost-calculator', icon: Truck, keywords: ['搬家成本计算器', '搬家费用计算器', '自己搬vs搬家公司', '货拉拉搬家费用', '搬家省钱', '房租差额回本', '搬家比价', 'moving cost calculator', 'moving budget calculator', 'diy vs movers', 'rent payback', '引越し費用計算', '引越し見積り比較', '家賃回収期間'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
