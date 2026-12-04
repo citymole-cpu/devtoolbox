@@ -231,6 +231,7 @@ const PetCostCalculator = lazy(() => import('./pages/misc/PetCostCalculator'))
 const RenovationBudgetPlanner = lazy(() => import('./pages/misc/RenovationBudgetPlanner'))
 const WeddingBudgetPlanner = lazy(() => import('./pages/misc/WeddingBudgetPlanner'))
 const EducationFundPlanner = lazy(() => import('./pages/misc/EducationFundPlanner'))
+const ChildRaisingCostCalculator = lazy(() => import('./pages/misc/ChildRaisingCostCalculator'))
 const EmergencyFundPlanner = lazy(() => import('./pages/misc/EmergencyFundPlanner'))
 const DownPaymentSavingsPlanner = lazy(() => import('./pages/misc/DownPaymentSavingsPlanner'))
 const InsuranceBudgetPlanner = lazy(() => import('./pages/misc/InsuranceBudgetPlanner'))
@@ -471,6 +472,7 @@ export default function App() {
         <Route path="/misc/renovation-budget-planner" element={<RenovationBudgetPlanner />} />
         <Route path="/misc/wedding-budget-planner" element={<WeddingBudgetPlanner />} />
         <Route path="/misc/education-fund-planner" element={<EducationFundPlanner />} />
+        <Route path="/misc/child-raising-cost-calculator" element={<ChildRaisingCostCalculator />} />
         <Route path="/misc/emergency-fund-planner" element={<EmergencyFundPlanner />} />
         <Route path="/misc/down-payment-savings-planner" element={<DownPaymentSavingsPlanner />} />
         <Route path="/misc/insurance-budget-planner" element={<InsuranceBudgetPlanner />} />
