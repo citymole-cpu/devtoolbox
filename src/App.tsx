@@ -248,6 +248,7 @@ const FreelanceRateCalculator = lazy(() => import('./pages/misc/FreelanceRateCal
 const StudyAbroadCostPlanner = lazy(() => import('./pages/misc/StudyAbroadCostPlanner'))
 const DrivingLicenseCostCalculator = lazy(() => import('./pages/misc/DrivingLicenseCostCalculator'))
 const HousekeepingCostCalculator = lazy(() => import('./pages/misc/HousekeepingCostCalculator'))
+const SavingsInvestmentComparison = lazy(() => import('./pages/misc/SavingsInvestmentComparison'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -501,6 +502,7 @@ export default function App() {
         <Route path="/misc/study-abroad-cost-planner" element={<StudyAbroadCostPlanner />} />
         <Route path="/misc/driving-license-cost-calculator" element={<DrivingLicenseCostCalculator />} />
         <Route path="/misc/housekeeping-cost-calculator" element={<HousekeepingCostCalculator />} />
+        <Route path="/misc/savings-investment-comparison" element={<SavingsInvestmentComparison />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
