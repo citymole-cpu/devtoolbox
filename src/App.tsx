@@ -254,6 +254,7 @@ const PostgraduateExamCostPlanner = lazy(() => import('./pages/misc/Postgraduate
 const CivilServiceExamCostPlanner = lazy(() => import('./pages/misc/CivilServiceExamCostPlanner'))
 const MaternityLeaveBenefitCalculator = lazy(() => import('./pages/misc/MaternityLeaveBenefitCalculator'))
 const HomeEvChargerCostCalculator = lazy(() => import('./pages/misc/HomeEvChargerCostCalculator'))
+const ElderlyCareCostPlanner = lazy(() => import('./pages/misc/ElderlyCareCostPlanner'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -513,6 +514,7 @@ export default function App() {
         <Route path="/misc/civil-service-exam-cost-planner" element={<CivilServiceExamCostPlanner />} />
         <Route path="/misc/maternity-leave-benefit-calculator" element={<MaternityLeaveBenefitCalculator />} />
         <Route path="/misc/home-ev-charger-cost-calculator" element={<HomeEvChargerCostCalculator />} />
+        <Route path="/misc/elderly-care-cost-planner" element={<ElderlyCareCostPlanner />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
