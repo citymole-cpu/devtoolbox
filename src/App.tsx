@@ -245,6 +245,7 @@ const CoffeeTeaAnnualCostCalculator = lazy(() => import('./pages/misc/CoffeeTeaA
 const CreditCardCashbackCalculator = lazy(() => import('./pages/misc/CreditCardCashbackCalculator'))
 const MovingCostCalculator = lazy(() => import('./pages/misc/MovingCostCalculator'))
 const FreelanceRateCalculator = lazy(() => import('./pages/misc/FreelanceRateCalculator'))
+const StudyAbroadCostPlanner = lazy(() => import('./pages/misc/StudyAbroadCostPlanner'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -495,6 +496,7 @@ export default function App() {
         <Route path="/misc/credit-card-cashback-calculator" element={<CreditCardCashbackCalculator />} />
         <Route path="/misc/moving-cost-calculator" element={<MovingCostCalculator />} />
         <Route path="/misc/freelance-rate-calculator" element={<FreelanceRateCalculator />} />
+        <Route path="/misc/study-abroad-cost-planner" element={<StudyAbroadCostPlanner />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
