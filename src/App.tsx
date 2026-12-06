@@ -256,6 +256,7 @@ const MaternityLeaveBenefitCalculator = lazy(() => import('./pages/misc/Maternit
 const HomeEvChargerCostCalculator = lazy(() => import('./pages/misc/HomeEvChargerCostCalculator'))
 const ElderlyCareCostPlanner = lazy(() => import('./pages/misc/ElderlyCareCostPlanner'))
 const PostpartumNewbornCostPlanner = lazy(() => import('./pages/misc/PostpartumNewbornCostPlanner'))
+const ExtracurricularTuitionPlanner = lazy(() => import('./pages/misc/ExtracurricularTuitionPlanner'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -517,6 +518,7 @@ export default function App() {
         <Route path="/misc/home-ev-charger-cost-calculator" element={<HomeEvChargerCostCalculator />} />
         <Route path="/misc/elderly-care-cost-planner" element={<ElderlyCareCostPlanner />} />
         <Route path="/misc/postpartum-newborn-cost-planner" element={<PostpartumNewbornCostPlanner />} />
+        <Route path="/misc/extracurricular-tuition-planner" element={<ExtracurricularTuitionPlanner />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
