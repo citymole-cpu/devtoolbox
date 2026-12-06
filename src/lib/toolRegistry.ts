@@ -73,6 +73,7 @@ import {
   Tent,
   Stethoscope,
   Wifi,
+  Luggage,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -386,6 +387,7 @@ export const categories: CategoryInfo[] = [
       { id: 'annual-health-checkup-cost-planner', name: '家庭年度体检费用规划计算器', description: '按家庭成员人数（1–6）与各自年龄段、体检机构类型、基础/标准/全面/高端套餐档位、肿瘤/心脑血管/胃肠镜/基因检测加项与医保商保报销比例，测算全家年度体检净费用、每人均摊、四档套餐横向对比、按年龄段建议加项清单及未来 3 年费用预估', path: '/misc/annual-health-checkup-cost-planner', icon: Stethoscope, keywords: ['家庭体检费用规划', '年度体检预算计算器', '体检套餐对比', '肿瘤早筛体检', '胃肠镜加项', '心脑血管体检', '医保商保体检报销', '老年人体检加项', 'annual health checkup cost planner', 'family health screening budget', 'medical checkup comparison', '家族健康診断費用計算', '人間ドック予算', '健診コース比較'] },
       { id: 'pet-medical-insurance-cost-planner', name: '宠物医疗与保险费用规划计算器', description: '按宠物类型（猫/狗）、体型、年龄段（幼年/成年/老年）、年度常规医疗（疫苗/驱虫/体检）、偶发医疗风险档位与一次性项目（绝育/牙科），测算年度医疗明细、对比不买/基础版/全面版宠物保险净支出与盈亏临界点及老年宠物 3 年费用增长曲线', path: '/misc/pet-medical-insurance-cost-planner', icon: PawPrint, keywords: ['宠物医疗费用规划', '宠物保险对比计算器', '宠物看病预算', '宠物医保划算吗', '宠物保险免赔额', '宠物保险盈亏临界点', '老年宠物医疗费用', '猫狗医疗预算', 'pet medical insurance cost planner', 'pet insurance breakeven calculator', 'vet cost planner', 'ペット医療費計算', 'ペット保険比較', 'シニアペット医療費'] },
       { id: 'broadband-mobile-plan-cost-comparison', name: '家庭宽带与手机套餐年费对比计算器', description: '按宽带速率档位（100M/300M/500M/1000M）、手机卡数量（1–6 张）与各卡套餐档位，横向对比单宽带+多卡分开办与融合套餐打包办（含副卡月费、首年合约折扣返费与超量流量）的年度总花费与每月均摊，测算融合反超盈亏临界点、1–6 张卡费用曲线与超量流量敏感度', path: '/misc/broadband-mobile-plan-cost-comparison', icon: Wifi, keywords: ['家庭宽带与手机套餐对比', '宽带手机套餐年费计算器', '融合套餐划算吗', '单宽带vs融合套餐', '家庭副卡费用', '手机套餐组合对比', '宽带年费计算', 'broadband mobile plan comparison', 'internet mobile bundle calculator', 'family phone plan comparison', '光回線スマホセット割比較', '通信費年間コスト計算', '家族回線シミュレーション'] },
+      { id: 'family-annual-travel-budget-planner', name: '家庭年度旅游预算规划计算器', description: '按年度出行次数（1–6 次）、每次成人与儿童人数、出行天数（1–30 天）、目的地档位（周边短途/国内长线/周边出境/远途出境）、人均每日参考花费与年度固定旅游支出，测算全年旅游总预算、分次费用明细、人均年花费与日均花费，附四种档位横向对比、1–6 次费用曲线及占家庭年收入 5%/10% 预警', path: '/misc/family-annual-travel-budget-planner', icon: Luggage, keywords: ['家庭年度旅游预算', '年度旅游规划计算器', '全家旅游预算', '多次出行旅游预算', '家庭年旅游花费', '旅游占收入比例预警', '周边短途国内长线出境对比', 'family annual travel budget planner', 'yearly family vacation budget', 'annual trip cost calculator', '家族年間旅行予算', '年間レジャー費計算', '旅行予算プランナー'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
