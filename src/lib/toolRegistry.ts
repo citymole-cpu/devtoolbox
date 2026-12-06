@@ -70,6 +70,7 @@ import {
   Dumbbell,
   Truck,
   Briefcase,
+  Tent,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -379,6 +380,7 @@ export const categories: CategoryInfo[] = [
       { id: 'elderly-care-cost-planner', name: '赡养老人成本规划计算器', description: '测算赡养父母的日常开支、医保后医疗自付、护理方式（自理/居家护工/住家保姆/养老院）与适老化改造预算，扣除父母养老金后按均摊/收入比例/自定义分摊子女承担额，附四种护理对比、5年医疗通胀曲线及应急医疗储备金建议', path: '/misc/elderly-care-cost-planner', icon: Heart, keywords: ['赡养老人成本规划计算器', '赡养父母费用', '养老护理预算', '护工住家保姆养老院对比', '子女赡养费分摊', '适老化改造预算', '应急医疗储备金', 'elderly care cost planner', 'parent care budget calculator', 'nursing home vs caregiver', 'eldercare cost split', '親の介護費用計算', '扶養コスト計画', '介護施設比較'] },
       { id: 'postpartum-newborn-cost-planner', name: '月子中心与新生儿首年费用规划计算器', description: '测算产后坐月子（居家自理/月嫂上门/月子中心/月子会所套餐档位）与新生儿首年全部花费（分娩医疗及医保生育险报销、一次性用品、纸尿裤、母乳/混合/奶粉喂养、一类/二类疫苗、早教游泳与育儿嫂），附三种月子方式对比、母乳vs奶粉年度差额与12个月资金准备计划表', path: '/misc/postpartum-newborn-cost-planner', icon: Baby, keywords: ['月子中心费用计算器', '月子会所费用', '新生儿首年费用', '坐月子预算', '月嫂 vs 月子中心', '婴儿首年花费规划', '奶粉纸尿裤预算', '二类疫苗预算', 'postpartum newborn cost planner', 'postpartum center cost', 'newborn first year budget', 'confinement cost calculator', '産後ケア費用計算', '新生児初年度コスト', '出産育児予算'] },
       { id: 'extracurricular-tuition-planner', name: '孩子课外培训班年费规划计算器', description: '测算孩子在学科辅导、英语、编程、钢琴、美术、体育、舞蹈等课外班上的年度总花费，支持按课时/按学期/按年包三种收费模式、多孩同报折扣、寒暑假集训与接送教材费、家庭收入占比与15%超支预警、全报/精选3门/只报兴趣类对比、按学期资金准备计划表与砍掉一门课可省金额排序', path: '/misc/extracurricular-tuition-planner', icon: GraduationCap, keywords: ['课外培训班年费规划计算器', '兴趣班费用计算器', '补习班预算', '课外班年度花费', '多孩报班折扣', '寒暑假集训预算', '培训支出占收入比', 'extracurricular tuition planner', 'after school class budget', 'tutoring cost calculator', 'kids activity budget', '習い事年間費用計算', '塾費用シミュレーション', '教育費予算管理'] },
+      { id: 'summer-camp-cost-planner', name: '孩子夏令营与研学费用规划计算器', description: '按孩子数量（1–4）、年龄段、营期天数（3–30天）、营地类型（本地日间营/国内住宿营/海外研学营/兴趣专项营）与城市档位参考价，测算营费、往返交通、装备保险与零花钱总费用及单孩日均花费，附多孩折扣、四种营地横向对比、天数费用曲线与家庭月收入占比预警', path: '/misc/summer-camp-cost-planner', icon: Tent, keywords: ['夏令营费用计算器', '研学费用规划', '暑期夏令营预算', '海外研学营费用', '本地日间营', '国内住宿营', '多孩夏令营折扣', 'summer camp cost planner', 'study tour budget', 'kids summer camp calculator', 'サマーキャンプ費用計算', '海外研修予算'] },
       { id: 'qr-decode', name: '二维码在线识别', description: '上传或拖拽二维码图片，纯前端秒级解码识别内容', path: '/misc/qr-decode', icon: Scan, keywords: ['二维码解码', '识别二维码', '扫码', 'qr decode', '二维码读取'] },
       { id: 'unit-converter', name: '单位换算器', description: '存储数据 (B/KB/MB/GB) 与前端 CSS (px/rem/em/vw) 单位换算', path: '/misc/unit-converter', icon: Scale, keywords: ['单位换算', 'rem转px', 'px转rem', '存储容量', '数据换算'] },
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
