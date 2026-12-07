@@ -75,6 +75,7 @@ import {
   Wifi,
   Luggage,
   Ruler,
+  Eye,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -400,6 +401,7 @@ export const categories: CategoryInfo[] = [
       { id: 'color', name: '颜色转换', description: 'HEX、RGB、HSL 颜色值互相转换', path: '/misc/color', icon: Palette, keywords: ['颜色', 'color', 'hex', 'rgb', 'hsl', '取色'] },
       { id: 'color-picker', name: '颜色选择器', description: '可视化取色面板（色相/饱和度/明度/透明度）、HEX/RGB/HSL/HSV 实时互转、5 种配色调色板生成与 WCAG 对比度预览', path: '/misc/color-picker', icon: Pipette, keywords: ['颜色选择器', '取色器', '调色板', 'color picker', 'palette', 'hex', 'rgb', 'hsl', 'hsv', 'rgba', 'hsla', '随机配色', 'tailwind', 'material', 'wcag', 'カラーピッカー'] },
       { id: 'contrast-checker', name: '颜色对比度检查', description: '按 WCAG 2.1 标准计算前景色与背景色对比度，实时校验 AA / AAA 无障碍评级与文本可读性预览', path: '/misc/contrast-checker', icon: Contrast, keywords: ['对比度', '颜色对比度', 'wcag', 'contrast', 'contrast checker', 'aa', 'aaa', '无障碍', 'accessibility', 'a11y', '前景色', '背景色', '可读性', 'コントラスト'] },
+      { id: 'color-blindness-simulator', name: '色盲模拟器', description: '预览颜色列表与本地图片在红色盲、绿色盲、蓝色盲和全色盲下的视觉效果，支持多色并排对比、Hex 复制与可区分配色建议', path: '/misc/color-blindness-simulator', icon: Eye, keywords: ['色盲模拟器', '色觉模拟', '红色盲', '绿色盲', '蓝色盲', '全色盲', '无障碍配色', 'color blindness simulator', 'protanopia', 'deuteranopia', 'tritanopia', 'achromatopsia', 'accessibility', 'a11y', '色覚シミュレーター', '色覚異常'] },
       { id: 'cron', name: 'Cron 表达式', description: 'Cron 定时表达式生成与解析', path: '/misc/cron', icon: Timer, keywords: ['cron', '定时', '表达式', '任务', 'schedule'] },
       { id: 'password', name: '密码生成', description: '随机密码与安全字符串生成', path: '/misc/password', icon: KeyRound, keywords: ['密码', 'password', '随机', '生成', 'random'] },
       { id: 'qrcode', name: '二维码生成', description: '将文本或网址转为二维码图片', path: '/misc/qrcode', icon: QrCode, keywords: ['二维码', 'qrcode', 'qr', '生成'] },

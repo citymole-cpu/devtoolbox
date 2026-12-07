@@ -165,6 +165,7 @@ const UnitConverter = lazy(() => import('./pages/misc/UnitConverter'))
 const ColorConverter = lazy(() => import('./pages/misc/ColorConverter'))
 const ColorPicker = lazy(() => import('./pages/misc/ColorPicker'))
 const ContrastChecker = lazy(() => import('./pages/misc/ContrastChecker'))
+const ColorBlindnessSimulator = lazy(() => import('./pages/misc/ColorBlindnessSimulator'))
 const CronGenerator = lazy(() => import('./pages/misc/CronGenerator'))
 const PasswordGenerator = lazy(() => import('./pages/misc/PasswordGenerator'))
 const QrCode = lazy(() => import('./pages/misc/QrCode'))
@@ -546,6 +547,7 @@ export default function App() {
         <Route path="/misc/kids-lucky-money-allowance-planner" element={<KidsLuckyMoneyAllowancePlanner />} />
         <Route path="/misc/family-red-packet-annual-planner" element={<FamilyRedPacketAnnualPlanner />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
+        <Route path="/misc/color-blindness-simulator" element={<ColorBlindnessSimulator />} />
 
         {/* 未知路径兜底回首页 */}
         <Route path="*" element={<Home />} />
