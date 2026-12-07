@@ -265,6 +265,7 @@ const BroadbandMobilePlanCostComparison = lazy(() => import('./pages/misc/Broadb
 const FamilyAnnualTravelBudgetPlanner = lazy(() => import('./pages/misc/FamilyAnnualTravelBudgetPlanner'))
 const ChildGrowthAssessmentCalculator = lazy(() => import('./pages/misc/ChildGrowthAssessmentCalculator'))
 const KidsLuckyMoneyAllowancePlanner = lazy(() => import('./pages/misc/KidsLuckyMoneyAllowancePlanner'))
+const FamilyRedPacketAnnualPlanner = lazy(() => import('./pages/misc/FamilyRedPacketAnnualPlanner'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
 
 export default function App() {
@@ -535,6 +536,7 @@ export default function App() {
         <Route path="/misc/family-annual-travel-budget-planner" element={<FamilyAnnualTravelBudgetPlanner />} />
         <Route path="/misc/child-growth-assessment-calculator" element={<ChildGrowthAssessmentCalculator />} />
         <Route path="/misc/kids-lucky-money-allowance-planner" element={<KidsLuckyMoneyAllowancePlanner />} />
+        <Route path="/misc/family-red-packet-annual-planner" element={<FamilyRedPacketAnnualPlanner />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
 
         {/* 未知路径兜底回首页 */}
