@@ -167,6 +167,7 @@ const ContrastChecker = lazy(() => import('./pages/misc/ContrastChecker'))
 const CronGenerator = lazy(() => import('./pages/misc/CronGenerator'))
 const PasswordGenerator = lazy(() => import('./pages/misc/PasswordGenerator'))
 const QrCode = lazy(() => import('./pages/misc/QrCode'))
+const QrCodeGenerator = lazy(() => import('./pages/misc/QrCodeGenerator'))
 const UserAgent = lazy(() => import('./pages/misc/UserAgent'))
 const BarcodeGenerator = lazy(() => import('./pages/misc/BarcodeGenerator'))
 const LunarCalendar = lazy(() => import('./pages/misc/LunarCalendar'))
@@ -439,6 +440,7 @@ export default function App() {
         <Route path="/misc/cron" element={<CronGenerator />} />
         <Route path="/misc/password" element={<PasswordGenerator />} />
         <Route path="/misc/qrcode" element={<QrCode />} />
+        <Route path="/misc/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/misc/user-agent" element={<UserAgent />} />
         <Route path="/misc/barcode" element={<BarcodeGenerator />} />
         <Route path="/misc/lunar" element={<LunarCalendar />} />

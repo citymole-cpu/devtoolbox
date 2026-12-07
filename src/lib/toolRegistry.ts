@@ -401,6 +401,7 @@ export const categories: CategoryInfo[] = [
       { id: 'cron', name: 'Cron 表达式', description: 'Cron 定时表达式生成与解析', path: '/misc/cron', icon: Timer, keywords: ['cron', '定时', '表达式', '任务', 'schedule'] },
       { id: 'password', name: '密码生成', description: '随机密码与安全字符串生成', path: '/misc/password', icon: KeyRound, keywords: ['密码', 'password', '随机', '生成', 'random'] },
       { id: 'qrcode', name: '二维码生成', description: '将文本或网址转为二维码图片', path: '/misc/qrcode', icon: QrCode, keywords: ['二维码', 'qrcode', 'qr', '生成'] },
+      { id: 'qr-code-generator', name: '二维码生成器（全功能）', description: '支持网址、纯文本、Wi-Fi 联网与电子名片 vCard 二维码生成，可调纠错等级、导出 256/512/1024px PNG、复制 SVG 代码并添加中心 Logo 占位区', path: '/misc/qr-code-generator', icon: QrCode, keywords: ['二维码生成器', 'qr code generator', 'wifi二维码', 'vcard名片二维码', 'svg二维码', '二维码下载', 'qrcode', 'qrコード生成'] },
       { id: 'user-agent', name: 'User-Agent 分析器', description: '分析当前或输入的 UA 浏览器、操作系统与设备', path: '/misc/user-agent', icon: Monitor, keywords: ['ua', 'user-agent', '浏览器', '操作系统', '设备', '解析'] },
       { id: 'barcode-gen', name: '条形码在线生成器', description: '纯前端 Code 128 条形码在线生成、尺寸调整与导出', path: '/misc/barcode', icon: Barcode, keywords: ['条形码', '条码', 'barcode', 'code128', '条形码生成'] },
       { id: 'lunar-calendar', name: '阴阳历与十二时辰', description: '农历公历互转、生肖干支纪年与古代十二时辰推算', path: '/misc/lunar', icon: Calendar, keywords: ['农历', '阴历', '阳历', '生肖', '时辰', '干支', '节气'] },
