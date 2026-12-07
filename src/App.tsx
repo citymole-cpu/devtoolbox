@@ -197,6 +197,7 @@ const DiscountCalculator = lazy(() => import('./pages/misc/DiscountCalculator'))
 const TipCalculator = lazy(() => import('./pages/misc/TipCalculator'))
 const SalaryCalculator = lazy(() => import('./pages/misc/SalaryCalculator'))
 const OvertimePayCalculator = lazy(() => import('./pages/misc/OvertimePayCalculator'))
+const AnnualLeaveCalculator = lazy(() => import('./pages/misc/AnnualLeaveCalculator'))
 const IncomeTaxCalculator = lazy(() => import('./pages/misc/IncomeTaxCalculator'))
 const LaborRemunerationTaxCalculator = lazy(() => import('./pages/misc/LaborRemunerationTaxCalculator'))
 const SpecialDeductionCalculator = lazy(() => import('./pages/misc/SpecialDeductionCalculator'))
@@ -471,6 +472,7 @@ export default function App() {
         <Route path="/misc/tip-calculator" element={<TipCalculator />} />
         <Route path="/misc/salary-calculator" element={<SalaryCalculator />} />
         <Route path="/misc/overtime-pay-calculator" element={<OvertimePayCalculator />} />
+        <Route path="/misc/annual-leave-calculator" element={<AnnualLeaveCalculator />} />
         <Route path="/misc/income-tax-calculator" element={<IncomeTaxCalculator />} />
         <Route path="/misc/labor-remuneration-tax-calculator" element={<LaborRemunerationTaxCalculator />} />
         <Route path="/misc/special-deduction-calculator" element={<SpecialDeductionCalculator />} />
