@@ -91,6 +91,7 @@ const XmlFormat = lazy(() => import('./pages/format/XmlFormat'))
 const FlexboxGenerator = lazy(() => import('./pages/css/FlexboxGenerator'))
 const GridGenerator = lazy(() => import('./pages/css/GridGenerator'))
 const CssGradientGenerator = lazy(() => import('./pages/css/CssGradientGenerator'))
+const CssEasingGenerator = lazy(() => import('./pages/css/CssEasingGenerator'))
 
 // Text Tools
 const TextDiff = lazy(() => import('./pages/text/TextDiff'))
@@ -362,6 +363,7 @@ export default function App() {
         <Route path="/css/flexbox" element={<FlexboxGenerator />} />
         <Route path="/css/grid" element={<GridGenerator />} />
         <Route path="/css/gradient-generator" element={<CssGradientGenerator />} />
+        <Route path="/css/easing-generator" element={<CssEasingGenerator />} />
 
         {/* Text */}
         <Route path="/text/diff" element={<TextDiff />} />

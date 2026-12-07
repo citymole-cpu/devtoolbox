@@ -222,6 +222,7 @@ export const categories: CategoryInfo[] = [
       { id: 'flexbox-generator', name: 'Flexbox 布局生成器', description: '可视化调整 Flexbox 容器属性，实时预览并生成 CSS 代码', path: '/css/flexbox', icon: Columns3, keywords: ['flexbox', 'flex', '弹性布局', 'css布局', 'flex-direction', 'justify-content'] },
       { id: 'grid-generator', name: 'Grid 布局生成器', description: '可视化配置 CSS Grid 行列、间距与对齐，实时预览并生成 CSS 代码', path: '/css/grid', icon: LayoutGrid, keywords: ['grid', 'css grid', '网格布局', 'css布局', 'grid-template', '响应式'] },
       { id: 'css-gradient-generator', name: 'CSS 渐变生成器', description: '可视化调配线性/径向多色标渐变，支持预设渐变、拖拽排序、-webkit- 前缀及导出 PNG', path: '/css/gradient-generator', icon: Palette, keywords: ['css', '渐变', 'linear-gradient', 'radial-gradient', 'gradient', '渐变生成', '色标', 'css渐变', 'グラデーション'] },
+      { id: 'css-easing-generator', name: 'CSS 缓动函数生成器', description: '可视化拖拽调校 cubic-bezier 缓动曲线，支持回弹过冲、实时动画对比预览与 CSS 代码一键复制', path: '/css/easing-generator', icon: Activity, keywords: ['css', 'easing', 'cubic-bezier', '缓动函数', '贝塞尔曲线', '动画曲线', 'transition', 'animation', 'ease-out', 'bounce', 'イージング'] },
     ],
   },
   {
