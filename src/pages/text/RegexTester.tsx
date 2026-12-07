@@ -1,343 +1,384 @@
-import { useState, useCallback, useMemo } from 'react';
-import { ToolPage } from '../../components/ToolPage';
-import { CopyButton } from '../../components/CopyButton';
-import { useI18n } from '../../components/I18nProvider';
-import type { Language } from '../../lib/i18n';
-import { Search, Tag, Hash, Replace } from 'lucide-react';
+import { useState, useCallback, useMemo } from 'react'
+import { Search, Tag, Hash, Replace, AlertCircle, Eraser, Sparkles } from 'lucide-react'
+import { ToolPage } from '../../components/ToolPage'
+import { CopyButton } from '../../components/CopyButton'
+import { useI18n } from '../../components/I18nProvider'
+import { regexTesterTranslations } from '../../lib/i18n'
+import {
+  FLAG_LIST,
+  REGEX_PRESETS,
+  createDefaultFlags,
+  evaluateRegex,
+  flagsToString,
+  parseFlagsString,
+  type FlagsState,
+  type RegexFlag,
+  type RegexPreset,
+  type RegexPresetId,
+} from '../../lib/regexTester'
 
-interface MatchResult {
-  match: string;
-  index: number;
-  groups: string[];
+interface GroupStyle {
+  mark: string
+  badge: string
 }
 
-interface RegexStrings {
-  presets: string;
-  presetEmail: string;
-  presetUrl: string;
-  presetMobile: string;
-  presetDate: string;
-  presetIpv4: string;
-  pattern: string;
-  patternPh: string;
-  testText: string;
-  testTextPh: string;
-  replacement: string;
-  replacementPh: string;
-  replaceResult: string;
-  highlight: string;
-  matches: string;
-  matchUnit: string;
-  noMatch: string;
-  colNo: string;
-  colMatch: string;
-  colIndex: string;
-  colGroups: string;
-  errorTitle: string;
+const FULL_MATCH_STYLE: GroupStyle = {
+  mark: 'bg-amber-200/80 text-amber-950 dark:bg-amber-400/35 dark:text-amber-100',
+  badge:
+    'bg-amber-100 text-amber-800 border-amber-300 dark:bg-amber-500/20 dark:text-amber-200 dark:border-amber-500/40',
 }
 
-const STRINGS: Record<Language, RegexStrings> = {
-  'zh-CN': {
-    presets: '常用正则',
-    presetEmail: '邮箱',
-    presetUrl: 'URL',
-    presetMobile: '中国手机号',
-    presetDate: '日期',
-    presetIpv4: 'IPv4 地址',
-    pattern: '正则表达式',
-    patternPh: '输入正则表达式...',
-    testText: '测试文本',
-    testTextPh: '输入要匹配的文本...',
-    replacement: '替换文本',
-    replacementPh: '输入替换内容，支持 $1、$& 等占位符...',
-    replaceResult: '替换结果',
-    highlight: '匹配高亮',
-    matches: '匹配结果',
-    matchUnit: '个匹配',
-    noMatch: '无匹配结果',
-    colNo: '#',
-    colMatch: '匹配内容',
-    colIndex: '位置',
-    colGroups: '捕获组',
-    errorTitle: '正则表达式无效',
+const CAPTURE_GROUP_STYLES: readonly GroupStyle[] = [
+  {
+    mark: 'bg-blue-200/85 text-blue-950 dark:bg-blue-500/40 dark:text-blue-100',
+    badge:
+      'bg-blue-100 text-blue-800 border-blue-300 dark:bg-blue-500/20 dark:text-blue-200 dark:border-blue-500/40',
   },
-  'en-US': {
-    presets: 'Common patterns',
-    presetEmail: 'Email',
-    presetUrl: 'URL',
-    presetMobile: 'Chinese mobile',
-    presetDate: 'Date',
-    presetIpv4: 'IPv4 address',
-    pattern: 'Regular expression',
-    patternPh: 'Enter a regular expression...',
-    testText: 'Test text',
-    testTextPh: 'Enter text to match against...',
-    replacement: 'Replacement',
-    replacementPh: 'Replacement text, supports $1, $& placeholders...',
-    replaceResult: 'Replace result',
-    highlight: 'Highlighted matches',
-    matches: 'Matches',
-    matchUnit: 'matches',
-    noMatch: 'No matches found',
-    colNo: '#',
-    colMatch: 'Match',
-    colIndex: 'Index',
-    colGroups: 'Capture groups',
-    errorTitle: 'Invalid regular expression',
+  {
+    mark: 'bg-emerald-200/85 text-emerald-950 dark:bg-emerald-500/40 dark:text-emerald-100',
+    badge:
+      'bg-emerald-100 text-emerald-800 border-emerald-300 dark:bg-emerald-500/20 dark:text-emerald-200 dark:border-emerald-500/40',
   },
-  'ja-JP': {
-    presets: 'よく使う正規表現',
-    presetEmail: 'メールアドレス',
-    presetUrl: 'URL',
-    presetMobile: '中国の携帯番号',
-    presetDate: '日付',
-    presetIpv4: 'IPv4 アドレス',
-    pattern: '正規表現',
-    patternPh: '正規表現を入力...',
-    testText: 'テストテキスト',
-    testTextPh: 'マッチさせたいテキストを入力...',
-    replacement: '置換文字列',
-    replacementPh: '置換後の文字列（$1、$& が使用可能）...',
-    replaceResult: '置換結果',
-    highlight: 'マッチのハイライト',
-    matches: 'マッチ結果',
-    matchUnit: '件の一致',
-    noMatch: '一致するものがありません',
-    colNo: '#',
-    colMatch: 'マッチ内容',
-    colIndex: '位置',
-    colGroups: 'キャプチャグループ',
-    errorTitle: '正規表現が無効です',
+  {
+    mark: 'bg-purple-200/85 text-purple-950 dark:bg-purple-500/40 dark:text-purple-100',
+    badge:
+      'bg-purple-100 text-purple-800 border-purple-300 dark:bg-purple-500/20 dark:text-purple-200 dark:border-purple-500/40',
   },
-};
+  {
+    mark: 'bg-rose-200/85 text-rose-950 dark:bg-rose-500/40 dark:text-rose-100',
+    badge:
+      'bg-rose-100 text-rose-800 border-rose-300 dark:bg-rose-500/20 dark:text-rose-200 dark:border-rose-500/40',
+  },
+  {
+    mark: 'bg-cyan-200/85 text-cyan-950 dark:bg-cyan-500/40 dark:text-cyan-100',
+    badge:
+      'bg-cyan-100 text-cyan-800 border-cyan-300 dark:bg-cyan-500/20 dark:text-cyan-200 dark:border-cyan-500/40',
+  },
+  {
+    mark: 'bg-orange-200/85 text-orange-950 dark:bg-orange-500/40 dark:text-orange-100',
+    badge:
+      'bg-orange-100 text-orange-800 border-orange-300 dark:bg-orange-500/20 dark:text-orange-200 dark:border-orange-500/40',
+  },
+]
 
-const COMMON_PATTERNS: { key: 'presetEmail' | 'presetUrl' | 'presetMobile' | 'presetDate' | 'presetIpv4'; pattern: string; flags: string }[] = [
-  { key: 'presetEmail', pattern: '^[\\w.-]+@[\\w.-]+\\.\\w+$', flags: 'gm' },
-  { key: 'presetUrl', pattern: 'https?://[^\\s]+', flags: 'g' },
-  { key: 'presetMobile', pattern: '^1[3-9]\\d{9}$', flags: 'gm' },
-  { key: 'presetDate', pattern: '\\d{4}[-/]\\d{2}[-/]\\d{2}', flags: 'g' },
-  { key: 'presetIpv4', pattern: '\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b', flags: 'g' },
-];
+function getGroupStyle(groupIndex: number): GroupStyle {
+  if (groupIndex <= 0) {
+    return FULL_MATCH_STYLE
+  }
+  return CAPTURE_GROUP_STYLES[(groupIndex - 1) % CAPTURE_GROUP_STYLES.length]
+}
 
-const FLAG_LIST = ['g', 'i', 'm', 's', 'u', 'y'] as const;
+const PRESET_LABEL_KEYS: Record<
+  RegexPresetId,
+  | 'presetEmail'
+  | 'presetUrl'
+  | 'presetMobile'
+  | 'presetDate'
+  | 'presetIpv4'
+  | 'presetChinese'
+  | 'presetIdCard'
+> = {
+  email: 'presetEmail',
+  url: 'presetUrl',
+  mobile: 'presetMobile',
+  date: 'presetDate',
+  ipv4: 'presetIpv4',
+  chinese: 'presetChinese',
+  idCard: 'presetIdCard',
+}
 
 export default function RegexTester() {
-  const { language } = useI18n();
-  const s = STRINGS[language];
-  const [pattern, setPattern] = useState('');
-  const [testString, setTestString] = useState('');
-  const [replacement, setReplacement] = useState('$1');
-  const [flags, setFlags] = useState<Record<string, boolean>>({
-    g: true,
-    i: false,
-    m: false,
-    s: false,
-    u: false,
-    y: false,
-  });
+  const { language } = useI18n()
+  const s = regexTesterTranslations[language]
 
-  const flagString = useMemo(() => {
-    return Object.entries(flags)
-      .filter(([, v]) => v)
-      .map(([k]) => k)
-      .join('');
-  }, [flags]);
+  const [pattern, setPattern] = useState('')
+  const [testString, setTestString] = useState('')
+  const [replacement, setReplacement] = useState('$1')
+  const [flags, setFlags] = useState<FlagsState>(createDefaultFlags)
+  const [activePresetId, setActivePresetId] = useState<RegexPresetId | null>(null)
 
-  const toggleFlag = useCallback((flag: string) => {
-    setFlags((prev) => ({ ...prev, [flag]: !prev[flag] }));
-  }, []);
+  const flagString = useMemo(() => flagsToString(flags), [flags])
 
-  const selectPreset = useCallback(
-    (preset: { pattern: string; flags: string }) => {
-      setPattern(preset.pattern);
-      const newFlags: Record<string, boolean> = { g: false, i: false, m: false, s: false, u: false, y: false };
-      for (const f of preset.flags) {
-        if (f in newFlags) newFlags[f] = true;
-      }
-      setFlags(newFlags);
-    },
-    []
-  );
+  const toggleFlag = useCallback((flag: RegexFlag) => {
+    setActivePresetId(null)
+    setFlags((prev) => ({ ...prev, [flag]: !prev[flag] }))
+  }, [])
 
-  const { matches, highlightedHtml, error, replaceResult } = useMemo(() => {
-    const empty = { matches: [] as MatchResult[], highlightedHtml: '', error: '', replaceResult: '' };
-    if (!pattern || !testString) {
-      return empty;
-    }
+  const selectPreset = useCallback((preset: RegexPreset) => {
+    setPattern(preset.pattern)
+    setFlags(parseFlagsString(preset.flags))
+    setTestString(preset.sampleText)
+    setActivePresetId(preset.id)
+  }, [])
 
-    try {
-      const regex = new RegExp(pattern, flagString);
+  const evaluation = useMemo(
+    () => evaluateRegex(pattern, flagString, testString, replacement),
+    [pattern, flagString, testString, replacement]
+  )
 
-      const results: MatchResult[] = [];
-      let match: RegExpExecArray | null;
-
-      if (flagString.includes('g')) {
-        while ((match = regex.exec(testString)) !== null) {
-          results.push({
-            match: match[0],
-            index: match.index,
-            groups: match.slice(1),
-          });
-          if (match[0].length === 0) regex.lastIndex++;
-        }
-      } else {
-        match = regex.exec(testString);
-        if (match) {
-          results.push({
-            match: match[0],
-            index: match.index,
-            groups: match.slice(1),
-          });
-        }
-      }
-
-      // Build highlighted HTML
-      let html = '';
-      let lastIndex = 0;
-      const sortedMatches = [...results].sort((a, b) => a.index - b.index);
-      for (const m of sortedMatches) {
-        const before = testString.slice(lastIndex, m.index);
-        html += escapeHtml(before);
-        html += `<mark class="bg-yellow-400/40 text-yellow-200 rounded px-0.5">${escapeHtml(m.match)}</mark>`;
-        lastIndex = m.index + m.match.length;
-      }
-      html += escapeHtml(testString.slice(lastIndex));
-
-      // Replace mode: same regex + replacement text
-      const replaceResult = testString.replace(new RegExp(pattern, flagString), replacement);
-
-      return { matches: results, highlightedHtml: html, error: '', replaceResult };
-    } catch (e) {
-      return { matches: [] as MatchResult[], highlightedHtml: '', error: (e as Error).message, replaceResult: '' };
-    }
-  }, [pattern, testString, flagString, replacement]);
+  const showResults = Boolean(testString && pattern && evaluation.valid)
 
   return (
-    <ToolPage title="正则表达式测试器" description="实时测试正则表达式，高亮匹配结果，查看捕获组与替换结果">
+    <ToolPage title={s.title} description={s.description}>
       <div className="space-y-4">
-        {/* Common patterns */}
-        <div className="space-y-2">
-          <label className="text-sm font-medium text-gray-300">{s.presets}</label>
+        {/* Quick presets with one-click sample fill */}
+        <div className="card p-4 space-y-2.5">
+          <div className="flex items-center gap-2 text-sm font-medium text-gray-700 dark:text-gray-300">
+            <Sparkles className="w-4 h-4 text-brand-500" />
+            <span>{s.presets}</span>
+          </div>
           <div className="flex flex-wrap gap-2">
-            {COMMON_PATTERNS.map((p) => (
-              <button
-                key={p.key}
-                onClick={() => selectPreset(p)}
-                className="px-3 py-1.5 text-xs bg-gray-700 hover:bg-gray-600 text-gray-300 rounded-full transition-colors"
-              >
-                {s[p.key]}
-              </button>
-            ))}
+            {REGEX_PRESETS.map((preset) => {
+              const isActive = activePresetId === preset.id
+              return (
+                <button
+                  key={preset.id}
+                  type="button"
+                  onClick={() => selectPreset(preset)}
+                  className={`px-3 py-1.5 text-xs font-medium rounded-full border transition-colors ${
+                    isActive
+                      ? 'bg-brand-600 text-white border-brand-600 dark:bg-brand-500 dark:border-brand-500'
+                      : 'bg-gray-100 hover:bg-gray-200 text-gray-700 border-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700 dark:text-gray-300 dark:border-gray-700'
+                  }`}
+                >
+                  {s[PRESET_LABEL_KEYS[preset.id]]}
+                </button>
+              )
+            })}
           </div>
         </div>
 
-        {/* Pattern input */}
-        <div className="space-y-2">
-          <label className="text-sm font-medium text-gray-300 flex items-center gap-2">
-            <Search className="w-4 h-4" />
-            {s.pattern}
+        {/* Pattern & flags */}
+        <div className="card p-4 space-y-3">
+          <label className="text-sm font-medium text-gray-700 dark:text-gray-300 flex items-center gap-2">
+            <Search className="w-4 h-4 text-brand-500" />
+            <span>{s.pattern}</span>
           </label>
           <div className="flex items-center gap-2">
-            <span className="text-gray-500 text-lg font-mono">/</span>
+            <span className="text-gray-400 dark:text-gray-500 text-lg font-mono select-none">/</span>
             <input
               type="text"
               value={pattern}
-              onChange={(e) => setPattern(e.target.value)}
-              className="flex-1 bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-gray-200 font-mono text-sm focus:outline-none focus:border-blue-500"
+              onChange={(e) => {
+                setActivePresetId(null)
+                setPattern(e.target.value)
+              }}
+              className="flex-1 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 text-gray-900 dark:text-gray-100 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500"
               placeholder={s.patternPh}
+              aria-label={s.pattern}
             />
-            <span className="text-gray-500 text-lg font-mono">/</span>
-            <span className="text-gray-400 font-mono text-sm min-w-[40px]">{flagString}</span>
+            <span className="text-gray-400 dark:text-gray-500 text-lg font-mono select-none">/</span>
+            <span className="text-gray-600 dark:text-gray-300 font-mono text-sm min-w-[44px] px-2 py-1 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-center">
+              {flagString || '—'}
+            </span>
           </div>
-          {/* Flag toggles */}
-          <div className="flex items-center gap-3">
+
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <span className="text-xs font-medium text-gray-500 dark:text-gray-400">
+              {s.flagsLabel}:
+            </span>
             {FLAG_LIST.map((f) => (
               <label
                 key={f}
-                className="flex items-center gap-1.5 cursor-pointer text-sm"
+                title={s.flagDesc[f]}
+                className="flex items-center gap-1.5 cursor-pointer text-sm text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-100"
               >
                 <input
                   type="checkbox"
                   checked={flags[f]}
                   onChange={() => toggleFlag(f)}
-                  className="rounded border-gray-600 bg-gray-800 text-blue-500 focus:ring-blue-500"
+                  className="rounded border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-brand-600 focus:ring-brand-500"
                 />
-                <span className="text-gray-300 font-mono">{f}</span>
+                <span className="font-mono font-semibold">{f}</span>
+                <span className="text-xs text-gray-500 dark:text-gray-400 hidden sm:inline">
+                  ({s.flagDesc[f]})
+                </span>
               </label>
             ))}
           </div>
+
+          {!evaluation.valid && (
+            <div
+              role="alert"
+              className="flex items-start gap-2 text-red-700 dark:text-red-300 text-sm bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-800 rounded-lg px-3 py-2"
+            >
+              <AlertCircle className="w-4 h-4 mt-0.5 flex-shrink-0" />
+              <span>
+                {s.errorTitle}: {evaluation.error}
+              </span>
+            </div>
+          )}
         </div>
 
-        {error && (
-          <div className="text-red-400 text-sm bg-red-900/20 border border-red-800 rounded-lg px-3 py-2">
-            {s.errorTitle}: {error}
+        {/* Test text */}
+        <div className="card p-4 space-y-2">
+          <div className="flex items-center justify-between gap-2">
+            <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+              {s.testText}
+            </label>
+            {testString && (
+              <button
+                type="button"
+                onClick={() => setTestString('')}
+                className="btn-ghost btn-sm text-xs inline-flex items-center gap-1"
+              >
+                <Eraser className="w-3.5 h-3.5" />
+                <span>{s.clearText}</span>
+              </button>
+            )}
           </div>
-        )}
-
-        {/* Test string */}
-        <div className="space-y-2">
-          <label className="text-sm font-medium text-gray-300">{s.testText}</label>
           <textarea
             value={testString}
             onChange={(e) => setTestString(e.target.value)}
-            className="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-gray-200 font-mono text-sm focus:outline-none focus:border-blue-500 min-h-[120px] resize-y"
+            className="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2.5 text-gray-900 dark:text-gray-100 placeholder:text-gray-400 dark:placeholder:text-gray-500 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 min-h-[120px] resize-y"
             placeholder={s.testTextPh}
+            aria-label={s.testText}
           />
         </div>
 
-        {/* Highlighted result */}
-        {testString && pattern && !error && (
-          <div className="space-y-2">
-            <label className="text-sm font-medium text-gray-300 flex items-center gap-2">
-              <Tag className="w-4 h-4" />
-              {s.highlight}
-              <CopyButton text={testString} />
-            </label>
-            <div
-              className="bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 font-mono text-sm text-gray-200 whitespace-pre-wrap break-all"
-              dangerouslySetInnerHTML={{ __html: highlightedHtml }}
-            />
+        {/* Highlighted result + capture group legend */}
+        {showResults && (
+          <div className="card p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="text-sm font-medium text-gray-700 dark:text-gray-300 flex items-center gap-2">
+                <Tag className="w-4 h-4 text-brand-500" />
+                <span>{s.highlight}</span>
+                <CopyButton text={testString} />
+              </div>
+
+              {evaluation.usedGroups.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                  <span className="text-gray-500 dark:text-gray-400 mr-1">{s.legendTitle}:</span>
+                  {evaluation.usedGroups.map((groupIdx) => {
+                    const style = getGroupStyle(groupIdx)
+                    return (
+                      <span
+                        key={groupIdx}
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border font-mono ${style.badge}`}
+                      >
+                        <span className="font-semibold">${groupIdx}</span>
+                        <span className="font-sans">
+                          {groupIdx === 0 ? s.fullMatchLabel : `${s.groupLabel} ${groupIdx}`}
+                        </span>
+                      </span>
+                    )
+                  })}
+                </div>
+              )}
+            </div>
+
+            <div className="bg-gray-50 dark:bg-gray-950/60 border border-gray-200 dark:border-gray-800 rounded-lg px-4 py-3 font-mono text-sm text-gray-900 dark:text-gray-100 whitespace-pre-wrap break-all leading-relaxed">
+              {evaluation.segments.map((seg, idx) => {
+                if (!seg.isMatch) {
+                  return <span key={idx}>{seg.text}</span>
+                }
+                const groupIdx = seg.groupIndex ?? 0
+                const style = getGroupStyle(groupIdx)
+                const title =
+                  groupIdx === 0
+                    ? `#${(seg.matchIndex ?? 0) + 1} · $0 (${s.fullMatchLabel})`
+                    : `#${(seg.matchIndex ?? 0) + 1} · $${groupIdx} (${s.groupLabel} ${groupIdx})`
+
+                if (seg.text === '') {
+                  return (
+                    <mark
+                      key={idx}
+                      title={title}
+                      className={`inline-block px-1 mx-0.5 rounded text-xs font-semibold ${style.mark}`}
+                    >
+                      ∅
+                    </mark>
+                  )
+                }
+
+                return (
+                  <mark key={idx} title={title} className={`rounded px-0.5 ${style.mark}`}>
+                    {seg.text}
+                  </mark>
+                )
+              })}
+            </div>
           </div>
         )}
 
-        {/* Match results */}
-        {testString && pattern && !error && (
-          <div className="space-y-2">
-            <label className="text-sm font-medium text-gray-300 flex items-center gap-2">
-              <Hash className="w-4 h-4" />
-              {s.matches}
-              <span className="text-blue-400">({matches.length} {s.matchUnit})</span>
-            </label>
-            {matches.length > 0 ? (
-              <div className="bg-gray-800 border border-gray-700 rounded-lg overflow-hidden">
+        {/* Match results table */}
+        {showResults && (
+          <div className="card p-4 space-y-3">
+            <div className="text-sm font-medium text-gray-700 dark:text-gray-300 flex items-center gap-2">
+              <Hash className="w-4 h-4 text-brand-500" />
+              <span>{s.matches}</span>
+              <span className="text-brand-600 dark:text-brand-400 font-semibold">
+                ({evaluation.matches.length} {s.matchUnit})
+              </span>
+            </div>
+
+            {evaluation.matches.length > 0 ? (
+              <div className="border border-gray-200 dark:border-gray-800 rounded-lg overflow-x-auto">
                 <table className="w-full text-sm">
                   <thead>
-                    <tr className="border-b border-gray-700 text-gray-400">
-                      <th className="px-3 py-2 text-left">{s.colNo}</th>
-                      <th className="px-3 py-2 text-left">{s.colMatch}</th>
-                      <th className="px-3 py-2 text-left">{s.colIndex}</th>
-                      <th className="px-3 py-2 text-left">{s.colGroups}</th>
+                    <tr className="bg-gray-50 dark:bg-gray-800/70 border-b border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300">
+                      <th className="px-3 py-2 text-left font-medium">{s.colNo}</th>
+                      <th className="px-3 py-2 text-left font-medium">{s.colMatch}</th>
+                      <th className="px-3 py-2 text-left font-medium whitespace-nowrap">
+                        {s.colRange}
+                      </th>
+                      <th className="px-3 py-2 text-left font-medium">{s.colGroups}</th>
                     </tr>
                   </thead>
-                  <tbody>
-                    {matches.map((m, i) => (
-                      <tr key={i} className="border-b border-gray-700/50 text-gray-300">
-                        <td className="px-3 py-2 text-gray-500">{i + 1}</td>
-                        <td className="px-3 py-2 font-mono text-yellow-300">
+                  <tbody className="divide-y divide-gray-200 dark:divide-gray-800">
+                    {evaluation.matches.map((m, i) => (
+                      <tr
+                        key={i}
+                        className="text-gray-800 dark:text-gray-200 hover:bg-gray-50/70 dark:hover:bg-gray-800/40"
+                      >
+                        <td className="px-3 py-2 text-gray-500 dark:text-gray-400 font-mono">
+                          {i + 1}
+                        </td>
+                        <td className="px-3 py-2 font-mono">
                           <div className="flex items-center gap-2">
-                            {m.match}
+                            {m.match ? (
+                              <span
+                                className={`px-1.5 py-0.5 rounded border text-xs break-all ${FULL_MATCH_STYLE.badge}`}
+                              >
+                                {m.match}
+                              </span>
+                            ) : (
+                              <span className="text-xs italic text-gray-400 dark:text-gray-500">
+                                {s.emptyMatch}
+                              </span>
+                            )}
                             <CopyButton text={m.match} />
                           </div>
                         </td>
-                        <td className="px-3 py-2 text-gray-400">{m.index}</td>
-                        <td className="px-3 py-2 font-mono text-green-400">
-                          {m.groups.length > 0
-                            ? m.groups.map((g, gi) => (
-                                <span key={gi} className="mr-2">
-                                  ${gi + 1}: {g ?? 'undefined'}
-                                </span>
-                              ))
-                            : '-'}
+                        <td className="px-3 py-2 text-gray-600 dark:text-gray-300 font-mono whitespace-nowrap">
+                          {m.index} – {m.endIndex}
+                        </td>
+                        <td className="px-3 py-2 font-mono">
+                          {m.captureGroups.length > 0 ? (
+                            <div className="flex flex-wrap gap-1.5">
+                              {m.captureGroups.map((cg) => {
+                                const style = getGroupStyle(cg.groupIndex)
+                                const rangeTip =
+                                  cg.start !== null && cg.end !== null
+                                    ? `${cg.start} – ${cg.end}`
+                                    : undefined
+                                return (
+                                  <span
+                                    key={cg.groupIndex}
+                                    title={rangeTip}
+                                    className={`inline-flex items-center gap-1 px-2 py-0.5 rounded border text-xs ${style.badge}`}
+                                  >
+                                    <span className="font-semibold">${cg.groupIndex}:</span>
+                                    <span className="break-all">
+                                      {cg.value ?? s.undefinedGroup}
+                                    </span>
+                                  </span>
+                                )
+                              })}
+                            </div>
+                          ) : (
+                            <span className="text-gray-400 dark:text-gray-500">—</span>
+                          )}
                         </td>
                       </tr>
                     ))}
@@ -345,46 +386,40 @@ export default function RegexTester() {
                 </table>
               </div>
             ) : (
-              <div className="text-gray-500 text-sm bg-gray-800 border border-gray-700 rounded-lg px-4 py-3">
+              <div className="text-gray-500 dark:text-gray-400 text-sm bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-800 rounded-lg px-4 py-3">
                 {s.noMatch}
               </div>
             )}
           </div>
         )}
 
-        {/* Replace mode */}
-        {testString && pattern && !error && (
-          <div className="space-y-2">
-            <label className="text-sm font-medium text-gray-300 flex items-center gap-2">
-              <Replace className="w-4 h-4" />
-              {s.replacement}
+        {/* Replace preview */}
+        {showResults && (
+          <div className="card p-4 space-y-3">
+            <label className="text-sm font-medium text-gray-700 dark:text-gray-300 flex items-center gap-2">
+              <Replace className="w-4 h-4 text-brand-500" />
+              <span>{s.replacement}</span>
             </label>
             <input
               type="text"
               value={replacement}
               onChange={(e) => setReplacement(e.target.value)}
-              className="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-gray-200 font-mono text-sm focus:outline-none focus:border-blue-500"
+              className="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 text-gray-900 dark:text-gray-100 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500"
               placeholder={s.replacementPh}
+              aria-label={s.replacement}
             />
-            <label className="text-sm font-medium text-gray-300 flex items-center gap-2">
-              {s.replaceResult}
-              <CopyButton text={replaceResult} />
-            </label>
-            <div className="bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 font-mono text-sm text-gray-200 whitespace-pre-wrap break-all">
-              {replaceResult}
+            <div className="flex items-center justify-between">
+              <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                {s.replaceResult}
+              </span>
+              <CopyButton text={evaluation.replaceResult} />
+            </div>
+            <div className="bg-gray-50 dark:bg-gray-950/60 border border-gray-200 dark:border-gray-800 rounded-lg px-4 py-3 font-mono text-sm text-gray-900 dark:text-gray-100 whitespace-pre-wrap break-all">
+              {evaluation.replaceResult}
             </div>
           </div>
         )}
       </div>
     </ToolPage>
-  );
-}
-
-function escapeHtml(text: string): string {
-  return text
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#039;');
+  )
 }

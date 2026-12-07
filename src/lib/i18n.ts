@@ -502,7 +502,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "regex-tester": {
     "name": "Regex Tester",
-    "description": "Realtime regex testing, match highlighting, capture groups & replace"
+    "description": "Realtime regex testing, capture group color highlighting, positions & replace"
   },
   "text-stats": {
     "name": "Text Word Counter",
@@ -1476,7 +1476,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "regex-tester": {
     "name": "正規表現テスター",
-    "description": "リアルタイム正規表現マッチング・置換テスター"
+    "description": "リアルタイム正規表現テスト、グループ別色分けハイライト、位置表示・置換"
   },
   "text-stats": {
     "name": "文字数・単語数カウント",
@@ -2342,5 +2342,178 @@ export const countdownTranslations: Record<Language, CountdownTranslation> = {
     errMinutesRange: '分は 0〜59 の範囲で入力してください',
     errSecondsRange: '秒は 0〜59 の範囲で入力してください',
     errZeroDuration: '合計時間は 1 秒以上にしてください',
+  },
+};
+
+export interface RegexTesterTranslation {
+  title: string;
+  description: string;
+  presets: string;
+  presetsHint: string;
+  presetEmail: string;
+  presetUrl: string;
+  presetMobile: string;
+  presetDate: string;
+  presetIpv4: string;
+  presetChinese: string;
+  presetIdCard: string;
+  pattern: string;
+  patternPh: string;
+  flagsLabel: string;
+  flagDesc: Record<'g' | 'i' | 'm' | 's' | 'u' | 'y', string>;
+  testText: string;
+  testTextPh: string;
+  clearText: string;
+  highlight: string;
+  legendTitle: string;
+  fullMatchLabel: string;
+  groupLabel: string;
+  matches: string;
+  matchUnit: string;
+  noMatch: string;
+  colNo: string;
+  colMatch: string;
+  colRange: string;
+  colGroups: string;
+  emptyMatch: string;
+  undefinedGroup: string;
+  replacement: string;
+  replacementPh: string;
+  replaceResult: string;
+  errorTitle: string;
+}
+
+export const regexTesterTranslations: Record<Language, RegexTesterTranslation> = {
+  'zh-CN': {
+    title: '正则表达式测试器',
+    description: '实时测试正则表达式，区分着色高亮捕获组，查看起止位置与替换结果',
+    presets: '速查预设（点击一键填入表达式与示例文本）',
+    presetsHint: '内置常用正则模板及对应示例文本',
+    presetEmail: '邮箱',
+    presetUrl: 'URL 链接',
+    presetMobile: '中国手机号',
+    presetDate: '日期（含捕获组）',
+    presetIpv4: 'IPv4 地址',
+    presetChinese: '中文字符',
+    presetIdCard: '身份证号',
+    pattern: '正则表达式',
+    patternPh: '输入正则表达式...',
+    flagsLabel: '修饰符',
+    flagDesc: {
+      g: '全局匹配',
+      i: '忽略大小写',
+      m: '多行模式',
+      s: '点号匹配换行',
+      u: 'Unicode 模式',
+      y: '粘连匹配',
+    },
+    testText: '测试文本',
+    testTextPh: '输入要匹配的文本，或点击上方速查预设一键填入示例...',
+    clearText: '清空文本',
+    highlight: '匹配高亮',
+    legendTitle: '颜色图例',
+    fullMatchLabel: '完整匹配',
+    groupLabel: '捕获组',
+    matches: '匹配结果',
+    matchUnit: '个匹配',
+    noMatch: '无匹配结果',
+    colNo: '#',
+    colMatch: '匹配内容',
+    colRange: '起止位置',
+    colGroups: '捕获组',
+    emptyMatch: '空匹配',
+    undefinedGroup: '未匹配',
+    replacement: '替换文本',
+    replacementPh: '输入替换内容，支持 $1、$& 等占位符...',
+    replaceResult: '替换结果',
+    errorTitle: '正则表达式无效',
+  },
+  'en-US': {
+    title: 'Regex Tester',
+    description: 'Test regular expressions in real time with color-coded capture groups, positions & replacement preview',
+    presets: 'Quick Presets (Click to fill pattern & sample text)',
+    presetsHint: 'Built-in common regex templates with sample text',
+    presetEmail: 'Email',
+    presetUrl: 'URL',
+    presetMobile: 'Chinese Mobile',
+    presetDate: 'Date (with groups)',
+    presetIpv4: 'IPv4 Address',
+    presetChinese: 'Chinese Characters',
+    presetIdCard: 'Chinese ID Card',
+    pattern: 'Regular Expression',
+    patternPh: 'Enter a regular expression...',
+    flagsLabel: 'Flags',
+    flagDesc: {
+      g: 'Global search',
+      i: 'Case-insensitive',
+      m: 'Multiline',
+      s: 'Dotall (dot matches newline)',
+      u: 'Unicode',
+      y: 'Sticky',
+    },
+    testText: 'Test Text',
+    testTextPh: 'Enter text to match against, or click a preset above to fill sample text...',
+    clearText: 'Clear',
+    highlight: 'Highlighted Matches',
+    legendTitle: 'Color Legend',
+    fullMatchLabel: 'Full Match',
+    groupLabel: 'Group',
+    matches: 'Matches',
+    matchUnit: 'matches',
+    noMatch: 'No matches found',
+    colNo: '#',
+    colMatch: 'Match',
+    colRange: 'Start–End',
+    colGroups: 'Capture Groups',
+    emptyMatch: 'empty',
+    undefinedGroup: 'unmatched',
+    replacement: 'Replacement',
+    replacementPh: 'Replacement text, supports $1, $& placeholders...',
+    replaceResult: 'Replace Result',
+    errorTitle: 'Invalid regular expression',
+  },
+  'ja-JP': {
+    title: '正規表現テスター',
+    description: '正規表現をリアルタイムでテストし、キャプチャグループを色分け表示・開始終了位置・置換結果を確認',
+    presets: 'クイックプリセット（クリックで正規表現とサンプルを一括入力）',
+    presetsHint: 'よく使う正規表現テンプレートとサンプルテキスト',
+    presetEmail: 'メールアドレス',
+    presetUrl: 'URL',
+    presetMobile: '中国の携帯番号',
+    presetDate: '日付（グループ付き）',
+    presetIpv4: 'IPv4 アドレス',
+    presetChinese: '中国語文字（漢字）',
+    presetIdCard: '中国身分証番号',
+    pattern: '正規表現',
+    patternPh: '正規表現を入力...',
+    flagsLabel: 'フラグ',
+    flagDesc: {
+      g: 'グローバル検索',
+      i: '大文字・小文字を区別しない',
+      m: '複数行モード',
+      s: 'ドットが改行に一致',
+      u: 'Unicode モード',
+      y: 'スティッキー一致',
+    },
+    testText: 'テストテキスト',
+    testTextPh: 'マッチさせたいテキストを入力、または上のプリセットをクリックしてサンプルを入力...',
+    clearText: 'クリア',
+    highlight: 'マッチのハイライト',
+    legendTitle: 'カラー凡例',
+    fullMatchLabel: '全体一致',
+    groupLabel: 'グループ',
+    matches: 'マッチ結果',
+    matchUnit: '件の一致',
+    noMatch: '一致するものがありません',
+    colNo: '#',
+    colMatch: 'マッチ内容',
+    colRange: '開始–終了位置',
+    colGroups: 'キャプチャグループ',
+    emptyMatch: '空一致',
+    undefinedGroup: '未一致',
+    replacement: '置換文字列',
+    replacementPh: '置換後の文字列（$1、$& が使用可能）...',
+    replaceResult: '置換結果',
+    errorTitle: '正規表現が無効です',
   },
 };
