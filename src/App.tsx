@@ -115,6 +115,7 @@ const RandomGenerator = lazy(() => import('./pages/text/RandomGenerator'))
 const LoremIpsum = lazy(() => import('./pages/text/LoremIpsum'))
 const SlugGenerator = lazy(() => import('./pages/text/SlugGenerator'))
 const MarkdownTable = lazy(() => import('./pages/text/MarkdownTable'))
+const YamlToJson = lazy(() => import('./pages/text/YamlToJson'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -391,6 +392,7 @@ export default function App() {
         <Route path="/text/lorem-ipsum" element={<LoremIpsum />} />
         <Route path="/text/slug" element={<SlugGenerator />} />
         <Route path="/text/markdown-table" element={<MarkdownTable />} />
+        <Route path="/text/yaml-to-json" element={<YamlToJson />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />
