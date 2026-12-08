@@ -17,6 +17,7 @@ const JsonToTypescript = lazy(() => import('./pages/json/JsonToTypescript'))
 const JsonToGo = lazy(() => import('./pages/json/JsonToGo'))
 const JsonToJava = lazy(() => import('./pages/json/JsonToJava'))
 const JsonToCSharp = lazy(() => import('./pages/json/JsonToCSharp'))
+const JsonToRust = lazy(() => import('./pages/json/JsonToRust'))
 const JsonSchema = lazy(() => import('./pages/json/JsonSchema'))
 
 // Convert Tools
@@ -291,6 +292,7 @@ export default function App() {
         <Route path="/json/to-go" element={<JsonToGo />} />
         <Route path="/json/to-java" element={<JsonToJava />} />
         <Route path="/json/to-csharp" element={<JsonToCSharp />} />
+        <Route path="/json/json-to-rust" element={<JsonToRust />} />
         <Route path="/json/schema" element={<JsonSchema />} />
 
         {/* Convert */}

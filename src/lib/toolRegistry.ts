@@ -113,6 +113,7 @@ export const categories: CategoryInfo[] = [
       { id: 'json-to-go', name: 'JSON → Go Struct', description: '从 JSON 生成 Go 语言结构体', path: '/json/to-go', icon: FileCode2, keywords: ['json', 'go', 'golang', 'struct', '结构体'] },
       { id: 'json-to-java', name: 'JSON → Java Class', description: '从 JSON 生成 Java 实体类', path: '/json/to-java', icon: Coffee, keywords: ['json', 'java', 'class', '实体类', 'pojo'] },
       { id: 'json-to-csharp', name: 'JSON → C# Class', description: '从 JSON 生成 C# 实体类', path: '/json/to-csharp', icon: FileCode, keywords: ['json', 'c#', 'csharp', 'class', '实体类', 'dotnet'] },
+      { id: 'json-to-rust', name: 'JSON 转 Rust 结构体', description: '从 JSON 生成带 serde 注解的 Rust struct 定义，支持嵌套结构体与数组类型推断', path: '/json/json-to-rust', icon: FileCode2, keywords: ['json', 'rust', 'struct', '结构体', 'serde', 'serialize', 'deserialize', 'json转rust', 'json to rust'] },
       { id: 'json-schema', name: 'JSON Schema', description: '从 JSON 数据生成 JSON Schema 定义', path: '/json/schema', icon: FileJson2, keywords: ['json', 'schema', '模式', '定义'] },
     ],
   },
