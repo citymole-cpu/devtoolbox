@@ -119,6 +119,7 @@ const SlugGenerator = lazy(() => import('./pages/text/SlugGenerator'))
 const MarkdownTable = lazy(() => import('./pages/text/MarkdownTable'))
 const YamlToJson = lazy(() => import('./pages/text/YamlToJson'))
 const TextPasswordGenerator = lazy(() => import('./pages/text/PasswordGenerator'))
+const DiffChecker = lazy(() => import('./pages/text/DiffChecker'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -399,6 +400,7 @@ export default function App() {
         <Route path="/text/markdown-table" element={<MarkdownTable />} />
         <Route path="/text/yaml-to-json" element={<YamlToJson />} />
         <Route path="/text/password-generator" element={<TextPasswordGenerator />} />
+        <Route path="/text/diff-checker" element={<DiffChecker />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />
