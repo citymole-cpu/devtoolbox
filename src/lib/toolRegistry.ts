@@ -256,6 +256,7 @@ export const categories: CategoryInfo[] = [
       { id: 'slug', name: 'Slug 生成器', description: '标题转 URL 友好短链接：中文自动转拼音，去除特殊字符', path: '/text/slug', icon: Link, keywords: ['slug', '短链接', 'url别名', '拼音转slug', '标题转链接', 'seo'] },
       { id: 'markdown-table', name: 'Markdown 表格生成器', description: '可视化编辑表格，一键生成标准 Markdown 表格，支持 CSV 粘贴导入', path: '/text/markdown-table', icon: Table, keywords: ['markdown', '表格', 'table', 'md表格', 'csv', '表格生成', 'markdown表格'] },
       { id: 'yaml-to-json', name: 'YAML 转 JSON', description: '将 YAML 配置解析并转换为格式化 JSON，支持锚点别名展开、多行字符串与可选 _comment 注释保留', path: '/text/yaml-to-json', icon: FileJson2, keywords: ['yaml', 'json', 'yaml转json', 'yaml to json', 'yml', '配置转换', '锚点', '格式化'] },
+      { id: 'password-generator', name: '密码生成器', description: '使用密码学安全随机数生成高强度随机密码，支持长度 4–64、字符集开关、排重与易混淆排除、熵值与破解时间估算及一键预设', path: '/text/password-generator', icon: KeyRound, keywords: ['密码生成器', '随机密码', '密码', '强密码', 'pin', 'password generator', 'random password', 'strong password', 'entropy', 'パスワード生成'] },
     ],
   },
   {
