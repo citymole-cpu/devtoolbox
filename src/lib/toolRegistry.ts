@@ -259,6 +259,7 @@ export const categories: CategoryInfo[] = [
       { id: 'json-to-yaml', name: 'JSON 转 YAML', description: '将 JSON 数据一键转换为规范 YAML，支持嵌套对象数组、特殊字符转义、缩进与空值处理选项', path: '/text/json-to-yaml', icon: FileCode2, keywords: ['json', 'yaml', 'json转yaml', 'json to yaml', 'yml', '配置转换', '序列化', 'フォーマット変換'] },
       { id: 'password-generator', name: '密码生成器', description: '使用密码学安全随机数生成高强度随机密码，支持长度 4–64、字符集开关、排重与易混淆排除、熵值与破解时间估算及一键预设', path: '/text/password-generator', icon: KeyRound, keywords: ['密码生成器', '随机密码', '密码', '强密码', 'pin', 'password generator', 'random password', 'strong password', 'entropy', 'パスワード生成'] },
       { id: 'diff-checker', name: '文本差异对比', description: '并排对比两段代码、文案或配置的差异，支持行级/词级高亮、行号对齐、差异跳转、相似度统计与报告导出', path: '/text/diff-checker', icon: GitCompareArrows, keywords: ['文本对比', '差异对比', 'diff', 'diff checker', 'text diff', '并排对比', '代码对比', '行级对比', '词级对比', '差分比較'] },
+      { id: 'word-counter', name: '字数统计器', description: '实时统计字符数（计/不计空格）、中文字符、英文单词、行数、段落数、句子数、中英阅读时长与 Top 10 频率分析', path: '/text/word-counter', icon: FileText, keywords: ['字数统计', '字符统计', '阅读时长', '词频', '字频', 'word counter', 'word count', 'character count', 'reading time', '文字数カウント'] },
     ],
   },
   {
