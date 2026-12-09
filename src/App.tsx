@@ -195,6 +195,7 @@ const PerceptionLab = lazy(() => import('./pages/misc/PerceptionLab'))
 const DiskBandwidthCalc = lazy(() => import('./pages/misc/DiskBandwidthCalc'))
 const HealthCalculator = lazy(() => import('./pages/misc/HealthCalculator'))
 const TimerLuckyDraw = lazy(() => import('./pages/misc/TimerLuckyDraw'))
+const Stopwatch = lazy(() => import('./pages/misc/Stopwatch'))
 const PomodoroTimer = lazy(() => import('./pages/misc/PomodoroTimer'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
@@ -486,6 +487,7 @@ export default function App() {
         <Route path="/misc/disk-calc" element={<DiskBandwidthCalc />} />
         <Route path="/misc/health" element={<HealthCalculator />} />
         <Route path="/misc/timer-lucky" element={<TimerLuckyDraw />} />
+        <Route path="/misc/stopwatch" element={<Stopwatch />} />
         <Route path="/misc/pomodoro-timer" element={<PomodoroTimer />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
