@@ -1196,6 +1196,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/text/csv-to-json</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/text/dbc-sbc</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
