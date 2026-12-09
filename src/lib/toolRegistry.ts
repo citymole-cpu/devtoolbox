@@ -262,6 +262,7 @@ export const categories: CategoryInfo[] = [
       { id: 'word-counter', name: '字数统计器', description: '实时统计字符数（计/不计空格）、中文字符、英文单词、行数、段落数、句子数、中英阅读时长与 Top 10 频率分析', path: '/text/word-counter', icon: FileText, keywords: ['字数统计', '字符统计', '阅读时长', '词频', '字频', 'word counter', 'word count', 'character count', 'reading time', '文字数カウント'] },
       { id: 'color-converter', name: '颜色格式转换器', description: 'HEX、RGB、HSL、HSV 与 CSS 变量五种格式实时互转，支持 WCAG AA/AAA 对比度检测、配色建议与最近颜色保存', path: '/text/color-converter', icon: Palette, keywords: ['颜色格式转换', '颜色转换', 'color converter', 'hex', 'rgb', 'hsl', 'hsv', 'css变量', 'wcag', '对比度', '配色', 'カラー変換'] },
       { id: 'base64-encoder', name: 'Base64 编解码工具', description: '纯前端文本与任意文件 Base64 双向编解码，支持 UTF-8（中文/Emoji）、URL 安全变体（-/_ 无填充）、Data URI 前缀开关、文件大小统计与结果下载', path: '/text/base64-encoder', icon: Binary, keywords: ['base64', 'base64编解码', 'base64编码', 'base64解码', 'url安全base64', 'url safe', 'data uri', '文件转base64', 'base64转文件', 'base64 encoder', 'base64 decoder', 'base64エンコード'] },
+      { id: 'json-to-csv', name: 'JSON 转 CSV', description: '将 JSON 对象数组或单个对象转为符合 RFC 4180 的 CSV，支持嵌套拍平（a.b / a[0]）、分隔符与 UTF-8 BOM 导出，Excel 打开中文不乱码', path: '/text/json-to-csv', icon: FileSpreadsheet, keywords: ['json', 'csv', 'json转csv', 'json to csv', 'excel', 'utf-8 bom', 'rfc4180', '表格导出', '嵌套拍平', 'json csv変換'] },
     ],
   },
   {

@@ -124,6 +124,7 @@ const DiffChecker = lazy(() => import('./pages/text/DiffChecker'))
 const WordCounter = lazy(() => import('./pages/text/WordCounter'))
 const TextColorConverter = lazy(() => import('./pages/text/ColorConverter'))
 const TextBase64Encoder = lazy(() => import('./pages/text/Base64Encoder'))
+const TextJsonToCsv = lazy(() => import('./pages/text/JsonToCsv'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -410,6 +411,7 @@ export default function App() {
         <Route path="/text/word-counter" element={<WordCounter />} />
         <Route path="/text/color-converter" element={<TextColorConverter />} />
         <Route path="/text/base64-encoder" element={<TextBase64Encoder />} />
+        <Route path="/text/json-to-csv" element={<TextJsonToCsv />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />
