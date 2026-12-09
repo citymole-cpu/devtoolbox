@@ -34,6 +34,7 @@ const JsonToExcel = lazy(() => import('./pages/convert/JsonToExcel'))
 const JsonToml = lazy(() => import('./pages/convert/JsonToml'))
 const PropertiesJson = lazy(() => import('./pages/convert/PropertiesJson'))
 const Radix = lazy(() => import('./pages/convert/Radix'))
+const BaseConverter = lazy(() => import('./pages/convert/BaseConverter'))
 const TimestampConverter = lazy(() => import('./pages/convert/TimestampConverter'))
 const TimezoneConverter = lazy(() => import('./pages/convert/TimezoneConverter'))
 const RmbCapital = lazy(() => import('./pages/convert/RmbCapital'))
@@ -320,6 +321,7 @@ export default function App() {
         <Route path="/convert/json-toml" element={<JsonToml />} />
         <Route path="/convert/properties-json" element={<PropertiesJson />} />
         <Route path="/convert/radix" element={<Radix />} />
+        <Route path="/convert/base-converter" element={<BaseConverter />} />
         <Route path="/convert/timestamp" element={<TimestampConverter />} />
         <Route path="/convert/timezone" element={<TimezoneConverter />} />
         <Route path="/convert/rmb-capital" element={<RmbCapital />} />
