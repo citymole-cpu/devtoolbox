@@ -264,6 +264,7 @@ export const categories: CategoryInfo[] = [
       { id: 'color-converter', name: '颜色格式转换器', description: 'HEX、RGB、HSL、HSV 与 CSS 变量五种格式实时互转，支持 WCAG AA/AAA 对比度检测、配色建议与最近颜色保存', path: '/text/color-converter', icon: Palette, keywords: ['颜色格式转换', '颜色转换', 'color converter', 'hex', 'rgb', 'hsl', 'hsv', 'css变量', 'wcag', '对比度', '配色', 'カラー変換'] },
       { id: 'base64-encoder', name: 'Base64 编解码工具', description: '纯前端文本与任意文件 Base64 双向编解码，支持 UTF-8（中文/Emoji）、URL 安全变体（-/_ 无填充）、Data URI 前缀开关、文件大小统计与结果下载', path: '/text/base64-encoder', icon: Binary, keywords: ['base64', 'base64编解码', 'base64编码', 'base64解码', 'url安全base64', 'url safe', 'data uri', '文件转base64', 'base64转文件', 'base64 encoder', 'base64 decoder', 'base64エンコード'] },
       { id: 'json-to-csv', name: 'JSON 转 CSV', description: '将 JSON 对象数组或单个对象转为符合 RFC 4180 的 CSV，支持嵌套拍平（a.b / a[0]）、分隔符与 UTF-8 BOM 导出，Excel 打开中文不乱码', path: '/text/json-to-csv', icon: FileSpreadsheet, keywords: ['json', 'csv', 'json转csv', 'json to csv', 'excel', 'utf-8 bom', 'rfc4180', '表格导出', '嵌套拍平', 'json csv変換'] },
+      { id: 'typing-test', name: '打字速度测试', description: '中英文随机短文计时打字测试，实时逐字对照标绿标红、退格修正并统计 WPM/CPM 与准确率', path: '/text/typing-test', icon: Keyboard, keywords: ['打字速度测试', '打字测试', '打字练习', 'wpm', 'cpm', 'typing test', '盲打', '键盘速度', 'タイピング'] },
     ],
   },
   {

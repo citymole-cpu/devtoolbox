@@ -126,6 +126,7 @@ const WordCounter = lazy(() => import('./pages/text/WordCounter'))
 const TextColorConverter = lazy(() => import('./pages/text/ColorConverter'))
 const TextBase64Encoder = lazy(() => import('./pages/text/Base64Encoder'))
 const TextJsonToCsv = lazy(() => import('./pages/text/JsonToCsv'))
+const TypingTest = lazy(() => import('./pages/text/TypingTest'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -414,6 +415,7 @@ export default function App() {
         <Route path="/text/color-converter" element={<TextColorConverter />} />
         <Route path="/text/base64-encoder" element={<TextBase64Encoder />} />
         <Route path="/text/json-to-csv" element={<TextJsonToCsv />} />
+        <Route path="/text/typing-test" element={<TypingTest />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />
