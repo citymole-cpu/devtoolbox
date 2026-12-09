@@ -128,6 +128,7 @@ const TextBase64Encoder = lazy(() => import('./pages/text/Base64Encoder'))
 const TextJsonToCsv = lazy(() => import('./pages/text/JsonToCsv'))
 const CsvToJson = lazy(() => import('./pages/text/CsvToJson'))
 const TypingTest = lazy(() => import('./pages/text/TypingTest'))
+const HtmlToMarkdown = lazy(() => import('./pages/text/HtmlToMarkdown'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -418,6 +419,7 @@ export default function App() {
         <Route path="/text/json-to-csv" element={<TextJsonToCsv />} />
         <Route path="/text/csv-to-json" element={<CsvToJson />} />
         <Route path="/text/typing-test" element={<TypingTest />} />
+        <Route path="/text/html-to-markdown" element={<HtmlToMarkdown />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />

@@ -266,6 +266,7 @@ export const categories: CategoryInfo[] = [
       { id: 'json-to-csv', name: 'JSON 转 CSV', description: '将 JSON 对象数组或单个对象转为符合 RFC 4180 的 CSV，支持嵌套拍平（a.b / a[0]）、分隔符与 UTF-8 BOM 导出，Excel 打开中文不乱码', path: '/text/json-to-csv', icon: FileSpreadsheet, keywords: ['json', 'csv', 'json转csv', 'json to csv', 'excel', 'utf-8 bom', 'rfc4180', '表格导出', '嵌套拍平', 'json csv変換'] },
       { id: 'csv-to-json', name: 'CSV 转 JSON', description: '将符合 RFC 4180 标准的 CSV 解析转换为 JSON 对象数组，支持引号转义、引号内换行、自定义分隔符、数字/布尔自动识别及错误行定位', path: '/text/csv-to-json', icon: FileJson2, keywords: ['csv', 'json', 'csv转json', 'csv to json', 'rfc4180', '表格转换', 'tsv', '分号分隔', 'csv json変換'] },
       { id: 'typing-test', name: '打字速度测试', description: '中英文随机短文计时打字测试，实时逐字对照标绿标红、退格修正并统计 WPM/CPM 与准确率', path: '/text/typing-test', icon: Keyboard, keywords: ['打字速度测试', '打字测试', '打字练习', 'wpm', 'cpm', 'typing test', '盲打', '键盘速度', 'タイピング'] },
+      { id: 'html-to-markdown', name: 'HTML 转 Markdown', description: '纯前端将 HTML 网页片段转换为标准 Markdown，支持标题、嵌套列表、表格、代码块（含语言标注）与渲染预览，自动忽略 script/style 与行内样式', path: '/text/html-to-markdown', icon: FileCode2, keywords: ['html', 'markdown', 'html转markdown', 'html to markdown', 'html2md', '网页转markdown', 'md转换', 'html markdown変換'] },
     ],
   },
   {
