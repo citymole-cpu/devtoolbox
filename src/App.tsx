@@ -122,6 +122,7 @@ const JsonToYaml = lazy(() => import('./pages/text/JsonToYaml'))
 const TextPasswordGenerator = lazy(() => import('./pages/text/PasswordGenerator'))
 const DiffChecker = lazy(() => import('./pages/text/DiffChecker'))
 const WordCounter = lazy(() => import('./pages/text/WordCounter'))
+const TextColorConverter = lazy(() => import('./pages/text/ColorConverter'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -405,6 +406,7 @@ export default function App() {
         <Route path="/text/password-generator" element={<TextPasswordGenerator />} />
         <Route path="/text/diff-checker" element={<DiffChecker />} />
         <Route path="/text/word-counter" element={<WordCounter />} />
+        <Route path="/text/color-converter" element={<TextColorConverter />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />

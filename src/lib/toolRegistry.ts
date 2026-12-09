@@ -260,6 +260,7 @@ export const categories: CategoryInfo[] = [
       { id: 'password-generator', name: '密码生成器', description: '使用密码学安全随机数生成高强度随机密码，支持长度 4–64、字符集开关、排重与易混淆排除、熵值与破解时间估算及一键预设', path: '/text/password-generator', icon: KeyRound, keywords: ['密码生成器', '随机密码', '密码', '强密码', 'pin', 'password generator', 'random password', 'strong password', 'entropy', 'パスワード生成'] },
       { id: 'diff-checker', name: '文本差异对比', description: '并排对比两段代码、文案或配置的差异，支持行级/词级高亮、行号对齐、差异跳转、相似度统计与报告导出', path: '/text/diff-checker', icon: GitCompareArrows, keywords: ['文本对比', '差异对比', 'diff', 'diff checker', 'text diff', '并排对比', '代码对比', '行级对比', '词级对比', '差分比較'] },
       { id: 'word-counter', name: '字数统计器', description: '实时统计字符数（计/不计空格）、中文字符、英文单词、行数、段落数、句子数、中英阅读时长与 Top 10 频率分析', path: '/text/word-counter', icon: FileText, keywords: ['字数统计', '字符统计', '阅读时长', '词频', '字频', 'word counter', 'word count', 'character count', 'reading time', '文字数カウント'] },
+      { id: 'color-converter', name: '颜色格式转换器', description: 'HEX、RGB、HSL、HSV 与 CSS 变量五种格式实时互转，支持 WCAG AA/AAA 对比度检测、配色建议与最近颜色保存', path: '/text/color-converter', icon: Palette, keywords: ['颜色格式转换', '颜色转换', 'color converter', 'hex', 'rgb', 'hsl', 'hsv', 'css变量', 'wcag', '对比度', '配色', 'カラー変換'] },
     ],
   },
   {
