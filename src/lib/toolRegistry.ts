@@ -77,6 +77,7 @@ import {
   Ruler,
   Eye,
   Dices,
+  Minimize2,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -304,6 +305,7 @@ export const categories: CategoryInfo[] = [
       { id: 'image-compress', name: '纯前端图片压缩', description: '纯前端调整图片分辨率与质量压缩，无须上传', path: '/media/image-compress', icon: Minimize, keywords: ['图片压缩', '压缩', '缩放', '图片大小', 'compress'] },
       { id: 'barcode-generator', name: '条形码生成器', description: '支持 Code128、EAN-13（自动计算校验位）与 Code39 实时生成条形码，可调高度、窄条宽度、颜色与文字显示，支持 PNG / SVG 下载与打印', path: '/media/barcode-generator', icon: Barcode, keywords: ['条形码', '条形码生成器', '条码', 'barcode', 'barcode generator', 'code128', 'ean13', 'ean-13', 'code39', '商品条码', '快递单号', '库存条码', 'バーコード生成'] },
       { id: 'svg-viewer', name: 'SVG 预览与导出', description: '纯前端实时预览 SVG 代码，支持 25%–400% 缩放、棋盘格/白/黑背景切换、调尺寸导出 1x/2x/4x PNG 与下载原始 SVG，自动剥离脚本与危险事件属性', path: '/media/svg-viewer', icon: FileCode2, keywords: ['svg', 'svg预览', 'svg查看器', 'svg导出', 'svg转png', 'svg viewer', 'svg preview', 'svg to png', 'svg sanitizer', '矢量图', 'svgビューアー', 'svgプレビュー'] },
+      { id: 'svg-optimizer', name: 'SVG 优化压缩', description: '纯前端 SVG 结构瘦身与安全压缩工具：删除注释、合并空白、移除空属性与默认属性、精简小数精度，支持安全/激进两档（清理 metadata、未引用 defs、压缩 path 空格）并自动剥离 script/on* 危险脚本，实时对比优化前后体积与压缩率', path: '/media/svg-optimizer', icon: Minimize2, keywords: ['svg', 'svg优化', 'svg压缩', 'svg瘦身', 'svg optimizer', 'svgo', 'svg minify', 'svg compress', '矢量图优化', 'svg最適化', 'svg圧縮'] },
     ],
   },
   {
