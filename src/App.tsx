@@ -130,6 +130,7 @@ const CsvToJson = lazy(() => import('./pages/text/CsvToJson'))
 const TypingTest = lazy(() => import('./pages/text/TypingTest'))
 const HtmlToMarkdown = lazy(() => import('./pages/text/HtmlToMarkdown'))
 const HtmlToText = lazy(() => import('./pages/text/HtmlToText'))
+const WordFrequency = lazy(() => import('./pages/text/WordFrequency'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -423,6 +424,7 @@ export default function App() {
         <Route path="/text/typing-test" element={<TypingTest />} />
         <Route path="/text/html-to-markdown" element={<HtmlToMarkdown />} />
         <Route path="/text/html-to-text" element={<HtmlToText />} />
+        <Route path="/text/word-frequency" element={<WordFrequency />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />
