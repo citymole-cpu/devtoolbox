@@ -302,6 +302,7 @@ export const categories: CategoryInfo[] = [
       { id: 'image-base64', name: '图片 ↔ Base64', description: '本地图片转换为 Base64 编码，或 Base64 预览还原图片', path: '/media/image-base64', icon: Image, keywords: ['图片', 'base64', 'image', 'dataurl', '转图', '图标'] },
       { id: 'image-compress', name: '纯前端图片压缩', description: '纯前端调整图片分辨率与质量压缩，无须上传', path: '/media/image-compress', icon: Minimize, keywords: ['图片压缩', '压缩', '缩放', '图片大小', 'compress'] },
       { id: 'barcode-generator', name: '条形码生成器', description: '支持 Code128、EAN-13（自动计算校验位）与 Code39 实时生成条形码，可调高度、窄条宽度、颜色与文字显示，支持 PNG / SVG 下载与打印', path: '/media/barcode-generator', icon: Barcode, keywords: ['条形码', '条形码生成器', '条码', 'barcode', 'barcode generator', 'code128', 'ean13', 'ean-13', 'code39', '商品条码', '快递单号', '库存条码', 'バーコード生成'] },
+      { id: 'svg-viewer', name: 'SVG 预览与导出', description: '纯前端实时预览 SVG 代码，支持 25%–400% 缩放、棋盘格/白/黑背景切换、调尺寸导出 1x/2x/4x PNG 与下载原始 SVG，自动剥离脚本与危险事件属性', path: '/media/svg-viewer', icon: FileCode2, keywords: ['svg', 'svg预览', 'svg查看器', 'svg导出', 'svg转png', 'svg viewer', 'svg preview', 'svg to png', 'svg sanitizer', '矢量图', 'svgビューアー', 'svgプレビュー'] },
     ],
   },
   {

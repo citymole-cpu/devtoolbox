@@ -157,6 +157,7 @@ const IdPhoto = lazy(() => import('./pages/media/IdPhoto'))
 const ImageBase64 = lazy(() => import('./pages/media/ImageBase64'))
 const ImageCompress = lazy(() => import('./pages/media/ImageCompress'))
 const MediaBarcodeGenerator = lazy(() => import('./pages/media/BarcodeGenerator'))
+const SvgViewer = lazy(() => import('./pages/media/SvgViewer'))
 
 // Reference Tools
 const GitCommands = lazy(() => import('./pages/ref/GitCommands'))
@@ -452,6 +453,7 @@ export default function App() {
         <Route path="/media/image-base64" element={<ImageBase64 />} />
         <Route path="/media/image-compress" element={<ImageCompress />} />
         <Route path="/media/barcode-generator" element={<MediaBarcodeGenerator />} />
+        <Route path="/media/svg-viewer" element={<SvgViewer />} />
 
         {/* Reference */}
         <Route path="/ref/git-commands" element={<GitCommands />} />
