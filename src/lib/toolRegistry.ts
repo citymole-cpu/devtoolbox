@@ -76,6 +76,7 @@ import {
   Luggage,
   Ruler,
   Eye,
+  Dices,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -444,6 +445,7 @@ export const categories: CategoryInfo[] = [
       { id: 'timer-lucky', name: '秒表倒计时与随机点名', description: '毫秒计次秒表、会议发言倒计时与随机点名抽签转盘', path: '/misc/timer-lucky', icon: Flag, keywords: ['秒表', '倒计时', '计时器', '随机点名', '抽签', '抽奖'] },
       { id: 'stopwatch', name: '秒表计时器', description: '高精度毫秒正向计时秒表，支持开始/暂停/继续/重置、分圈计次与最快/最慢圈速标记、圈速复制及键盘快捷键（空格/L/R）', path: '/misc/stopwatch', icon: Timer, keywords: ['秒表', '在线秒表', '毫秒计时', '计次', '圈速', '正向计时', 'stopwatch', 'lap timer', 'chronometer', 'ストップウォッチ', 'ラップタイム'] },
       { id: 'pomodoro-timer', name: '番茄钟', description: '专注工作与短/长休息自动循环计时，支持自定义时长与循环次数、Web Audio 提示音、环形进度与今日完成番茄统计', path: '/misc/pomodoro-timer', icon: Timer, keywords: ['番茄钟', '番茄工作法', '专注计时', '工作休息计时', '学习计时器', 'pomodoro', 'pomodoro timer', 'focus timer', 'ポモドーロ', 'ポモドーロタイマー'] },
+      { id: 'dice-roller', name: '掷骰子', description: '纯前端随机掷骰子与投硬币工具，支持 D4/D6/D8/D10/D12/D20/D100（1–10 颗）、加值修正、历史记录与点数统计', path: '/misc/dice-roller', icon: Dices, keywords: ['掷骰子', '骰子', '摇骰子', '投硬币', '跑团', 'trpg', 'd20', 'd6', 'd100', 'dice', 'dice roller', 'coin flip', '随机数', 'サイコロ', 'ダイスロール'] },
       { id: 'grid-paper', name: '格子纸与书法练字帖', description: '生成可打印的米字格、田字格、坐标方格纸、点阵手账纸 A4 版', path: '/misc/grid-paper', icon: Grid, keywords: ['格子纸', '米字格', '田字格', '练字帖', '方格纸', '点阵纸'] },
       { id: 'file-inspector', name: '文件格式与魔数识别', description: '读取 16 进制文件头 Magic Bytes 魔数，识别真实格式防止扩展名伪装', path: '/misc/file-inspector', icon: FileQuestion, keywords: ['文件格式识别', '魔数', 'magic bytes', '文件头', '伪装检测'] },
       { id: 'text-to-speech', name: '文本转语音', description: '输入文本并使用浏览器内置 SpeechSynthesis 朗读，支持语速、音调、音量调节与发音人选择', path: '/misc/text-to-speech', icon: Volume2, keywords: ['文本转语音', '语音合成', '语音朗读', '朗读', 'tts', 'text to speech', 'speech synthesis', 'speech', 'voice', '配音', '音声読み上げ'] },

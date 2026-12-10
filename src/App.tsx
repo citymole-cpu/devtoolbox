@@ -291,6 +291,7 @@ const ChildGrowthAssessmentCalculator = lazy(() => import('./pages/misc/ChildGro
 const KidsLuckyMoneyAllowancePlanner = lazy(() => import('./pages/misc/KidsLuckyMoneyAllowancePlanner'))
 const FamilyRedPacketAnnualPlanner = lazy(() => import('./pages/misc/FamilyRedPacketAnnualPlanner'))
 const TextToSpeech = lazy(() => import('./pages/misc/TextToSpeech'))
+const DiceRoller = lazy(() => import('./pages/misc/DiceRoller'))
 
 export default function App() {
   return (
@@ -586,6 +587,7 @@ export default function App() {
         <Route path="/misc/family-red-packet-annual-planner" element={<FamilyRedPacketAnnualPlanner />} />
         <Route path="/misc/text-to-speech" element={<TextToSpeech />} />
         <Route path="/misc/color-blindness-simulator" element={<ColorBlindnessSimulator />} />
+        <Route path="/misc/dice-roller" element={<DiceRoller />} />
 
         {/* 未知路径兜底回首页 */}
         <Route path="*" element={<Home />} />
