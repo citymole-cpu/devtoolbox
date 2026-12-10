@@ -267,6 +267,7 @@ export const categories: CategoryInfo[] = [
       { id: 'csv-to-json', name: 'CSV 转 JSON', description: '将符合 RFC 4180 标准的 CSV 解析转换为 JSON 对象数组，支持引号转义、引号内换行、自定义分隔符、数字/布尔自动识别及错误行定位', path: '/text/csv-to-json', icon: FileJson2, keywords: ['csv', 'json', 'csv转json', 'csv to json', 'rfc4180', '表格转换', 'tsv', '分号分隔', 'csv json変換'] },
       { id: 'typing-test', name: '打字速度测试', description: '中英文随机短文计时打字测试，实时逐字对照标绿标红、退格修正并统计 WPM/CPM 与准确率', path: '/text/typing-test', icon: Keyboard, keywords: ['打字速度测试', '打字测试', '打字练习', 'wpm', 'cpm', 'typing test', '盲打', '键盘速度', 'タイピング'] },
       { id: 'html-to-markdown', name: 'HTML 转 Markdown', description: '纯前端将 HTML 网页片段转换为标准 Markdown，支持标题、嵌套列表、表格、代码块（含语言标注）与渲染预览，自动忽略 script/style 与行内样式', path: '/text/html-to-markdown', icon: FileCode2, keywords: ['html', 'markdown', 'html转markdown', 'html to markdown', 'html2md', '网页转markdown', 'md转换', 'html markdown変換'] },
+      { id: 'html-to-text', name: 'HTML 转纯文本', description: '纯前端剥离 HTML 标签输出干净纯文本，支持块级换行、实体解码、链接 URL 附加、忽略脚本样式与空白清理', path: '/text/html-to-text', icon: FileText, keywords: ['html', '纯文本', 'html转纯文本', 'html to text', 'html2txt', '剥离标签', '提取正文', '富文本清理', 'strip html', 'html テキスト変換'] },
     ],
   },
   {
