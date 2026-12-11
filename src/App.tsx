@@ -250,6 +250,7 @@ const WeightLossPlanCalculator = lazy(() => import('./pages/misc/WeightLossPlanC
 const RunningPaceCalculator = lazy(() => import('./pages/misc/RunningPaceCalculator'))
 const HeartRateZoneCalculator = lazy(() => import('./pages/misc/HeartRateZoneCalculator'))
 const WaterIntakeCalculator = lazy(() => import('./pages/misc/WaterIntakeCalculator'))
+const IdealWeightCalculator = lazy(() => import('./pages/misc/IdealWeightCalculator'))
 const FuelCalculator = lazy(() => import('./pages/misc/FuelCalculator'))
 const ElectricityBillCalculator = lazy(() => import('./pages/misc/ElectricityBillCalculator'))
 const WaterBillCalculator = lazy(() => import('./pages/misc/WaterBillCalculator'))
@@ -560,6 +561,7 @@ export default function App() {
         <Route path="/misc/running-pace-calculator" element={<RunningPaceCalculator />} />
         <Route path="/misc/heart-rate-zone-calculator" element={<HeartRateZoneCalculator />} />
         <Route path="/misc/water-intake-calculator" element={<WaterIntakeCalculator />} />
+        <Route path="/misc/ideal-weight-calculator" element={<IdealWeightCalculator />} />
         <Route path="/misc/fuel-calculator" element={<FuelCalculator />} />
         <Route path="/misc/electricity-bill-calculator" element={<ElectricityBillCalculator />} />
         <Route path="/misc/water-bill-calculator" element={<WaterBillCalculator />} />
