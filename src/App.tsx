@@ -163,6 +163,7 @@ const ImageCompress = lazy(() => import('./pages/media/ImageCompress'))
 const MediaBarcodeGenerator = lazy(() => import('./pages/media/BarcodeGenerator'))
 const SvgViewer = lazy(() => import('./pages/media/SvgViewer'))
 const SvgOptimizer = lazy(() => import('./pages/media/SvgOptimizer'))
+const ImageCompressor = lazy(() => import('./pages/media/ImageCompressor'))
 
 // Reference Tools
 const GitCommands = lazy(() => import('./pages/ref/GitCommands'))
@@ -468,6 +469,7 @@ export default function App() {
         <Route path="/media/barcode-generator" element={<MediaBarcodeGenerator />} />
         <Route path="/media/svg-viewer" element={<SvgViewer />} />
         <Route path="/media/svg-optimizer" element={<SvgOptimizer />} />
+        <Route path="/media/image-compressor" element={<ImageCompressor />} />
 
         {/* Reference */}
         <Route path="/ref/git-commands" element={<GitCommands />} />
