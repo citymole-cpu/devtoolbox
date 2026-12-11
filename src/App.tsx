@@ -80,6 +80,7 @@ const SriHash = lazy(() => import('./pages/crypto/SriHash'))
 const PasswordStrength = lazy(() => import('./pages/crypto/PasswordStrength'))
 const Bcrypt = lazy(() => import('./pages/crypto/Bcrypt'))
 const TotpGenerator = lazy(() => import('./pages/crypto/TotpGenerator'))
+const UuidGenerator = lazy(() => import('./pages/dev/UuidGenerator'))
 
 // Format Tools
 const HtmlFormat = lazy(() => import('./pages/format/HtmlFormat'))
@@ -387,6 +388,7 @@ export default function App() {
         <Route path="/crypto/password-strength" element={<PasswordStrength />} />
         <Route path="/crypto/bcrypt" element={<Bcrypt />} />
         <Route path="/crypto/totp" element={<TotpGenerator />} />
+        <Route path="/dev/uuid-generator" element={<UuidGenerator />} />
 
         {/* Format */}
         <Route path="/format/html" element={<HtmlFormat />} />
