@@ -33,6 +33,7 @@ const JsonXml = lazy(() => import('./pages/convert/JsonXml'))
 const JsonCsv = lazy(() => import('./pages/convert/JsonCsv'))
 const JsonToExcel = lazy(() => import('./pages/convert/JsonToExcel'))
 const JsonToMarkdownTable = lazy(() => import('./pages/convert/JsonToMarkdownTable'))
+const CsvToMarkdownTable = lazy(() => import('./pages/convert/CsvToMarkdownTable'))
 const JsonToml = lazy(() => import('./pages/convert/JsonToml'))
 const PropertiesJson = lazy(() => import('./pages/convert/PropertiesJson'))
 const Radix = lazy(() => import('./pages/convert/Radix'))
@@ -336,6 +337,7 @@ export default function App() {
         <Route path="/convert/json-csv" element={<JsonCsv />} />
         <Route path="/convert/json-to-excel" element={<JsonToExcel />} />
         <Route path="/convert/json-to-markdown-table" element={<JsonToMarkdownTable />} />
+        <Route path="/convert/csv-to-markdown-table" element={<CsvToMarkdownTable />} />
         <Route path="/convert/json-toml" element={<JsonToml />} />
         <Route path="/convert/properties-json" element={<PropertiesJson />} />
         <Route path="/convert/radix" element={<Radix />} />
