@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 287 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 288 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 287 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 288 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '287 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '288 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 287 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 288 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など287の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など288の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 287 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 288 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1287,6 +1287,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "protein-intake-calculator": {
     "name": "Daily Protein Intake Calculator",
     "description": "Estimate daily protein intake range and midpoint from body weight (kg/lb) and activity/goal tier (sedentary 0.8, general fitness 1.2–1.6, endurance 1.2–1.4, muscle gain 1.6–2.2, fat loss 1.8–2.4 g/kg reference ranges), with 3/4/5 meal splits and approximate food equivalents"
+  },
+  "blood-alcohol-calculator": {
+    "name": "Blood Alcohol Concentration (BAC) Estimator",
+    "description": "Roughly estimate current BAC (‰ and %) with the Widmark formula using sex, body weight (kg/lb), preset drinks (approx. beer, wine, baijiu, sake) or custom alcohol grams, and drinking duration, plus ~0.15‰/h time-to-zero and impairment reference levels (never use to judge driving fitness)"
   },
   "takeout-vs-cooking-calculator": {
     "name": "Takeout vs. Home Cooking Cost Calculator",
@@ -2437,6 +2441,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "protein-intake-calculator": {
     "name": "1日のタンパク質摂取量計算機",
     "description": "体重（kg/lb）と活動・目的（座り中心 0.8・一般フィットネス 1.2–1.6・持久系 1.2–1.4・筋肥大 1.6–2.2・減量筋肉維持 1.8–2.4 g/kg 参考範囲）から1日の推奨タンパク質範囲・中央値・3/4/5食配分・食品換算目安を算出"
+  },
+  "blood-alcohol-calculator": {
+    "name": "血中アルコール濃度 (BAC) 概算ツール",
+    "description": "Widmark 式により性別・体重（kg/lb）・酒類プリセット（ビール/ワイン/白酒/日本酒の目安）またはカスタム純アルコール量・経過時間から現在の BAC（‰・%）、約 0.15‰/時のゼロ到達目安時間、影響区分を概算表示（運転可否の判断には使用不可・飲酒運転厳禁）"
   },
   "takeout-vs-cooking-calculator": {
     "name": "外食・デリバリー vs 自炊コスト比較計算機",

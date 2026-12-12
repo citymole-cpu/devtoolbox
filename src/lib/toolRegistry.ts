@@ -78,6 +78,7 @@ import {
   Eye,
   Dices,
   Minimize2,
+  Wine,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -459,6 +460,7 @@ export const categories: CategoryInfo[] = [
       { id: 'water-intake-calculator', name: '每日饮水量计算器', description: '按体重（kg/lb 双向换算，30–35 ml/kg 基础量）、活动水平与运动时长、气候环境及特殊生理状态估算每日推荐饮水量与区间，换算 250 ml 水杯数并生成 6 时段建议饮水表', path: '/misc/water-intake-calculator', icon: Droplets, keywords: ['每日饮水量计算器', '每天喝多少水', '饮水量计算', '喝水计算器', '补水计算', '水杯换算', '分时段喝水', 'water intake calculator', 'daily water intake', 'hydration calculator', 'water requirement', '1日の水分摂取量', '水分補給計算', '飲水量計算機'] },
       { id: 'ideal-weight-calculator', name: '理想体重计算器', description: '支持公制（cm/kg）与英制（in/lb）双单位，结合 Devine（1974）、Robinson（1983）、Miller（1983）、Hamwi（1964）四大经典公式与 BMI 健康区间（18.5–24.9）多维度测算理想体重，并支持当前体重差值对比与 BMI 分级定位', path: '/misc/ideal-weight-calculator', icon: Scale, keywords: ['理想体重计算器', '标准体重计算器', '理想体重', '标准体重', 'devine公式', 'robinson公式', 'miller公式', 'hamwi公式', '健康体重区间', 'ideal weight calculator', 'ideal body weight', 'ibw calculator', 'devine formula', 'robinson formula', 'miller formula', 'hamwi formula', '理想体重計算', '標準体重計算', '適正体重'] },
       { id: 'protein-intake-calculator', name: '每日蛋白质摄入计算器', description: '按体重（kg/lb）与活动/训练目标（久坐维持 0.8、一般健身 1.2–1.6、耐力运动 1.2–1.4、增肌 1.6–2.2、减脂保肌 1.8–2.4 g/kg 一般参考区间）计算每日蛋白质推荐区间、中位值、3/4/5 餐每餐克数及常见食物换算约数', path: '/misc/protein-intake-calculator', icon: Dumbbell, keywords: ['每日蛋白质摄入计算器', '蛋白质计算器', '每天吃多少蛋白质', '增肌蛋白质', '减脂蛋白质', '每公斤体重蛋白质', '分餐蛋白质', '蛋白粉换算', 'protein intake calculator', 'daily protein calculator', 'protein requirement', 'protein per kg', 'muscle gain protein', 'たんぱく質摂取量計算', 'タンパク質計算機', '1日の必要タンパク質'] },
+      { id: 'blood-alcohol-calculator', name: '血液酒精浓度（BAC）估算器', description: '按 Widmark 公式结合性别、体重（kg/lb）、常见酒类预设（啤酒/红酒/白酒/清酒约数）或自定义酒精克数与饮酒时长，粗略估算当前 BAC（‰ 与 %）、约 0.15‰/小时代谢归零时间与常见影响分级参考（绝不能作为能否驾车依据，饮酒不开车）', path: '/misc/blood-alcohol-calculator', icon: Wine, keywords: ['血液酒精浓度', '酒精浓度计算器', 'bac计算器', '血醇浓度', '酒驾自测参考', '醒酒时间估算', 'widmark公式', '酒精代谢时间', 'blood alcohol calculator', 'bac calculator', 'widmark formula', 'alcohol metabolism', '血中アルコール濃度', 'bac計算機', 'アルコール分解時間'] },
       { id: 'keycode-tester', name: '键盘 KeyCode 测试', description: '按下任意键捕捉 event.key/code/keyCode 与全键盘编码速查', path: '/misc/keycode', icon: Keyboard, keywords: ['keycode', '键盘测试', '按键码', 'key', 'code', 'which'] },
       { id: 'chart-generator', name: '轻量数据图表生成器', description: '在线可视化配置饼图、柱状图、折线图、环形图并导出 SVG/PNG', path: '/misc/charts', icon: BarChart3, keywords: ['图表', '饼图', '柱状图', '折线图', 'chart', '可视化'] },
       { id: 'perception-lab', name: '反应速度与色盲自测', description: '电竞级毫秒反应速度变色测速与经典假同色图卡色盲色弱自测', path: '/misc/perception', icon: Zap, keywords: ['反应速度', '色盲测试', '色弱', '眼力测试', '测速'] },
