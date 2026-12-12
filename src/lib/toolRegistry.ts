@@ -81,6 +81,7 @@ import {
   Minimize2,
   Wine,
   Footprints,
+  BedDouble,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -449,6 +450,7 @@ export const categories: CategoryInfo[] = [
       { id: 'ovulation-calculator', name: '排卵期计算器', description: '输入末次月经第一天与平均月经周期，实时推算排卵日、易孕期、下次月经日、当前周期阶段与未来 3 个周期预测表', path: '/misc/ovulation-calculator', icon: CalendarHeart, keywords: ['排卵期计算器', '排卵日', '易孕期', '安全期', '备孕', '末次月经', '月经周期', '黄体期', '卵泡期', 'ovulation calculator', 'fertile window', 'fertility calculator', '排卵日計算', '妊娠しやすい時期'] },
       { id: 'menstrual-cycle-calculator', name: '月经周期与排卵期推算器', description: '输入上次月经第一天、平均周期天数（21–35）与经期天数（2–8），以月历与列表推算未来 6 个周期的经期起止、排卵日与易孕窗口并高亮今天（仅为日历推算，不能用作避孕或医疗依据）', path: '/misc/menstrual-cycle-calculator', icon: CalendarDays, keywords: ['月经周期计算器', '经期推算器', '大姨妈日历', '月经日历', '排卵期推算', '易孕窗口', '未来6个周期', '经期天数', 'menstrual cycle calculator', 'period calculator', 'period calendar', 'ovulation calendar', '月経周期計算機', '生理日予測', '生理カレンダー'] },
       { id: 'sleep-cycle-calculator', name: '睡眠周期计算器', description: '按 90 分钟睡眠周期与入睡缓冲时间，支持按起床时间反推入睡时间与按现在入睡推算起床时间，标注 5–6 周期推荐方案', path: '/misc/sleep-cycle-calculator', icon: Moon, keywords: ['睡眠周期计算器', '睡眠周期', '入睡时间', '起床时间', '90分钟睡眠', 'REM', '睡眠计算器', 'sleep cycle', 'sleep calculator', 'bedtime calculator', 'wake up time', '睡眠サイクル', '就寝時間'] },
+      { id: 'sleep-debt-calculator', name: '睡眠债计算器', description: '记录过去 7 天或 14 天每日实际睡眠时长（支持工作日/周末快捷填充），计算累计睡眠债、平均睡眠、达标天数占比，并给出每晚多睡 30/60 分钟的补觉还清天数计划（仅供参考）', path: '/misc/sleep-debt-calculator', icon: BedDouble, keywords: ['睡眠债计算器', '睡眠债', '补觉计划', '欠睡计算', '睡眠不足', '睡眠时长统计', '周末补觉', 'sleep debt calculator', 'sleep debt', 'sleep deficit', 'catch up sleep', 'sleep recovery', '睡眠負債計算機', '睡眠負債', '寝だめ計画'] },
       { id: 'caffeine-calculator', name: '咖啡因摄入与代谢计算器', description: '多选咖啡、茶饮、可乐与能量饮料并设置杯数与摄入时间，按约 5 小时半衰期估算体内剩余咖啡因与降至 50mg 以下的大致时间，对比成人每日 400mg 参考上限并附代谢衰减曲线', path: '/misc/caffeine-calculator', icon: Coffee, keywords: ['咖啡因计算器', '咖啡因代谢', '咖啡因摄入', '咖啡因半衰期', '每日咖啡因上限', '咖啡因睡眠', '美式浓缩拿铁咖啡因', 'caffeine calculator', 'caffeine metabolism', 'caffeine half life', 'caffeine tracker', '400mg caffeine', 'カフェイン計算機', 'カフェイン代謝', '半減期計算'] },
       { id: 'bmi-calculator', name: 'BMI 身体质量指数计算器', description: '支持公制（kg/cm）与英制（lb/in）双单位计算 BMI，提供 WHO 与中国标准双分级（偏瘦/正常/超重/肥胖）、仪表盘式分级色条、健康体重范围（BMI 18.5–24）及距目标差值', path: '/misc/bmi-calculator', icon: Scale, keywords: ['bmi', 'bmi计算器', '身体质量指数', '体质指数', '体重指数', '标准体重', '健康体重', '超重', '肥胖', '偏瘦', 'who标准', '中国标准', 'bmi calculator', 'body mass index', 'healthy weight', 'obesity', 'bmi計算機', '肥満度', '適正体重'] },
       { id: 'body-fat-calculator', name: '体脂率计算器', description: '基于美国海军公式（US Navy）结合身高、体重、颈围、腰围与臀围（女性）计算体脂率，输出 ACE 性别分级、去脂体重（瘦体重）、BMI 对照与健康提示，支持公/英制切换', path: '/misc/body-fat-calculator', icon: Activity, keywords: ['体脂率', '体脂率计算器', '美国海军公式', '去脂体重', '瘦体重', '身体成分', '腰围', '颈围', '臀围', 'body fat', 'body fat calculator', 'us navy body fat', 'lean body mass', 'ace body fat', '体脂肪率', '体脂肪率計算機', '除脂肪体重'] },

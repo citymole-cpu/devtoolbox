@@ -243,6 +243,7 @@ const DueDateCalculator = lazy(() => import('./pages/misc/DueDateCalculator'))
 const OvulationCalculator = lazy(() => import('./pages/misc/OvulationCalculator'))
 const MenstrualCycleCalculator = lazy(() => import('./pages/misc/MenstrualCycleCalculator'))
 const SleepCycleCalculator = lazy(() => import('./pages/misc/SleepCycleCalculator'))
+const SleepDebtCalculator = lazy(() => import('./pages/misc/SleepDebtCalculator'))
 const CaffeineCalculator = lazy(() => import('./pages/misc/CaffeineCalculator'))
 const BmiCalculator = lazy(() => import('./pages/misc/BmiCalculator'))
 const BodyFatCalculator = lazy(() => import('./pages/misc/BodyFatCalculator'))
@@ -566,6 +567,7 @@ export default function App() {
         <Route path="/misc/ovulation-calculator" element={<OvulationCalculator />} />
         <Route path="/misc/menstrual-cycle-calculator" element={<MenstrualCycleCalculator />} />
         <Route path="/misc/sleep-cycle-calculator" element={<SleepCycleCalculator />} />
+        <Route path="/misc/sleep-debt-calculator" element={<SleepDebtCalculator />} />
         <Route path="/misc/caffeine-calculator" element={<CaffeineCalculator />} />
         <Route path="/misc/bmi-calculator" element={<BmiCalculator />} />
         <Route path="/misc/body-fat-calculator" element={<BodyFatCalculator />} />
