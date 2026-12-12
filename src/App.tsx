@@ -189,6 +189,7 @@ const WebFonts = lazy(() => import('./pages/ref/WebFonts'))
 const QrDecode = lazy(() => import('./pages/misc/QrDecode'))
 const UnitConverter = lazy(() => import('./pages/misc/UnitConverter'))
 const TimeUnitConverter = lazy(() => import('./pages/misc/TimeUnitConverter'))
+const SizeConverter = lazy(() => import('./pages/misc/SizeConverter'))
 const WorldClock = lazy(() => import('./pages/misc/WorldClock'))
 const ColorConverter = lazy(() => import('./pages/misc/ColorConverter'))
 const ColorPicker = lazy(() => import('./pages/misc/ColorPicker'))
@@ -508,6 +509,7 @@ export default function App() {
         <Route path="/misc/qr-decode" element={<QrDecode />} />
         <Route path="/misc/unit-converter" element={<UnitConverter />} />
         <Route path="/misc/time-unit-converter" element={<TimeUnitConverter />} />
+        <Route path="/misc/size-converter" element={<SizeConverter />} />
         <Route path="/misc/world-clock" element={<WorldClock />} />
         <Route path="/misc/timestamp" element={<Navigate to="/convert/timestamp" replace />} />
         <Route path="/misc/color" element={<ColorConverter />} />
