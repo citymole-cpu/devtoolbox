@@ -245,6 +245,7 @@ const BmiCalculator = lazy(() => import('./pages/misc/BmiCalculator'))
 const BodyFatCalculator = lazy(() => import('./pages/misc/BodyFatCalculator'))
 const BmrCalculator = lazy(() => import('./pages/misc/BmrCalculator'))
 const DailyCalorieCalculator = lazy(() => import('./pages/misc/DailyCalorieCalculator'))
+const MacroCalculator = lazy(() => import('./pages/misc/MacroCalculator'))
 const ExerciseCalorieCalculator = lazy(() => import('./pages/misc/ExerciseCalorieCalculator'))
 const WeightLossPlanCalculator = lazy(() => import('./pages/misc/WeightLossPlanCalculator'))
 const RunningPaceCalculator = lazy(() => import('./pages/misc/RunningPaceCalculator'))
@@ -556,6 +557,7 @@ export default function App() {
         <Route path="/misc/body-fat-calculator" element={<BodyFatCalculator />} />
         <Route path="/misc/bmr-calculator" element={<BmrCalculator />} />
         <Route path="/misc/daily-calorie-calculator" element={<DailyCalorieCalculator />} />
+        <Route path="/misc/macro-calculator" element={<MacroCalculator />} />
         <Route path="/misc/exercise-calorie-calculator" element={<ExerciseCalorieCalculator />} />
         <Route path="/misc/weight-loss-plan-calculator" element={<WeightLossPlanCalculator />} />
         <Route path="/misc/running-pace-calculator" element={<RunningPaceCalculator />} />
