@@ -84,6 +84,7 @@ import {
   BedDouble,
   Gauge,
   CigaretteOff,
+  Hourglass,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -475,6 +476,7 @@ export const categories: CategoryInfo[] = [
       { id: 'blood-pressure-calculator', name: '血压分类参考计算器', description: '输入收缩压/舒张压（mmHg/kPa 双向换算）、可选年龄与脉搏，按常用成人标准（正常 <120/80、正常高值 120–139/80–89、高血压 1 级 140–159/90–99、2 级 ≥160/100）并对照美国 ACC/AHA 等地区差异输出分级、脉压差与平均动脉压（MAP），支持最多 7 次测量求平均（单次测量不能确诊，请遵医嘱）', path: '/misc/blood-pressure-calculator', icon: HeartPulse, keywords: ['血压计算器', '血压分类', '高血压分级', '收缩压舒张压', '脉压差', '平均动脉压', 'mmhg转kpa', '多次血压平均', 'blood pressure calculator', 'bp classification', 'pulse pressure', 'mean arterial pressure', 'hypertension stages', '血圧計算機', '血圧分類', '脈圧', '平均動脈圧'] },
       { id: 'body-surface-area-calculator', name: '体表面积（BSA）计算器', description: '输入身高与体重（支持公制 cm/kg 与英制 in/lb 切换），同步使用 Mosteller、Du Bois、Haycock 三种公式计算体表面积（m²）、标注各自适用场景并与成人平均值约 1.7 m² 对照（结果仅供参考，临床用药剂量须由专业人员核定）', path: '/misc/body-surface-area-calculator', icon: Activity, keywords: ['体表面积计算器', 'bsa计算器', 'body surface area', 'bsa calculator', 'mosteller', 'du bois', 'dubois', 'haycock', '体表面积', '化疗给药参考', '医学计算器', '体表面積計算機', 'bsa計算'] },
       { id: 'smoking-cessation-savings-calculator', name: '戒烟节省与健康恢复计算器', description: '输入每日吸烟支数、每包价格、每包支数及已戒烟天数或计划戒烟日期，实时计算已节省金额、少吸支数及 1 年/5 年/10 年累计节省额，并展示 20 分钟至 15 年健康恢复时间线（仅供参考，戒烟请咨询专业人士）', path: '/misc/smoking-cessation-savings-calculator', icon: CigaretteOff, keywords: ['戒烟计算器', '戒烟省钱计算器', '戒烟节省与健康恢复计算器', '戒烟健康恢复时间线', '戒烟打卡', '少吸支数', '香烟开销计算', 'quit smoking calculator', 'smoking cessation savings', 'stop smoking calculator', 'quit smoking timeline', '禁煙節約計算機', '禁煙メリット', '禁煙タイムライン'] },
+      { id: 'life-expectancy-estimator', name: '预期寿命估算器', description: '输入当前年龄、性别与吸烟、运动频率、饮酒、睡眠、BMI、饮食及压力等生活方式因素，按公开统计常识加减模型估算预期寿命与剩余年数、天数及周末数等趣味换算（粗略统计模型，个体差异极大，仅供娱乐参考，非医学预测）', path: '/misc/life-expectancy-estimator', icon: Hourglass, keywords: ['预期寿命估算器', '寿命计算器', '剩余寿命', '生命倒计时', '剩余天数', '剩余周末', '健康生活方式', 'life expectancy estimator', 'life expectancy calculator', 'lifespan calculator', 'longevity calculator', '寿命予測', '平均余命計算', '余命シミュレーター'] },
       { id: 'keycode-tester', name: '键盘 KeyCode 测试', description: '按下任意键捕捉 event.key/code/keyCode 与全键盘编码速查', path: '/misc/keycode', icon: Keyboard, keywords: ['keycode', '键盘测试', '按键码', 'key', 'code', 'which'] },
       { id: 'chart-generator', name: '轻量数据图表生成器', description: '在线可视化配置饼图、柱状图、折线图、环形图并导出 SVG/PNG', path: '/misc/charts', icon: BarChart3, keywords: ['图表', '饼图', '柱状图', '折线图', 'chart', '可视化'] },
       { id: 'perception-lab', name: '反应速度与色盲自测', description: '电竞级毫秒反应速度变色测速与经典假同色图卡色盲色弱自测', path: '/misc/perception', icon: Zap, keywords: ['反应速度', '色盲测试', '色弱', '眼力测试', '测速'] },
