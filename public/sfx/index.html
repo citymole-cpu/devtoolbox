@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Game SFX &amp; Music Loops Vol. 1 — Free 10-SFX Sampler &amp; Preview | ZapBits</title>
+  <meta name="description" content="Listen live and download 10 free retro game SFX + 1 seamless 120 BPM chiptune loop (44.1kHz WAV). 100% code-synthesized, zero AI watermarks, royalty-free commercial license." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="product" />
+  <meta property="og:title" content="Retro Game SFX &amp; Music Loops Vol. 1 — Free 10-SFX Sampler" />
+  <meta property="og:description" content="77 Retro SFX + 10 Seamless Loops ($7+). Test live waveforms &amp; seamless looping right in your browser, or grab the Free 10-SFX + 1 Loop Sampler ZIP." />
+  <meta property="og:url" content="https://zapbits.xyz/tools/sfx/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Retro Game SFX &amp; Music Loops Vol. 1 — Free 10-SFX Sampler" />
+  <meta name="twitter:description" content="100% code-synthesized retro game SFX &amp; seamless loops. Zero AI watermarks. Royalty-free commercial license." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Retro Game SFX & Music Loops Vol. 1",
+    "description": "77 retro game sound effects and 10 seamless music loops (WAV 44.1kHz + MP3 192kbps), 100% procedurally synthesized with zero AI watermarks.",
+    "brand": { "@type": "Brand", "name": "ZapBits" },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "7.00",
+      "availability": "https://schema.org/InStock",
+      "url": "https://zapbits.gumroad.com/l/czmitz"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --elevated: #0f172a;
+      --hover: #1e293b;
+      --border: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --dim: #64748b;
+      --cyan: #06b6d4;
+      --cyan-light: #22d3ee;
+      --cyan-soft: rgba(6, 182, 212, 0.14);
+      --gold: #f59e0b;
+      --gold-light: #fbbf24;
+      --gold-soft: rgba(245, 158, 11, 0.15);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 20% 0%, rgba(6, 182, 212, 0.08), transparent 45%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 980px; margin: 0 auto; padding: 20px 16px 56px; }
+
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--cyan), #0284c7);
+      color: #082f49;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill-btn:hover { border-color: var(--cyan); color: var(--cyan-light); background: var(--cyan-soft); }
+    .pill-btn.tg { border-color: rgba(34, 211, 238, 0.35); color: var(--cyan-light); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.96), rgba(17, 24, 39, 0.96));
+      border: 1px solid #263449;
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 22px;
+    }
+    .hero-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+    .tag.cyan { background: var(--cyan-soft); color: var(--cyan-light); border: 1px solid rgba(6, 182, 212, 0.35); }
+    .tag.green { background: var(--green-soft); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.35); }
+    .tag.gold { background: var(--gold-soft); color: var(--gold-light); border: 1px solid rgba(245, 158, 11, 0.35); }
+
+    .hero h1 { font-size: clamp(24px, 3.6vw, 34px); line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .hero p { color: var(--muted); font-size: 15px; max-width: 740px; margin-bottom: 20px; }
+
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--cyan), #0ea5e9);
+      color: #082f49;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: #1e293b;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .btn-gold:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--elevated);
+      color: var(--cyan-light);
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(6, 182, 212, 0.4);
+    }
+    .btn-outline:hover { background: var(--cyan-soft); }
+
+    /* Visualizer Panel */
+    .player-card {
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 22px;
+    }
+    .player-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .now-playing { display: flex; flex-direction: column; gap: 2px; }
+    .now-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--dim); font-weight: 700; }
+    .now-title { font-size: 15px; font-weight: 700; color: var(--cyan-light); }
+    .player-toggles { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .loop-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .loop-toggle.on { border-color: rgba(34, 197, 94, 0.5); background: var(--green-soft); color: #4ade80; }
+    #waveCanvas {
+      width: 100%;
+      height: 88px;
+      display: block;
+      background: #070b14;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    /* Filter & Track List */
+    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .filter-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn.active { background: var(--cyan-soft); color: var(--cyan-light); border-color: rgba(6, 182, 212, 0.4); }
+
+    .track-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; margin-bottom: 26px; }
+    .track-card {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 12px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .track-card:hover { background: var(--hover); border-color: #334155; }
+    .track-card.playing { border-color: var(--cyan); background: rgba(6, 182, 212, 0.08); }
+    .play-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(6, 182, 212, 0.45);
+      background: var(--cyan-soft);
+      color: var(--cyan-light);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .track-card.playing .play-btn { background: var(--cyan); color: #082f49; }
+    .track-info { flex: 1; min-width: 0; }
+    .track-name { font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .track-meta { font-size: 11.5px; color: var(--muted); display: flex; gap: 8px; align-items: center; margin-top: 2px; }
+    .loop-badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--gold-soft);
+      color: var(--gold-light);
+    }
+
+    /* Comparison & Telegram Banner */
+    .split-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .panel.pro { border-color: rgba(245, 158, 11, 0.35); background: linear-gradient(160deg, rgba(245, 158, 11, 0.06), var(--surface)); }
+    .panel h3 { font-size: 16px; margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; }
+    .panel ul { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .panel li::before { content: "✓ "; color: var(--cyan-light); font-weight: 700; }
+    .panel.pro li::before { color: var(--gold-light); }
+
+    .tg-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(15, 23, 42, 0.95));
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+    }
+    .tg-banner h3 { font-size: 16px; margin-bottom: 4px; }
+    .tg-banner p { font-size: 13px; color: var(--muted); }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--dim);
+    }
+    .src-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a href="../" class="brand" id="brandHomeLink">
+        <span class="brand-badge">ZB</span>
+        <span>ZapBits Audio &amp; DevToolBox</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="pill-btn" id="langBtn">中文 / EN</button>
+        <a href="https://t.me/zapbits" target="_blank" rel="noopener noreferrer" class="pill-btn tg" id="topTgLink">Telegram ↗</a>
+        <a href="../" class="pill-btn" id="topToolsLink">266 Dev Tools ↗</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-badges">
+        <span class="tag green" id="tagOrigin">100% Code-Synthesized · Zero AI Watermarks</span>
+        <span class="tag cyan" id="tagFormat">WAV 44.1kHz 16-Bit · Royalty-Free</span>
+        <span class="tag gold" id="tagLoop">Sample-Accurate Seamless Loops</span>
+      </div>
+      <h1 id="heroTitle">Retro Game SFX &amp; Music Loops Vol. 1</h1>
+      <p id="heroSub">
+        Audition 10 classic retro game SFX + 1 seamless 120 BPM chiptune loop right in your browser, test gapless looping live, and download the Free Sampler ZIP — or grab the full 77 SFX + 10 Loops pack for $7+.
+      </p>
+      <div class="cta-row">
+        <a href="./retro-vol1-free-sampler.zip" download class="btn-primary" id="downloadZipBtn">
+          ⬇ Download Free 10-SFX + 1 Loop (.zip · 900 KB)
+        </a>
+        <a href="https://zapbits.gumroad.com/l/czmitz" target="_blank" rel="noopener noreferrer" class="btn-gold" id="heroGumroadLink">
+          ⚡ Get Full Pack (77 SFX + 10 Loops · $7+) ↗
+        </a>
+        <a href="https://t.me/zapbits" target="_blank" rel="noopener noreferrer" class="btn-outline" id="heroTgLink">
+          ✈ Join Telegram for Free Drops
+        </a>
+      </div>
+    </section>
+
+    <section class="player-card">
+      <div class="player-top">
+        <div class="now-playing">
+          <span class="now-label" id="nowLabel">LIVE WEB AUDIO WAVEFORM</span>
+          <span class="now-title" id="nowTitle">Click any sound below to audition</span>
+        </div>
+        <div class="player-toggles">
+          <button type="button" class="loop-toggle on" id="loopToggleBtn">🔁 Seamless Loop Test: ON</button>
+          <button type="button" class="pill-btn" id="stopBtn">■ Stop</button>
+        </div>
+      </div>
+      <canvas id="waveCanvas" width="940" height="88"></canvas>
+    </section>
+
+    <div class="filter-bar" id="filterBar"></div>
+    <section class="track-grid" id="trackGrid"></section>
+
+    <section class="split-grid">
+      <div class="panel">
+        <h3>
+          <span id="freeCardTitle">Free Sampler Pack</span>
+          <span class="tag cyan">$0</span>
+        </h3>
+        <ul id="freeCardList"></ul>
+        <a href="./retro-vol1-free-sampler.zip" download class="btn-primary" style="width:100%;justify-content:center;" id="cardZipBtn">
+          ⬇ Download Free Sampler ZIP
+        </a>
+      </div>
+      <div class="panel pro">
+        <h3>
+          <span id="proCardTitle">Full Pack Vol. 1</span>
+          <span class="tag gold">$7+</span>
+        </h3>
+        <ul id="proCardList"></ul>
+        <a href="https://zapbits.gumroad.com/l/czmitz" target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%;justify-content:center;" id="cardGumroadLink">
+          ⚡ Buy Full Pack on Gumroad ↗
+        </a>
+      </div>
+    </section>
+
+    <section class="tg-banner">
+      <div>
+        <h3 id="tgBannerTitle">Get Free Weekly SFX Drops &amp; DevToolBox Updates</h3>
+        <p id="tgBannerSub">Join our Telegram channel + discussion group for free game-dev asset samplers, Chrome extension drops, and indie dev requests.</p>
+      </div>
+      <a href="https://t.me/zapbits" target="_blank" rel="noopener noreferrer" class="btn-outline" id="bannerTgLink">
+        Join @zapbits ↗
+      </a>
+    </section>
+
+    <footer class="footer">
+      <span id="footerCopy">ZapBits Audio · 100% Procedural Code Synthesis · No AI / No SynthID</span>
+      <span class="src-chip" id="srcIndicator">src: direct</span>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      // Source-based Telegram invite link mapping:
+      // Replace specific entries with per-channel Telegram invite links (e.g. 'https://t.me/+xxxx') for exact attribution.
+      const TG_INVITE_BY_SRC = {
+        default: 'https://t.me/zapbits',
+        // reddit: 'https://t.me/+REPLACE_REDDIT_INVITE',
+        // itch: 'https://t.me/+REPLACE_ITCH_INVITE',
+        // discord: 'https://t.me/+REPLACE_DISCORD_INVITE',
+        // devtoolbox: 'https://t.me/+REPLACE_DEVTOOLBOX_INVITE',
+        // gumroad: 'https://t.me/+REPLACE_GUMROAD_INVITE',
+      };
+
+      const GUMROAD_BASE = 'https://zapbits.gumroad.com/l/czmitz';
+      const TOOLS_BASE = 'https://zapbits.xyz/tools/';
+
+      const params = new URLSearchParams(window.location.search);
+      const rawSrc = params.get('src') || params.get('ref') || params.get('utm_source') || 'direct';
+      const src = rawSrc.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 48) || 'direct';
+
+      const COPY = {
+        en: {
+          tagOrigin: '100% Code-Synthesized · Zero AI Watermarks',
+          tagFormat: 'WAV 44.1kHz 16-Bit · Royalty-Free',
+          tagLoop: 'Sample-Accurate Seamless Loops',
+          heroTitle: 'Retro Game SFX & Music Loops Vol. 1',
+          heroSub: 'Audition 10 classic retro game SFX + 1 seamless 120 BPM chiptune loop right in your browser, test gapless looping live, and download the Free Sampler ZIP — or grab the full 77 SFX + 10 Loops pack for $7+.',
+          downloadZip: '⬇ Download Free 10-SFX + 1 Loop (.zip · 900 KB)',
+          getFull: '⚡ Get Full Pack (77 SFX + 10 Loops · $7+) ↗',
+          joinTg: '✈ Join Telegram for Free Drops',
+          nowLabel: 'LIVE WEB AUDIO WAVEFORM',
+          nowIdle: 'Click any sound below to audition',
+          loopOn: '🔁 Seamless Loop Test: ON',
+          loopOff: '🔁 Seamless Loop Test: OFF',
+          stop: '■ Stop',
+          cats: { all: 'All (11)', ui: 'UI (2)', gameplay: 'Gameplay (5)', combat: 'Combat (3)', loop: 'Seamless Loop (1)' },
+          freeCardTitle: 'Free Sampler Pack',
+          freeList: [
+            '10 game-ready retro WAV SFX (UI, Coin, Jump, Laser, Explosion, Heal)',
+            '1 sample-accurate 120 BPM seamless chiptune loop (8.00s)',
+            '44.1 kHz 16-bit PCM WAV · 100% code-synthesized (zero AI)',
+            'Commercial use allowed in games & videos (with attribution)'
+          ],
+          cardZipBtn: '⬇ Download Free Sampler ZIP',
+          proCardTitle: 'Full Pack Vol. 1',
+          proList: [
+            '77 retro SFX across UI, Coin, Jump, Laser, Explosion, Hit, Magic & more',
+            '10 seamless background music loops (Town, Forest, Boss, Space, Dungeon)',
+            'Both WAV 44.1kHz + MP3 192kbps included (175 files, 18 MB ZIP)',
+            'Full royalty-free commercial license without attribution required'
+          ],
+          cardGumroad: '⚡ Buy Full Pack on Gumroad ($7+) ↗',
+          tgBannerTitle: 'Get Free Weekly SFX Drops & DevToolBox Updates',
+          tgBannerSub: 'Join our Telegram channel + discussion group for free game-dev samplers, Chrome extension updates, and custom requests.',
+          tgBannerBtn: 'Join @zapbits ↗',
+          topTools: '266 Dev Tools ↗',
+          footerCopy: 'ZapBits Audio · 100% Procedural Code Synthesis · No AI / No SynthID',
+        },
+        zh: {
+          tagOrigin: '100% 代码程序化合成 · 零 AI / 零水印',
+          tagFormat: 'WAV 44.1kHz 16-Bit · 商用免版税',
+          tagLoop: '采样级无缝循环音乐',
+          heroTitle: 'Retro Game SFX & Music Loops Vol. 1',
+          heroSub: '直接在浏览器实时试听 10 款经典复古游戏音效 + 1 首 120 BPM 无缝循环音乐、实测无间断循环点，免费下载体验包 ZIP，或 $7+ 解锁全部 77 音效 + 10 循环音乐完整包。',
+          downloadZip: '⬇ 免费下载 10 音效 + 1 循环体验包 (.zip · 900 KB)',
+          getFull: '⚡ 购买完整包 (77 音效 + 10 循环 · $7+) ↗',
+          joinTg: '✈ 加入 Telegram 领免费素材',
+          nowLabel: 'WEB AUDIO 实时波形试听器',
+          nowIdle: '点击下方任意音轨立即试听波形',
+          loopOn: '🔁 无缝循环测试：开启',
+          loopOff: '🔁 无缝循环测试：关闭',
+          stop: '■ 停止',
+          cats: { all: '全部 (11)', ui: 'UI 交互 (2)', gameplay: '玩法反馈 (5)', combat: '战斗特效 (3)', loop: '无缝循环曲 (1)' },
+          freeCardTitle: '免费试听体验包',
+          freeList: [
+            '10 个高频游戏音效（UI、金币、跳跃、激光、爆炸、治疗）',
+            '1 首 120 BPM 采样级无缝循环像素冒险 BGM（8.00 秒）',
+            '44.1 kHz 16-bit WAV · 纯代码合成、无 AI 水印',
+            '支持个人与商业游戏/视频项目使用'
+          ],
+          cardZipBtn: '⬇ 免费下载体验包 ZIP',
+          proCardTitle: '完整商业版 Vol. 1',
+          proList: [
+            '77 个完整复古音效（UI / 金币 / 跳跃 / 激光 / 爆炸 / 打击 / 魔法等）',
+            '10 首不同场景无缝循环配乐（小镇 / 森林 / 太空 / 地牢 / Boss 等）',
+            'WAV 44.1kHz + MP3 192kbps 双格式（共 175 文件，18 MB）',
+            '完整商业买断授权，无需署名，永久可用'
+          ],
+          cardGumroad: '⚡ 前往 Gumroad 购买完整包 ($7+) ↗',
+          tgBannerTitle: '加入 ZapBits Telegram 频道领免费资源',
+          tgBannerSub: '每周免费游戏素材掉落、DevToolBox 开发工具更新，欢迎独立开发者在关联群交流需求。',
+          tgBannerBtn: '加入 @zapbits ↗',
+          topTools: '266 款开发工具 ↗',
+          footerCopy: 'ZapBits Audio · 100% 程序化代码合成 · 无 AI / 无 SynthID 水印',
+        },
+      };
+
+      let lang = params.get('lang') === 'zh' || /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+      let activeCat = 'all';
+      let tracks = [];
+      let loopEnabled = true;
+
+      // Audio state
+      let audioCtx = null;
+      let analyser = null;
+      let currentSource = null;
+      let currentTrackId = null;
+      let animFrameId = null;
+      const bufferCache = new Map();
+
+      function buildTrackedGumroadUrl() {
+        const u = new URL(GUMROAD_BASE);
+        u.searchParams.set('utm_source', src);
+        u.searchParams.set('utm_medium', 'sfx_preview');
+        u.searchParams.set('utm_campaign', 'retro_vol1');
+        return u.toString();
+      }
+
+      function buildTrackedToolsUrl() {
+        const u = new URL(TOOLS_BASE);
+        u.searchParams.set('utm_source', 'sfx_preview');
+        u.searchParams.set('ref', src);
+        return u.toString();
+      }
+
+      function buildTrackedTgUrl() {
+        const key = Object.keys(TG_INVITE_BY_SRC).find((k) => k !== 'default' && src.toLowerCase().includes(k));
+        return key ? TG_INVITE_BY_SRC[key] : TG_INVITE_BY_SRC.default;
+      }
+
+      function applyTrackedLinks() {
+        const gumroadUrl = buildTrackedGumroadUrl();
+        const tgUrl = buildTrackedTgUrl();
+        const toolsUrl = buildTrackedToolsUrl();
+
+        document.getElementById('heroGumroadLink').href = gumroadUrl;
+        document.getElementById('cardGumroadLink').href = gumroadUrl;
+        document.getElementById('topTgLink').href = tgUrl;
+        document.getElementById('heroTgLink').href = tgUrl;
+        document.getElementById('bannerTgLink').href = tgUrl;
+        document.getElementById('topToolsLink').href = toolsUrl;
+        document.getElementById('brandHomeLink').href = toolsUrl;
+        document.getElementById('srcIndicator').textContent = `src: ${src}`;
+      }
+
+      function renderTexts() {
+        const c = COPY[lang];
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        document.getElementById('langBtn').textContent = lang === 'zh' ? 'EN / 中文' : '中文 / EN';
+        document.getElementById('tagOrigin').textContent = c.tagOrigin;
+        document.getElementById('tagFormat').textContent = c.tagFormat;
+        document.getElementById('tagLoop').textContent = c.tagLoop;
+        document.getElementById('heroTitle').textContent = c.heroTitle;
+        document.getElementById('heroSub').textContent = c.heroSub;
+        document.getElementById('downloadZipBtn').textContent = c.downloadZip;
+        document.getElementById('heroGumroadLink').textContent = c.getFull;
+        document.getElementById('heroTgLink').textContent = c.joinTg;
+        document.getElementById('nowLabel').textContent = c.nowLabel;
+        if (!currentTrackId) document.getElementById('nowTitle').textContent = c.nowIdle;
+        document.getElementById('loopToggleBtn').textContent = loopEnabled ? c.loopOn : c.loopOff;
+        document.getElementById('stopBtn').textContent = c.stop;
+        document.getElementById('freeCardTitle').textContent = c.freeCardTitle;
+        document.getElementById('cardZipBtn').textContent = c.cardZipBtn;
+        document.getElementById('proCardTitle').textContent = c.proCardTitle;
+        document.getElementById('cardGumroadLink').textContent = c.cardGumroad;
+        document.getElementById('tgBannerTitle').textContent = c.tgBannerTitle;
+        document.getElementById('tgBannerSub').textContent = c.tgBannerSub;
+        document.getElementById('bannerTgLink').textContent = c.tgBannerBtn;
+        document.getElementById('topToolsLink').textContent = c.topTools;
+        document.getElementById('footerCopy').textContent = c.footerCopy;
+
+        const freeUl = document.getElementById('freeCardList');
+        freeUl.innerHTML = c.freeList.map((li) => `<li>${li}</li>`).join('');
+        const proUl = document.getElementById('proCardList');
+        proUl.innerHTML = c.proList.map((li) => `<li>${li}</li>`).join('');
+
+        renderFilters();
+        renderTracks();
+      }
+
+      function renderFilters() {
+        const c = COPY[lang];
+        const bar = document.getElementById('filterBar');
+        bar.innerHTML = '';
+        for (const [id, label] of Object.entries(c.cats)) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `filter-btn${activeCat === id ? ' active' : ''}`;
+          btn.textContent = label;
+          btn.addEventListener('click', () => {
+            activeCat = id;
+            renderFilters();
+            renderTracks();
+          });
+          bar.appendChild(btn);
+        }
+      }
+
+      function renderTracks() {
+        const grid = document.getElementById('trackGrid');
+        grid.innerHTML = '';
+        const list = activeCat === 'all' ? tracks : tracks.filter((t) => t.category === activeCat);
+        for (const tr of list) {
+          const isPlaying = currentTrackId === tr.id;
+          const card = document.createElement('div');
+          card.className = `track-card${isPlaying ? ' playing' : ''}`;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'play-btn';
+          btn.textContent = isPlaying ? '■' : '▶';
+          btn.addEventListener('click', () => {
+            if (isPlaying) stopPlayback();
+            else playTrack(tr);
+          });
+
+          const info = document.createElement('div');
+          info.className = 'track-info';
+          const name = document.createElement('div');
+          name.className = 'track-name';
+          name.textContent = lang === 'zh' ? tr.titleZh : tr.title;
+
+          const meta = document.createElement('div');
+          meta.className = 'track-meta';
+          meta.innerHTML = `<span>${tr.duration}</span><span>${tr.sizeKb} KB WAV</span>`;
+          if (tr.loop) {
+            const lb = document.createElement('span');
+            lb.className = 'loop-badge';
+            lb.textContent = 'LOOP';
+            meta.appendChild(lb);
+          }
+
+          info.appendChild(name);
+          info.appendChild(meta);
+          card.appendChild(btn);
+          card.appendChild(info);
+          grid.appendChild(card);
+        }
+      }
+
+      function ensureAudio() {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new Ctx();
+          analyser = audioCtx.createAnalyser();
+          analyser.fftSize = 256;
+          analyser.connect(audioCtx.destination);
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+      }
+
+      function stopPlayback() {
+        if (currentSource) {
+          try { currentSource.stop(); } catch (_) {}
+          try { currentSource.disconnect(); } catch (_) {}
+          currentSource = null;
+        }
+        currentTrackId = null;
+        document.getElementById('nowTitle').textContent = COPY[lang].nowIdle;
+        renderTracks();
+      }
+
+      async function playTrack(tr) {
+        ensureAudio();
+        stopPlayback();
+        currentTrackId = tr.id;
+        document.getElementById('nowTitle').textContent = lang === 'zh' ? tr.titleZh : tr.title;
+        renderTracks();
+
+        let audioBuf = bufferCache.get(tr.file);
+        if (!audioBuf) {
+          const res = await fetch(`./samples/${tr.file}`);
+          const arr = await res.arrayBuffer();
+          audioBuf = await audioCtx.decodeAudioData(arr);
+          bufferCache.set(tr.file, audioBuf);
+        }
+
+        if (currentTrackId !== tr.id) return;
+        const srcNode = audioCtx.createBufferSource();
+        srcNode.buffer = audioBuf;
+        srcNode.loop = tr.loop && loopEnabled;
+        srcNode.connect(analyser);
+        srcNode.onended = () => {
+          if (currentSource === srcNode && !srcNode.loop) {
+            currentSource = null;
+            currentTrackId = null;
+            document.getElementById('nowTitle').textContent = COPY[lang].nowIdle;
+            renderTracks();
+          }
+        };
+        currentSource = srcNode;
+        srcNode.start(0);
+      }
+
+      function drawVisualizer() {
+        const canvas = document.getElementById('waveCanvas');
+        const ctx = canvas.getContext('2d');
+        const w = canvas.width;
+        const h = canvas.height;
+        ctx.clearRect(0, 0, w, h);
+
+        // Subtle center baseline
+        ctx.strokeStyle = 'rgba(30, 41, 59, 0.9)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(0, h / 2);
+        ctx.lineTo(w, h / 2);
+        ctx.stroke();
+
+        if (analyser && currentSource) {
+          const data = new Uint8Array(analyser.frequencyBinCount);
+          analyser.getByteTimeDomainData(data);
+          ctx.lineWidth = 2.2;
+          ctx.strokeStyle = '#22d3ee';
+          ctx.beginPath();
+          const slice = w / data.length;
+          for (let i = 0; i < data.length; i++) {
+            const v = data[i] / 128.0;
+            const y = (v * h) / 2;
+            if (i === 0) ctx.moveTo(0, y);
+            else ctx.lineTo(i * slice, y);
+          }
+          ctx.stroke();
+        }
+        animFrameId = requestAnimationFrame(drawVisualizer);
+      }
+
+      document.getElementById('langBtn').addEventListener('click', () => {
+        lang = lang === 'en' ? 'zh' : 'en';
+        renderTexts();
+      });
+
+      document.getElementById('loopToggleBtn').addEventListener('click', () => {
+        loopEnabled = !loopEnabled;
+        document.getElementById('loopToggleBtn').classList.toggle('on', loopEnabled);
+        if (currentSource) {
+          const tr = tracks.find((t) => t.id === currentTrackId);
+          currentSource.loop = Boolean(tr && tr.loop && loopEnabled);
+        }
+        renderTexts();
+      });
+
+      document.getElementById('stopBtn').addEventListener('click', stopPlayback);
+
+      async function boot() {
+        applyTrackedLinks();
+        const res = await fetch('./samples/manifest.json');
+        const data = await res.json();
+        tracks = data.tracks || [];
+        renderTexts();
+        if (!animFrameId) drawVisualizer();
+      }
+
+      boot();
+    })();
+  </script>
+</body>
+</html>

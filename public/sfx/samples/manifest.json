@@ -1,0 +1,114 @@
+{
+  "tracks": [
+    {
+      "id": "ui-click",
+      "file": "01_ui_click.wav",
+      "title": "UI Hover / Click",
+      "titleZh": "UI 悬停 / 点击",
+      "category": "ui",
+      "duration": "0.07s",
+      "loop": false,
+      "sizeKb": 5.6
+    },
+    {
+      "id": "ui-confirm",
+      "file": "02_ui_confirm.wav",
+      "title": "UI Confirm Chime",
+      "titleZh": "UI 确认提示音",
+      "category": "ui",
+      "duration": "0.20s",
+      "loop": false,
+      "sizeKb": 17.3
+    },
+    {
+      "id": "coin-pickup",
+      "file": "03_coin_pickup.wav",
+      "title": "Coin Pickup (8-Bit)",
+      "titleZh": "8-Bit 金币拾取",
+      "category": "gameplay",
+      "duration": "0.34s",
+      "loop": false,
+      "sizeKb": 28.9
+    },
+    {
+      "id": "powerup",
+      "file": "04_powerup_levelup.wav",
+      "title": "Power-Up / Level Up",
+      "titleZh": "升级 / 道具强化",
+      "category": "gameplay",
+      "duration": "0.55s",
+      "loop": false,
+      "sizeKb": 47.5
+    },
+    {
+      "id": "jump-retro",
+      "file": "05_jump_retro.wav",
+      "title": "Retro Arcade Jump",
+      "titleZh": "复古街机跳跃",
+      "category": "gameplay",
+      "duration": "0.22s",
+      "loop": false,
+      "sizeKb": 19.0
+    },
+    {
+      "id": "laser-pew",
+      "file": "06_laser_pew.wav",
+      "title": "Sci-Fi Laser Zap",
+      "titleZh": "科幻激光发射",
+      "category": "combat",
+      "duration": "0.23s",
+      "loop": false,
+      "sizeKb": 19.9
+    },
+    {
+      "id": "hit-impact",
+      "file": "07_hit_impact.wav",
+      "title": "Retro Hit Impact",
+      "titleZh": "打击命中反馈",
+      "category": "combat",
+      "duration": "0.20s",
+      "loop": false,
+      "sizeKb": 17.3
+    },
+    {
+      "id": "explosion-8bit",
+      "file": "08_explosion_8bit.wav",
+      "title": "8-Bit Explosion",
+      "titleZh": "8-Bit 像素爆炸",
+      "category": "combat",
+      "duration": "0.56s",
+      "loop": false,
+      "sizeKb": 48.3
+    },
+    {
+      "id": "magic-sparkle",
+      "file": "09_magic_sparkle.wav",
+      "title": "Magic Heal Sparkle",
+      "titleZh": "魔法治疗闪烁",
+      "category": "gameplay",
+      "duration": "0.53s",
+      "loop": false,
+      "sizeKb": 45.9
+    },
+    {
+      "id": "hurt-error",
+      "file": "10_hurt_error.wav",
+      "title": "Error / Damage Buzz",
+      "titleZh": "错误 / 受伤提示",
+      "category": "gameplay",
+      "duration": "0.30s",
+      "loop": false,
+      "sizeKb": 25.9
+    },
+    {
+      "id": "loop-pixel-adventure",
+      "file": "11_loop_pixel_adventure_120bpm.wav",
+      "title": "Pixel Adventure (120 BPM Seamless Loop)",
+      "titleZh": "像素冒险 BGM（120 BPM 无缝循环）",
+      "category": "loop",
+      "duration": "8.00s",
+      "loop": true,
+      "sizeKb": 689.1
+    }
+  ]
+}
