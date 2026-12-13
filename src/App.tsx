@@ -268,6 +268,7 @@ const BodySurfaceAreaCalculator = lazy(() => import('./pages/misc/BodySurfaceAre
 const SmokingCessationSavingsCalculator = lazy(() => import('./pages/misc/SmokingCessationSavingsCalculator'))
 const LifeExpectancyEstimator = lazy(() => import('./pages/misc/LifeExpectancyEstimator'))
 const VisionConverter = lazy(() => import('./pages/misc/VisionConverter'))
+const BloodTypeInheritanceCalculator = lazy(() => import('./pages/misc/BloodTypeInheritanceCalculator'))
 const FuelCalculator = lazy(() => import('./pages/misc/FuelCalculator'))
 const ElectricityBillCalculator = lazy(() => import('./pages/misc/ElectricityBillCalculator'))
 const WaterBillCalculator = lazy(() => import('./pages/misc/WaterBillCalculator'))
@@ -596,6 +597,7 @@ export default function App() {
         <Route path="/misc/smoking-cessation-savings-calculator" element={<SmokingCessationSavingsCalculator />} />
         <Route path="/misc/life-expectancy-estimator" element={<LifeExpectancyEstimator />} />
         <Route path="/misc/vision-converter" element={<VisionConverter />} />
+        <Route path="/misc/blood-type-inheritance-calculator" element={<BloodTypeInheritanceCalculator />} />
         <Route path="/misc/fuel-calculator" element={<FuelCalculator />} />
         <Route path="/misc/electricity-bill-calculator" element={<ElectricityBillCalculator />} />
         <Route path="/misc/water-bill-calculator" element={<WaterBillCalculator />} />

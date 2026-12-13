@@ -85,6 +85,7 @@ import {
   Gauge,
   CigaretteOff,
   Hourglass,
+  Dna,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -478,6 +479,7 @@ export const categories: CategoryInfo[] = [
       { id: 'smoking-cessation-savings-calculator', name: '戒烟节省与健康恢复计算器', description: '输入每日吸烟支数、每包价格、每包支数及已戒烟天数或计划戒烟日期，实时计算已节省金额、少吸支数及 1 年/5 年/10 年累计节省额，并展示 20 分钟至 15 年健康恢复时间线（仅供参考，戒烟请咨询专业人士）', path: '/misc/smoking-cessation-savings-calculator', icon: CigaretteOff, keywords: ['戒烟计算器', '戒烟省钱计算器', '戒烟节省与健康恢复计算器', '戒烟健康恢复时间线', '戒烟打卡', '少吸支数', '香烟开销计算', 'quit smoking calculator', 'smoking cessation savings', 'stop smoking calculator', 'quit smoking timeline', '禁煙節約計算機', '禁煙メリット', '禁煙タイムライン'] },
       { id: 'life-expectancy-estimator', name: '预期寿命估算器', description: '输入当前年龄、性别与吸烟、运动频率、饮酒、睡眠、BMI、饮食及压力等生活方式因素，按公开统计常识加减模型估算预期寿命与剩余年数、天数及周末数等趣味换算（粗略统计模型，个体差异极大，仅供娱乐参考，非医学预测）', path: '/misc/life-expectancy-estimator', icon: Hourglass, keywords: ['预期寿命估算器', '寿命计算器', '剩余寿命', '生命倒计时', '剩余天数', '剩余周末', '健康生活方式', 'life expectancy estimator', 'life expectancy calculator', 'lifespan calculator', 'longevity calculator', '寿命予測', '平均余命計算', '余命シミュレーター'] },
       { id: 'vision-converter', name: '视力换算器', description: '支持左右眼分别输入，在小数视力（如 1.0）、Snellen 分数（20/20、6/6）、logMAR、五分记录法与近视度数近似值之间互转并附对照表（度数换算为近似经验值，不能替代专业验光）', path: '/misc/vision-converter', icon: Eye, keywords: ['视力换算器', '视力对照表', '小数视力', 'snellen', '20/20', '6/6', 'logmar', '近视度数换算', '五分视力', '左右眼视力', 'vision converter', 'visual acuity converter', 'snellen chart', 'logmar converter', '視力換算', '視力変換', '視力表'] },
+      { id: 'blood-type-inheritance-calculator', name: '血型遗传计算器', description: '输入父母双方 ABO 血型（可选已知基因型 AA/AO、BB/BO）与 Rh 阳性/阴性，按孟德尔遗传规律推算子女血型概率分布并支持父母+子女一致性检查（含孟买型、cis-AB 等罕见变异提醒，仅供科普参考，不能用于亲子鉴定或医学判断）', path: '/misc/blood-type-inheritance-calculator', icon: Dna, keywords: ['血型遗传计算器', '血型计算器', '父母子女血型', 'abo血型遗传', 'rh血型遗传', '孟德尔遗传', '血型一致性检查', 'cis-ab', '孟买型', 'blood type inheritance calculator', 'blood type calculator', 'abo inheritance', 'rh factor calculator', '血液型遺伝計算機', '血液型計算', 'メンデル遺伝'] },
       { id: 'keycode-tester', name: '键盘 KeyCode 测试', description: '按下任意键捕捉 event.key/code/keyCode 与全键盘编码速查', path: '/misc/keycode', icon: Keyboard, keywords: ['keycode', '键盘测试', '按键码', 'key', 'code', 'which'] },
       { id: 'chart-generator', name: '轻量数据图表生成器', description: '在线可视化配置饼图、柱状图、折线图、环形图并导出 SVG/PNG', path: '/misc/charts', icon: BarChart3, keywords: ['图表', '饼图', '柱状图', '折线图', 'chart', '可视化'] },
       { id: 'perception-lab', name: '反应速度与色盲自测', description: '电竞级毫秒反应速度变色测速与经典假同色图卡色盲色弱自测', path: '/misc/perception', icon: Zap, keywords: ['反应速度', '色盲测试', '色弱', '眼力测试', '测速'] },
