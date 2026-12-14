@@ -268,6 +268,7 @@ const BloodPressureCalculator = lazy(() => import('./pages/misc/BloodPressureCal
 const BodySurfaceAreaCalculator = lazy(() => import('./pages/misc/BodySurfaceAreaCalculator'))
 const EgfrCalculator = lazy(() => import('./pages/misc/EgfrCalculator'))
 const BloodSugarConverter = lazy(() => import('./pages/misc/BloodSugarConverter'))
+const CholesterolConverter = lazy(() => import('./pages/misc/CholesterolConverter'))
 const IntermittentFastingCalculator = lazy(() => import('./pages/misc/IntermittentFastingCalculator'))
 const SmokingCessationSavingsCalculator = lazy(() => import('./pages/misc/SmokingCessationSavingsCalculator'))
 const LifeExpectancyEstimator = lazy(() => import('./pages/misc/LifeExpectancyEstimator'))
@@ -603,6 +604,7 @@ export default function App() {
         <Route path="/misc/body-surface-area-calculator" element={<BodySurfaceAreaCalculator />} />
         <Route path="/misc/egfr-calculator" element={<EgfrCalculator />} />
         <Route path="/misc/blood-sugar-converter" element={<BloodSugarConverter />} />
+        <Route path="/misc/cholesterol-converter" element={<CholesterolConverter />} />
         <Route path="/misc/intermittent-fasting-calculator" element={<IntermittentFastingCalculator />} />
         <Route path="/misc/smoking-cessation-savings-calculator" element={<SmokingCessationSavingsCalculator />} />
         <Route path="/misc/life-expectancy-estimator" element={<LifeExpectancyEstimator />} />
