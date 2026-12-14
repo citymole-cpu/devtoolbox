@@ -6,1552 +6,1557 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/base-converter</loc>
+    <loc>https://zapbits.xyz/tools/convert/base-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/csv-to-markdown-table</loc>
+    <loc>https://zapbits.xyz/tools/convert/csv-to-markdown-table/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/curl-to-code</loc>
+    <loc>https://zapbits.xyz/tools/convert/curl-to-code/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/currency-capital</loc>
+    <loc>https://zapbits.xyz/tools/convert/currency-capital/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/html-jsx</loc>
+    <loc>https://zapbits.xyz/tools/convert/html-jsx/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/html-markdown</loc>
+    <loc>https://zapbits.xyz/tools/convert/html-markdown/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-csv</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-csv/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-to-excel</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-to-excel/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-to-markdown-table</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-to-markdown-table/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-to-sql</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-to-sql/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-toml</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-toml/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-typescript</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-typescript/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-xml</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-xml/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/json-yaml</loc>
+    <loc>https://zapbits.xyz/tools/convert/json-yaml/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/markdown-to-html</loc>
+    <loc>https://zapbits.xyz/tools/convert/markdown-to-html/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/properties-json</loc>
+    <loc>https://zapbits.xyz/tools/convert/properties-json/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/query-string</loc>
+    <loc>https://zapbits.xyz/tools/convert/query-string/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/radix</loc>
+    <loc>https://zapbits.xyz/tools/convert/radix/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/rmb-capital</loc>
+    <loc>https://zapbits.xyz/tools/convert/rmb-capital/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/timestamp</loc>
+    <loc>https://zapbits.xyz/tools/convert/timestamp/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/convert/timezone</loc>
+    <loc>https://zapbits.xyz/tools/convert/timezone/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/aes</loc>
+    <loc>https://zapbits.xyz/tools/crypto/aes/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/bcrypt</loc>
+    <loc>https://zapbits.xyz/tools/crypto/bcrypt/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/crc32</loc>
+    <loc>https://zapbits.xyz/tools/crypto/crc32/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/des</loc>
+    <loc>https://zapbits.xyz/tools/crypto/des/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/file-hash</loc>
+    <loc>https://zapbits.xyz/tools/crypto/file-hash/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/hmac</loc>
+    <loc>https://zapbits.xyz/tools/crypto/hmac/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/md5</loc>
+    <loc>https://zapbits.xyz/tools/crypto/md5/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/password-strength</loc>
+    <loc>https://zapbits.xyz/tools/crypto/password-strength/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/rsa</loc>
+    <loc>https://zapbits.xyz/tools/crypto/rsa/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/sha</loc>
+    <loc>https://zapbits.xyz/tools/crypto/sha/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/sri-hash</loc>
+    <loc>https://zapbits.xyz/tools/crypto/sri-hash/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/totp</loc>
+    <loc>https://zapbits.xyz/tools/crypto/totp/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/crypto/uuid</loc>
+    <loc>https://zapbits.xyz/tools/crypto/uuid/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/css/box-shadow-generator</loc>
+    <loc>https://zapbits.xyz/tools/css/box-shadow-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/css/color-palette-generator</loc>
+    <loc>https://zapbits.xyz/tools/css/color-palette-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/css/easing-generator</loc>
+    <loc>https://zapbits.xyz/tools/css/easing-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/css/flexbox</loc>
+    <loc>https://zapbits.xyz/tools/css/flexbox/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/css/gradient-generator</loc>
+    <loc>https://zapbits.xyz/tools/css/gradient-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/css/grid</loc>
+    <loc>https://zapbits.xyz/tools/css/grid/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/dev/uuid-generator</loc>
+    <loc>https://zapbits.xyz/tools/dev/uuid-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/encode/base32-base58</loc>
+    <loc>https://zapbits.xyz/tools/encode/base32-base58/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/encode/base64</loc>
+    <loc>https://zapbits.xyz/tools/encode/base64/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/encode/html-entities</loc>
+    <loc>https://zapbits.xyz/tools/encode/html-entities/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/encode/jwt</loc>
+    <loc>https://zapbits.xyz/tools/encode/jwt/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/encode/morse</loc>
+    <loc>https://zapbits.xyz/tools/encode/morse/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/encode/unicode</loc>
+    <loc>https://zapbits.xyz/tools/encode/unicode/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/encode/url</loc>
+    <loc>https://zapbits.xyz/tools/encode/url/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/css</loc>
+    <loc>https://zapbits.xyz/tools/format/css/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/css-generator</loc>
+    <loc>https://zapbits.xyz/tools/format/css-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/css-visual</loc>
+    <loc>https://zapbits.xyz/tools/format/css-visual/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/header-cookie</loc>
+    <loc>https://zapbits.xyz/tools/format/header-cookie/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/html</loc>
+    <loc>https://zapbits.xyz/tools/format/html/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/javascript</loc>
+    <loc>https://zapbits.xyz/tools/format/javascript/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/minify</loc>
+    <loc>https://zapbits.xyz/tools/format/minify/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/sql</loc>
+    <loc>https://zapbits.xyz/tools/format/sql/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/universal</loc>
+    <loc>https://zapbits.xyz/tools/format/universal/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/format/xml</loc>
+    <loc>https://zapbits.xyz/tools/format/xml/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/diff</loc>
+    <loc>https://zapbits.xyz/tools/json/diff/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/escape</loc>
+    <loc>https://zapbits.xyz/tools/json/escape/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/formatter</loc>
+    <loc>https://zapbits.xyz/tools/json/formatter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/json-to-python</loc>
+    <loc>https://zapbits.xyz/tools/json/json-to-python/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/json-to-rust</loc>
+    <loc>https://zapbits.xyz/tools/json/json-to-rust/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/minify-escape</loc>
+    <loc>https://zapbits.xyz/tools/json/minify-escape/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/mock-generator</loc>
+    <loc>https://zapbits.xyz/tools/json/mock-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/path</loc>
+    <loc>https://zapbits.xyz/tools/json/path/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/schema</loc>
+    <loc>https://zapbits.xyz/tools/json/schema/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/to-csharp</loc>
+    <loc>https://zapbits.xyz/tools/json/to-csharp/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/to-go</loc>
+    <loc>https://zapbits.xyz/tools/json/to-go/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/to-java</loc>
+    <loc>https://zapbits.xyz/tools/json/to-java/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/to-typescript</loc>
+    <loc>https://zapbits.xyz/tools/json/to-typescript/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/json/tree-view</loc>
+    <loc>https://zapbits.xyz/tools/json/tree-view/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/jwt/generator</loc>
+    <loc>https://zapbits.xyz/tools/jwt/generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/avatar-frame</loc>
+    <loc>https://zapbits.xyz/tools/media/avatar-frame/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/barcode-generator</loc>
+    <loc>https://zapbits.xyz/tools/media/barcode-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/doodle-board</loc>
+    <loc>https://zapbits.xyz/tools/media/doodle-board/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/exif</loc>
+    <loc>https://zapbits.xyz/tools/media/exif/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/favicon-gen</loc>
+    <loc>https://zapbits.xyz/tools/media/favicon-gen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/gif-frames</loc>
+    <loc>https://zapbits.xyz/tools/media/gif-frames/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/grayscale</loc>
+    <loc>https://zapbits.xyz/tools/media/grayscale/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/id-photo</loc>
+    <loc>https://zapbits.xyz/tools/media/id-photo/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/id-photo-std</loc>
+    <loc>https://zapbits.xyz/tools/media/id-photo-std/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-base64</loc>
+    <loc>https://zapbits.xyz/tools/media/image-base64/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-compress</loc>
+    <loc>https://zapbits.xyz/tools/media/image-compress/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-compressor</loc>
+    <loc>https://zapbits.xyz/tools/media/image-compressor/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-convert</loc>
+    <loc>https://zapbits.xyz/tools/media/image-convert/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-crop</loc>
+    <loc>https://zapbits.xyz/tools/media/image-crop/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-filters</loc>
+    <loc>https://zapbits.xyz/tools/media/image-filters/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-picker</loc>
+    <loc>https://zapbits.xyz/tools/media/image-picker/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-resize</loc>
+    <loc>https://zapbits.xyz/tools/media/image-resize/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-to-pdf</loc>
+    <loc>https://zapbits.xyz/tools/media/image-to-pdf/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/image-transform</loc>
+    <loc>https://zapbits.xyz/tools/media/image-transform/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/nine-grid</loc>
+    <loc>https://zapbits.xyz/tools/media/nine-grid/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/placeholder</loc>
+    <loc>https://zapbits.xyz/tools/media/placeholder/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/signature-extract</loc>
+    <loc>https://zapbits.xyz/tools/media/signature-extract/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/signature-pad</loc>
+    <loc>https://zapbits.xyz/tools/media/signature-pad/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/svg-optimizer</loc>
+    <loc>https://zapbits.xyz/tools/media/svg-optimizer/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/svg-viewer</loc>
+    <loc>https://zapbits.xyz/tools/media/svg-viewer/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/text-to-image</loc>
+    <loc>https://zapbits.xyz/tools/media/text-to-image/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/media/watermark</loc>
+    <loc>https://zapbits.xyz/tools/media/watermark/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/age-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/age-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/annual-health-checkup-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/annual-health-checkup-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/annual-leave-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/annual-leave-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/barcode</loc>
+    <loc>https://zapbits.xyz/tools/misc/barcode/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/biorhythm-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/biorhythm-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/blood-alcohol-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/blood-alcohol-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/blood-pressure-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/blood-pressure-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/blood-sugar-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/blood-sugar-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/blood-type-inheritance-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/blood-type-inheritance-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/bmi-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/bmi-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/bmr-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/bmr-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/body-fat-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/body-fat-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/body-surface-area-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/body-surface-area-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/broadband-mobile-plan-cost-comparison</loc>
+    <loc>https://zapbits.xyz/tools/misc/broadband-mobile-plan-cost-comparison/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/caffeine-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/caffeine-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/car-insurance-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/car-insurance-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/car-loan-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/car-loan-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/car-total-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/car-total-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/charts</loc>
+    <loc>https://zapbits.xyz/tools/misc/charts/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/child-growth-assessment-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/child-growth-assessment-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/child-height-predictor</loc>
+    <loc>https://zapbits.xyz/tools/misc/child-height-predictor/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/child-raising-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/child-raising-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/cholesterol-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/cholesterol-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/civil-service-exam-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/civil-service-exam-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/coffee-tea-annual-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/coffee-tea-annual-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/color</loc>
+    <loc>https://zapbits.xyz/tools/misc/color/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/color-blindness-simulator</loc>
+    <loc>https://zapbits.xyz/tools/misc/color-blindness-simulator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/color-picker</loc>
+    <loc>https://zapbits.xyz/tools/misc/color-picker/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/commute-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/commute-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/compound-interest</loc>
+    <loc>https://zapbits.xyz/tools/misc/compound-interest/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/contrast-checker</loc>
+    <loc>https://zapbits.xyz/tools/misc/contrast-checker/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/credit-card-cashback-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/creatinine-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/credit-card-installment</loc>
+    <loc>https://zapbits.xyz/tools/misc/credit-card-cashback-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/cron</loc>
+    <loc>https://zapbits.xyz/tools/misc/credit-card-installment/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/currency-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/cron/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/daily-calorie-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/currency-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/date-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/daily-calorie-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/deposit-interest-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/date-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/dice-roller</loc>
+    <loc>https://zapbits.xyz/tools/misc/deposit-interest-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/discount-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/dice-roller/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/disk-calc</loc>
+    <loc>https://zapbits.xyz/tools/misc/discount-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/dividend-yield-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/disk-calc/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/down-payment-savings-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/dividend-yield-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/driving-license-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/down-payment-savings-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/due-date-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/driving-license-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/education-fund-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/due-date-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/egfr-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/education-fund-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/elderly-care-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/egfr-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/electricity-bill-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/elderly-care-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/emergency-fund-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/electricity-bill-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/ev-purchase-cost-comparison</loc>
+    <loc>https://zapbits.xyz/tools/misc/emergency-fund-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/exercise-calorie-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/ev-purchase-cost-comparison/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/extracurricular-tuition-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/exercise-calorie-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/family-annual-travel-budget-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/extracurricular-tuition-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/family-red-packet-annual-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/family-annual-travel-budget-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/file-inspector</loc>
+    <loc>https://zapbits.xyz/tools/misc/family-red-packet-annual-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/freelance-rate-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/file-inspector/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/fuel-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/freelance-rate-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/gas-bill-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/fuel-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/gas-vs-ev-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/gas-bill-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/grid-paper</loc>
+    <loc>https://zapbits.xyz/tools/misc/gas-vs-ev-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/gym-membership-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/grid-paper/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/health</loc>
+    <loc>https://zapbits.xyz/tools/misc/gym-membership-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/heart-rate-zone-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/health/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/home-ev-charger-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/heart-rate-zone-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/house-purchase-tax-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/home-ev-charger-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/housekeeping-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/house-purchase-tax-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/housing-fund-loan-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/housekeeping-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/ideal-weight-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/housing-fund-loan-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/income-tax-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/ideal-weight-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/insurance-budget-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/income-tax-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/intermittent-fasting-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/insurance-budget-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/keycode</loc>
+    <loc>https://zapbits.xyz/tools/misc/intermittent-fasting-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/kids-lucky-money-allowance-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/keycode/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/labor-remuneration-tax-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/kids-lucky-money-allowance-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/life-expectancy-estimator</loc>
+    <loc>https://zapbits.xyz/tools/misc/labor-remuneration-tax-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/lunar</loc>
+    <loc>https://zapbits.xyz/tools/misc/life-expectancy-estimator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/lung-capacity-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/lunar/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/macro-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/lung-capacity-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/maternity-leave-benefit-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/macro-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/menstrual-cycle-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/maternity-leave-benefit-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/mock-data</loc>
+    <loc>https://zapbits.xyz/tools/misc/menstrual-cycle-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/monthly-budget-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/mock-data/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/mortgage-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/monthly-budget-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/mortgage-prepayment-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/mortgage-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/mortgage-repayment-comparison</loc>
+    <loc>https://zapbits.xyz/tools/misc/mortgage-prepayment-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/moving-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/mortgage-repayment-comparison/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/net-worth-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/moving-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/one-rep-max-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/net-worth-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/overtime-pay-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/one-rep-max-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/ovulation-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/overtime-pay-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/own-car-vs-ride-hailing</loc>
+    <loc>https://zapbits.xyz/tools/misc/ovulation-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/password</loc>
+    <loc>https://zapbits.xyz/tools/misc/own-car-vs-ride-hailing/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/pension-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/password/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/perception</loc>
+    <loc>https://zapbits.xyz/tools/misc/pension-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/pet-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/perception/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/pet-medical-insurance-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/pet-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/pomodoro-timer</loc>
+    <loc>https://zapbits.xyz/tools/misc/pet-medical-insurance-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/postgraduate-exam-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/pomodoro-timer/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/postpartum-newborn-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/postgraduate-exam-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/pregnancy-weight-gain-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/postpartum-newborn-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/protein-intake-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/pregnancy-weight-gain-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/qr-code-generator</loc>
+    <loc>https://zapbits.xyz/tools/misc/protein-intake-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/qr-decode</loc>
+    <loc>https://zapbits.xyz/tools/misc/qr-code-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/qrcode</loc>
+    <loc>https://zapbits.xyz/tools/misc/qr-decode/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/renovation-budget-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/qrcode/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/renovation-calc</loc>
+    <loc>https://zapbits.xyz/tools/misc/renovation-budget-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/rent-split-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/renovation-calc/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/rent-vs-buy-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/rent-split-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/rental-yield-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/rent-vs-buy-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/retirement-age-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/rental-yield-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/running-pace-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/retirement-age-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/salary-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/running-pace-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/savings-goal-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/salary-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/savings-investment-comparison</loc>
+    <loc>https://zapbits.xyz/tools/misc/savings-goal-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/size-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/savings-investment-comparison/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/sleep-cycle-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/size-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/sleep-debt-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/sleep-cycle-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/smoking-cessation-savings-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/sleep-debt-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/social-insurance-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/smoking-cessation-savings-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/special-deduction-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/social-insurance-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/steps-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/special-deduction-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/stopwatch</loc>
+    <loc>https://zapbits.xyz/tools/misc/steps-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/study-abroad-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/stopwatch/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/subscription-cost-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/study-abroad-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/summer-camp-cost-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/subscription-cost-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/takeout-vs-cooking-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/summer-camp-cost-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/tdee-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/takeout-vs-cooking-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/text-to-speech</loc>
+    <loc>https://zapbits.xyz/tools/misc/tdee-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/time-unit-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/text-to-speech/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/timer-lucky</loc>
+    <loc>https://zapbits.xyz/tools/misc/time-unit-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/tip-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/timer-lucky/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/travel-budget-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/tip-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/unit-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/travel-budget-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/uric-acid-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/unit-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/used-car-value-estimator</loc>
+    <loc>https://zapbits.xyz/tools/misc/uric-acid-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/user-agent</loc>
+    <loc>https://zapbits.xyz/tools/misc/used-car-value-estimator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/vat-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/user-agent/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/vehicle-purchase-tax-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/vat-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/vision-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/vehicle-purchase-tax-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/vitamin-d-converter</loc>
+    <loc>https://zapbits.xyz/tools/misc/vision-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/vo2-max-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/vitamin-d-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/waist-hip-ratio-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/vo2-max-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/water-bill-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/waist-hip-ratio-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/water-intake-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/water-bill-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/wedding-budget-planner</loc>
+    <loc>https://zapbits.xyz/tools/misc/water-intake-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/weight-loss-plan-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/wedding-budget-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/world-clock</loc>
+    <loc>https://zapbits.xyz/tools/misc/weight-loss-plan-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/year-end-bonus-calculator</loc>
+    <loc>https://zapbits.xyz/tools/misc/world-clock/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/misc/year-end-bonus-tax-comparison</loc>
+    <loc>https://zapbits.xyz/tools/misc/year-end-bonus-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/cidr</loc>
+    <loc>https://zapbits.xyz/tools/misc/year-end-bonus-tax-comparison/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/dns</loc>
+    <loc>https://zapbits.xyz/tools/net/cidr/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/htpasswd</loc>
+    <loc>https://zapbits.xyz/tools/net/dns/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/http-client</loc>
+    <loc>https://zapbits.xyz/tools/net/htpasswd/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/ip</loc>
+    <loc>https://zapbits.xyz/tools/net/http-client/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/meta-tags</loc>
+    <loc>https://zapbits.xyz/tools/net/ip/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/robots</loc>
+    <loc>https://zapbits.xyz/tools/net/meta-tags/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/sitemap-generator</loc>
+    <loc>https://zapbits.xyz/tools/net/robots/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/url-parser</loc>
+    <loc>https://zapbits.xyz/tools/net/sitemap-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/net/websocket</loc>
+    <loc>https://zapbits.xyz/tools/net/url-parser/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/android-permissions</loc>
+    <loc>https://zapbits.xyz/tools/net/websocket/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/ascii</loc>
+    <loc>https://zapbits.xyz/tools/ref/android-permissions/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/chmod</loc>
+    <loc>https://zapbits.xyz/tools/ref/ascii/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/dns</loc>
+    <loc>https://zapbits.xyz/tools/ref/chmod/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/emojis</loc>
+    <loc>https://zapbits.xyz/tools/ref/dns/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/git-commands</loc>
+    <loc>https://zapbits.xyz/tools/ref/emojis/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/gitignore</loc>
+    <loc>https://zapbits.xyz/tools/ref/git-commands/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/http-status</loc>
+    <loc>https://zapbits.xyz/tools/ref/gitignore/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/js-events</loc>
+    <loc>https://zapbits.xyz/tools/ref/http-status/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/keyboard-symbols</loc>
+    <loc>https://zapbits.xyz/tools/ref/js-events/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/linux-commands</loc>
+    <loc>https://zapbits.xyz/tools/ref/keyboard-symbols/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/mime-type</loc>
+    <loc>https://zapbits.xyz/tools/ref/linux-commands/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/mirrors</loc>
+    <loc>https://zapbits.xyz/tools/ref/mime-type/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/periodic-table</loc>
+    <loc>https://zapbits.xyz/tools/ref/mirrors/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/ports</loc>
+    <loc>https://zapbits.xyz/tools/ref/periodic-table/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/precedence</loc>
+    <loc>https://zapbits.xyz/tools/ref/ports/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/ref/web-fonts</loc>
+    <loc>https://zapbits.xyz/tools/ref/precedence/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/arrange</loc>
+    <loc>https://zapbits.xyz/tools/ref/web-fonts/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/ascii-art</loc>
+    <loc>https://zapbits.xyz/tools/text/arrange/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/base64-encoder</loc>
+    <loc>https://zapbits.xyz/tools/text/ascii-art/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/batch-process</loc>
+    <loc>https://zapbits.xyz/tools/text/base64-encoder/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/case-converter</loc>
+    <loc>https://zapbits.xyz/tools/text/batch-process/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/chinese-convert</loc>
+    <loc>https://zapbits.xyz/tools/text/case-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/color-converter</loc>
+    <loc>https://zapbits.xyz/tools/text/chinese-convert/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/csv-to-json</loc>
+    <loc>https://zapbits.xyz/tools/text/color-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/dbc-sbc</loc>
+    <loc>https://zapbits.xyz/tools/text/csv-to-json/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/diff</loc>
+    <loc>https://zapbits.xyz/tools/text/dbc-sbc/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/diff-checker</loc>
+    <loc>https://zapbits.xyz/tools/text/diff/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/html-to-markdown</loc>
+    <loc>https://zapbits.xyz/tools/text/diff-checker/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/html-to-text</loc>
+    <loc>https://zapbits.xyz/tools/text/html-to-markdown/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/idcard</loc>
+    <loc>https://zapbits.xyz/tools/text/html-to-text/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/json-to-csv</loc>
+    <loc>https://zapbits.xyz/tools/text/idcard/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/json-to-yaml</loc>
+    <loc>https://zapbits.xyz/tools/text/json-to-csv/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/lorem-ipsum</loc>
+    <loc>https://zapbits.xyz/tools/text/json-to-yaml/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/markdown</loc>
+    <loc>https://zapbits.xyz/tools/text/lorem-ipsum/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/markdown-table</loc>
+    <loc>https://zapbits.xyz/tools/text/markdown/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/mars</loc>
+    <loc>https://zapbits.xyz/tools/text/markdown-table/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/password-generator</loc>
+    <loc>https://zapbits.xyz/tools/text/mars/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/pinyin</loc>
+    <loc>https://zapbits.xyz/tools/text/password-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/random-generator</loc>
+    <loc>https://zapbits.xyz/tools/text/pinyin/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/regex-tester</loc>
+    <loc>https://zapbits.xyz/tools/text/random-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/replace</loc>
+    <loc>https://zapbits.xyz/tools/text/regex-tester/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/reverse</loc>
+    <loc>https://zapbits.xyz/tools/text/replace/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/slug</loc>
+    <loc>https://zapbits.xyz/tools/text/reverse/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/sort</loc>
+    <loc>https://zapbits.xyz/tools/text/slug/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/stats</loc>
+    <loc>https://zapbits.xyz/tools/text/sort/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/typing-test</loc>
+    <loc>https://zapbits.xyz/tools/text/stats/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/word-counter</loc>
+    <loc>https://zapbits.xyz/tools/text/typing-test/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/word-frequency</loc>
+    <loc>https://zapbits.xyz/tools/text/word-counter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zapbits.xyz/tools/text/yaml-to-json</loc>
+    <loc>https://zapbits.xyz/tools/text/word-frequency/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zapbits.xyz/tools/text/yaml-to-json/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
