@@ -282,6 +282,7 @@ const ChlorideConverter = lazy(() => import('./pages/misc/ChlorideConverter'))
 const Hba1cConverter = lazy(() => import('./pages/misc/Hba1cConverter'))
 const IronConverter = lazy(() => import('./pages/misc/IronConverter'))
 const ZincConverter = lazy(() => import('./pages/misc/ZincConverter'))
+const CopperConverter = lazy(() => import('./pages/misc/CopperConverter'))
 const VitaminDConverter = lazy(() => import('./pages/misc/VitaminDConverter'))
 const LungCapacityCalculator = lazy(() => import('./pages/misc/LungCapacityCalculator'))
 const IntermittentFastingCalculator = lazy(() => import('./pages/misc/IntermittentFastingCalculator'))
@@ -633,6 +634,7 @@ export default function App() {
         <Route path="/misc/hba1c-converter" element={<Hba1cConverter />} />
         <Route path="/misc/iron-converter" element={<IronConverter />} />
         <Route path="/misc/zinc-converter" element={<ZincConverter />} />
+        <Route path="/misc/copper-converter" element={<CopperConverter />} />
         <Route path="/misc/vitamin-d-converter" element={<VitaminDConverter />} />
         <Route path="/misc/lung-capacity-calculator" element={<LungCapacityCalculator />} />
         <Route path="/misc/intermittent-fasting-calculator" element={<IntermittentFastingCalculator />} />
