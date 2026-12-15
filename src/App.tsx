@@ -288,6 +288,7 @@ const ManganeseConverter = lazy(() => import('./pages/misc/ManganeseConverter'))
 const VitaminDConverter = lazy(() => import('./pages/misc/VitaminDConverter'))
 const VitaminB12Converter = lazy(() => import('./pages/misc/VitaminB12Converter'))
 const FolateConverter = lazy(() => import('./pages/misc/FolateConverter'))
+const VitaminEConverter = lazy(() => import('./pages/misc/VitaminEConverter'))
 const LungCapacityCalculator = lazy(() => import('./pages/misc/LungCapacityCalculator'))
 const IntermittentFastingCalculator = lazy(() => import('./pages/misc/IntermittentFastingCalculator'))
 const SmokingCessationSavingsCalculator = lazy(() => import('./pages/misc/SmokingCessationSavingsCalculator'))
@@ -644,6 +645,7 @@ export default function App() {
         <Route path="/misc/vitamin-d-converter" element={<VitaminDConverter />} />
         <Route path="/misc/vitamin-b12-converter" element={<VitaminB12Converter />} />
         <Route path="/misc/folate-converter" element={<FolateConverter />} />
+        <Route path="/misc/vitamin-e-converter" element={<VitaminEConverter />} />
         <Route path="/misc/lung-capacity-calculator" element={<LungCapacityCalculator />} />
         <Route path="/misc/intermittent-fasting-calculator" element={<IntermittentFastingCalculator />} />
         <Route path="/misc/smoking-cessation-savings-calculator" element={<SmokingCessationSavingsCalculator />} />
