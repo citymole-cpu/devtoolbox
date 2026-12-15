@@ -1016,6 +1016,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/phosphate-converter/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/pomodoro-timer/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
