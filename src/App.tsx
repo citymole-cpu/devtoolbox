@@ -278,6 +278,7 @@ const PotassiumConverter = lazy(() => import('./pages/misc/PotassiumConverter'))
 const SodiumConverter = lazy(() => import('./pages/misc/SodiumConverter'))
 const MagnesiumConverter = lazy(() => import('./pages/misc/MagnesiumConverter'))
 const PhosphateConverter = lazy(() => import('./pages/misc/PhosphateConverter'))
+const ChlorideConverter = lazy(() => import('./pages/misc/ChlorideConverter'))
 const VitaminDConverter = lazy(() => import('./pages/misc/VitaminDConverter'))
 const LungCapacityCalculator = lazy(() => import('./pages/misc/LungCapacityCalculator'))
 const IntermittentFastingCalculator = lazy(() => import('./pages/misc/IntermittentFastingCalculator'))
@@ -625,6 +626,7 @@ export default function App() {
         <Route path="/misc/sodium-converter" element={<SodiumConverter />} />
         <Route path="/misc/magnesium-converter" element={<MagnesiumConverter />} />
         <Route path="/misc/phosphate-converter" element={<PhosphateConverter />} />
+        <Route path="/misc/chloride-converter" element={<ChlorideConverter />} />
         <Route path="/misc/vitamin-d-converter" element={<VitaminDConverter />} />
         <Route path="/misc/lung-capacity-calculator" element={<LungCapacityCalculator />} />
         <Route path="/misc/intermittent-fasting-calculator" element={<IntermittentFastingCalculator />} />
