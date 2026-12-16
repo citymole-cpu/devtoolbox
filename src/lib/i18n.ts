@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 339 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 340 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 339 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 340 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '339 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '340 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 339 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 340 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など339の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など340の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 339 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 340 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1463,6 +1463,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "urine-arsenic-converter": {
     "name": "Urinary Arsenic Unit Converter",
     "description": "Convert urinary arsenic (As) bidirectionally between µg/L, µg/dL, and µmol/L (atomic weight ≈ 74.92 g/mol: 1 µg/L = 0.1 µg/dL ≈ 0.0133 µmol/L) with reference tiers (inorganic arsenic + metabolites levels and occupational biological exposure limits; total arsenic heavily affected by seafood), noting virtually nontoxic seafood arsenobetaine sharply elevates total arsenic, evaluation requires inorganic speciation with creatinine correction and exposure history, and elevated levels require checking water/occupational exposure and seeing a doctor without self-chelating (ranges vary by lab and population; reference only, cannot replace medical judgment)"
+  },
+  "serum-nickel-converter": {
+    "name": "Serum Nickel Unit Converter",
+    "description": "Convert serum nickel (Ni) bidirectionally between µg/L, µg/dL, and nmol/L (atomic weight ≈ 58.69 g/mol: 1 µg/L = 0.1 µg/dL ≈ 17.04 nmol/L) with reference tiers (typically low in unexposed general populations; nickel-alloy implants and occupational electroplating/stainless-steel welding can elevate levels; specimens are easily contaminated) and clinical caveats requiring evaluation with implant & occupational exposure history without self-chelating (ranges vary by lab and population; reference only, cannot replace medical judgment)"
   },
   "lung-capacity-calculator": {
     "name": "Lung Capacity Assessment Calculator",
@@ -2821,6 +2825,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "urine-arsenic-converter": {
     "name": "尿中ヒ素（As）単位換算ツール",
     "description": "尿中ヒ素（As）を µg/L・µg/dL・µmol/L 間で双方向換算（原子量約 74.92 g/mol: 1 µg/L = 0.1 µg/dL ≈ 0.0133 µmol/L）。参考区分対照表（無機ヒ素＋代謝物水準と職業曝露生物学的限度口径・総ヒ素は海産物の影響大）付きで、海産物のアルセノベタインはほぼ無毒ながら総ヒ素を大幅に押し上げる点、評価には無機ヒ素形態の分画とクレアチニン補正・曝露歴の組み合わせが不可欠な点、上昇時は水源/職業曝露を調査し受診して自己キレート駆除を行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
+  },
+  "serum-nickel-converter": {
+    "name": "血清ニッケル（Ni）単位換算ツール",
+    "description": "血清ニッケル（Ni）を µg/L・µg/dL・nmol/L 間で双方向換算（原子量約 58.69 g/mol: 1 µg/L = 0.1 µg/dL ≈ 17.04 nmol/L）。参考区分対照表（一般集団は低値が多く、ニッケル合金インプラントや電気めっき・ステンレス鋼溶接などの職業曝露で上昇し、検体汚染も受けやすい）付きで、上昇時はインプラント歴と職業曝露歴を含めて受診評価し自己キレート排泄を行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
   },
   "lung-capacity-calculator": {
     "name": "肺活量評価計算機",
