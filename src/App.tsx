@@ -290,6 +290,7 @@ const BloodLeadConverter = lazy(() => import('./pages/misc/BloodLeadConverter'))
 const BloodCadmiumConverter = lazy(() => import('./pages/misc/BloodCadmiumConverter'))
 const UrineCadmiumConverter = lazy(() => import('./pages/misc/UrineCadmiumConverter'))
 const BloodMercuryConverter = lazy(() => import('./pages/misc/BloodMercuryConverter'))
+const UrineMercuryConverter = lazy(() => import('./pages/misc/UrineMercuryConverter'))
 const SerumAluminumConverter = lazy(() => import('./pages/misc/SerumAluminumConverter'))
 const UrineArsenicConverter = lazy(() => import('./pages/misc/UrineArsenicConverter'))
 const VitaminDConverter = lazy(() => import('./pages/misc/VitaminDConverter'))
@@ -657,6 +658,7 @@ export default function App() {
         <Route path="/misc/blood-cadmium-converter" element={<BloodCadmiumConverter />} />
         <Route path="/misc/urine-cadmium-converter" element={<UrineCadmiumConverter />} />
         <Route path="/misc/blood-mercury-converter" element={<BloodMercuryConverter />} />
+        <Route path="/misc/urine-mercury-converter" element={<UrineMercuryConverter />} />
         <Route path="/misc/serum-aluminum-converter" element={<SerumAluminumConverter />} />
         <Route path="/misc/urine-arsenic-converter" element={<UrineArsenicConverter />} />
         <Route path="/misc/vitamin-d-converter" element={<VitaminDConverter />} />
