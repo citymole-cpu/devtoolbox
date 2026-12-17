@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 343 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 344 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 343 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 344 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '343 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '344 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 343 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 344 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など343の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など344の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 343 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 344 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1479,6 +1479,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "serum-chromium-converter": {
     "name": "Serum Chromium Unit Converter",
     "description": "Convert serum chromium (Cr) bidirectionally between µg/L, µg/dL, and nmol/L (atomic weight ≈ 52.00 g/mol: 1 µg/L = 0.1 µg/dL ≈ 19.23 nmol/L) with reference tiers (typically very low in serum; specimens are highly susceptible to stainless-steel blood collection contamination; metal-on-metal hip prosthesis wear can elevate levels; Cr(III) and Cr(VI) have completely different toxicity profiles) and clinical caveats requiring evaluation with prosthesis & occupational exposure history without self-chelating (ranges vary by lab and population; reference only, cannot replace medical judgment)"
+  },
+  "urine-cobalt-converter": {
+    "name": "Urinary Cobalt Unit Converter",
+    "description": "Convert urinary cobalt (Co) bidirectionally between µg/L, µg/dL, and nmol/L (atomic weight ≈ 58.93 g/mol: 1 µg/L = 0.1 µg/dL ≈ 16.97 nmol/L) with reference tiers (used for occupational cobalt monitoring such as hard metal and battery manufacturing, and metal-on-metal prosthesis wear follow-up; Vitamin B12 supplementation does not equal cobalt poisoning) and clinical caveats requiring checking occupational/implant exposure, creatinine correction, and medical evaluation without self-chelating (ranges vary by lab and population; reference only, cannot replace medical judgment)"
   },
   "lung-capacity-calculator": {
     "name": "Lung Capacity Assessment Calculator",
@@ -2853,6 +2857,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "serum-chromium-converter": {
     "name": "血清クロム（Cr）単位換算ツール",
     "description": "血清クロム（Cr）を µg/L・µg/dL・nmol/L 間で双方向換算（原子量約 52.00 g/mol: 1 µg/L = 0.1 µg/dL ≈ 19.23 nmol/L）。参考区分対照表付きで、血清クロムは通常極めて低くステンレス製採血器具による検体汚染を非常に受けやすい点、メタルオンメタル人工股関節の摩耗で血中クロムが上昇し得る点、三価・六価クロムの毒性口径が全く異なる点、上昇時は人工関節歴と職業曝露歴を含めて受診評価し自己キレート排泄を行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
+  },
+  "urine-cobalt-converter": {
+    "name": "尿中コバルト（Co）単位換算ツール",
+    "description": "尿中コバルト（Co）を µg/L・µg/dL・nmol/L 間で双方向換算（原子量約 58.93 g/mol: 1 µg/L = 0.1 µg/dL ≈ 16.97 nmol/L）。参考区分対照表付きで、超硬合金・電池製造等の職業曝露監視やメタルオンメタル人工関節摩耗の経過観察に用いられ、ビタミン B12 補充はコバルト中毒とは異なる点、上昇時は職業・人工関節曝露確認と尿中クレアチニン補正・受診評価を行い自己キレート排泄を行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
   },
   "lung-capacity-calculator": {
     "name": "肺活量評価計算機",
