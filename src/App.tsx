@@ -303,6 +303,7 @@ const UrineVanadiumConverter = lazy(() => import('./pages/misc/UrineVanadiumConv
 const SerumVanadiumConverter = lazy(() => import('./pages/misc/SerumVanadiumConverter'))
 const UrineMolybdenumConverter = lazy(() => import('./pages/misc/UrineMolybdenumConverter'))
 const SerumMolybdenumConverter = lazy(() => import('./pages/misc/SerumMolybdenumConverter'))
+const UrineTungstenConverter = lazy(() => import('./pages/misc/UrineTungstenConverter'))
 const VitaminDConverter = lazy(() => import('./pages/misc/VitaminDConverter'))
 const VitaminB12Converter = lazy(() => import('./pages/misc/VitaminB12Converter'))
 const FolateConverter = lazy(() => import('./pages/misc/FolateConverter'))
@@ -681,6 +682,7 @@ export default function App() {
         <Route path="/misc/serum-vanadium-converter" element={<SerumVanadiumConverter />} />
         <Route path="/misc/urine-molybdenum-converter" element={<UrineMolybdenumConverter />} />
         <Route path="/misc/serum-molybdenum-converter" element={<SerumMolybdenumConverter />} />
+        <Route path="/misc/urine-tungsten-converter" element={<UrineTungstenConverter />} />
         <Route path="/misc/vitamin-d-converter" element={<VitaminDConverter />} />
         <Route path="/misc/vitamin-b12-converter" element={<VitaminB12Converter />} />
         <Route path="/misc/folate-converter" element={<FolateConverter />} />
