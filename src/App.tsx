@@ -39,6 +39,7 @@ const PropertiesJson = lazy(() => import('./pages/convert/PropertiesJson'))
 const Radix = lazy(() => import('./pages/convert/Radix'))
 const BaseConverter = lazy(() => import('./pages/convert/BaseConverter'))
 const TimestampConverter = lazy(() => import('./pages/convert/TimestampConverter'))
+const DiscordTimestampGenerator = lazy(() => import('./pages/convert/DiscordTimestampGenerator'))
 const TimezoneConverter = lazy(() => import('./pages/convert/TimezoneConverter'))
 const RmbCapital = lazy(() => import('./pages/convert/RmbCapital'))
 const CurrencyCapital = lazy(() => import('./pages/convert/CurrencyCapital'))
@@ -426,6 +427,7 @@ export default function App() {
         <Route path="/convert/radix" element={<Radix />} />
         <Route path="/convert/base-converter" element={<BaseConverter />} />
         <Route path="/convert/timestamp" element={<TimestampConverter />} />
+        <Route path="/convert/discord-timestamp-generator" element={<DiscordTimestampGenerator />} />
         <Route path="/convert/timezone" element={<TimezoneConverter />} />
         <Route path="/convert/rmb-capital" element={<RmbCapital />} />
         <Route path="/convert/currency-capital" element={<CurrencyCapital />} />
