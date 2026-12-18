@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 358 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 359 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 358 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 359 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '358 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '359 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 358 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 359 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など358の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など359の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 358 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 359 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1539,6 +1539,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "urine-tin-converter": {
     "name": "Urinary Tin Unit Converter",
     "description": "Convert urinary tin (Sn) bidirectionally between µg/L, µg/dL, and nmol/L (atomic weight ≈ 118.71 g/mol: 1 µg/L = 0.1 µg/dL ≈ 8.42 nmol/L) with reference tiers (occupational exposure in soldering, tin plating, or alloys and canned food intake can elevate urinary tin; organotin compounds are significantly more toxic than inorganic tin and total urinary tin does not distinguish chemical forms) and clinical caveats advising investigation of occupational/dietary exposure, medical evaluation with exposure history and urine creatinine correction, and never self-detoxing (ranges vary by lab and population; reference only, cannot replace medical judgment)"
+  },
+  "serum-tin-converter": {
+    "name": "Serum Tin Unit Converter",
+    "description": "Convert serum tin (Sn) bidirectionally between µg/L, µg/dL, and nmol/L (atomic weight ≈ 118.71 g/mol: 1 µg/L = 0.1 µg/dL ≈ 8.42 nmol/L) with reference tiers (serum tin is normally very low; occupational exposure in soldering, tin plating, or alloys and canned food intake can elevate blood/serum tin; organotin compounds are significantly more toxic than inorganic tin and total tin does not distinguish chemical species) and clinical caveats advising investigation of occupational/dietary exposure, medical evaluation with exposure history, and never self-detoxing (ranges vary by lab and population; reference only, cannot replace medical judgment)"
   },
   "lung-capacity-calculator": {
     "name": "Lung Capacity Assessment Calculator",
@@ -2973,6 +2977,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "urine-tin-converter": {
     "name": "尿中スズ（Sn）単位換算ツール",
     "description": "尿中スズ（Sn）を µg/L・µg/dL・nmol/L 間で双方向換算（原子量約 118.71 g/mol: 1 µg/L = 0.1 µg/dL ≈ 8.42 nmol/L）。参考区分対照表付きで、はんだ・スズめっき・合金などの職業曝露や缶詰食品摂取で尿中スズが上昇し得る点、有機スズ化合物は無機スズより毒性が著しく高く総スズでは形態を区別できない点、上昇時は職業/食事曝露を確認し曝露歴と尿中クレアチニン補正を添えて受診評価を受け自己排スズを行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
+  },
+  "serum-tin-converter": {
+    "name": "血清スズ（Sn）単位換算ツール",
+    "description": "血清スズ（Sn）を µg/L・µg/dL・nmol/L 間で双方向換算（原子量約 118.71 g/mol: 1 µg/L = 0.1 µg/dL ≈ 8.42 nmol/L）。参考区分対照表付きで、血清スズは通常ごく低値ですがはんだ・スズめっき・合金などの職業曝露や缶詰食品摂取で血中スズが上昇し得る点、有機スズ化合物は無機スズより毒性が著しく高く総スズでは形態を区別できない点、上昇時は職業/食事曝露を確認し曝露歴を添えて受診評価を受け自己排スズを行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
   },
   "lung-capacity-calculator": {
     "name": "肺活量評価計算機",
