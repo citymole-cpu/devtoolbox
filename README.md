@@ -85,3 +85,11 @@ Found a bug or want a new tool? Open an issue or a pull request — new tools on
 - **随处部署**：纯静态输出，支持 Docker / Nginx 一键部署。
 
 本地运行：`npm install && npm run dev`；生产构建：`npm run build`，产物在 `dist/`。
+
+## Hire me
+
+I build custom web tools, Telegram bots, and Chrome extensions. You can hire me on Fiverr: [fiverr.com/citymole](https://www.fiverr.com/citymole)
+
+- [Fast online tool website or landing page](https://www.fiverr.com/citymole/build-a-fast-online-tool-website-or-landing-page-with-seo-basics)
+- [Custom Telegram bot](https://www.fiverr.com/citymole/build-a-custom-telegram-bot-for-your-group-or-business)
+- [Chrome extension development](https://www.fiverr.com/citymole/develop-a-chrome-extension-with-popup-content-script-and-options-page)

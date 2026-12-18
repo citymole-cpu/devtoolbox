@@ -143,6 +143,17 @@ export function Layout() {
             >
               <Outlet />
             </Suspense>
+            <footer className="mt-10 border-t py-5 text-center text-xs text-gray-400 dark:text-gray-600">
+              Need a custom tool, bot or extension?{' '}
+              <a
+                href="https://www.fiverr.com/citymole"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-gray-500 underline-offset-2 hover:text-brand-600 hover:underline dark:text-gray-400"
+              >
+                Hire me on Fiverr
+              </a>
+            </footer>
           </div>
         </main>
       </div>
