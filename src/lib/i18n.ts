@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 355 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 356 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 355 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 356 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '355 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '356 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 355 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 356 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など355の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など356の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 355 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 356 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1527,6 +1527,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "serum-bismuth-converter": {
     "name": "Serum Bismuth Unit Converter",
     "description": "Convert serum bismuth (Bi) bidirectionally between µg/L, µg/dL, and nmol/L (atomic weight ≈ 208.98 g/mol: 1 µg/L = 0.1 µg/dL ≈ 4.79 nmol/L) with reference tiers (serum bismuth is normally very low; occupational bismuth exposure and bismuth-containing medications such as bismuth potassium citrate and bismuth subsalicylate, where prolonged high-dose use can cause bismuth encephalopathy, can elevate blood bismuth) and clinical caveats advising checking occupational/medication exposure and seeking medical evaluation with exposure history without self-chelating (ranges vary by lab and population; reference only, cannot replace medical judgment)"
+  },
+  "urine-thallium-converter": {
+    "name": "Urinary Thallium Unit Converter",
+    "description": "Convert urinary thallium (Tl) bidirectionally between µg/L, µg/dL, and nmol/L (atomic weight ≈ 204.38 g/mol: 1 µg/L = 0.1 µg/dL ≈ 4.89 nmol/L) with reference tiers (thallium is highly toxic; occupational exposure in electronics, optical glass, or alloys and accidental ingestion/poisoning can sharply elevate urinary thallium, making urine Tl a key poisoning biomarker) and clinical caveats advising immediate medical attention, checking poisoning/occupational exposure with urine creatinine correction and exposure history, and never self-chelating (ranges vary by lab and population; reference only, cannot replace medical judgment)"
   },
   "lung-capacity-calculator": {
     "name": "Lung Capacity Assessment Calculator",
@@ -2949,6 +2953,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "serum-bismuth-converter": {
     "name": "血清ビスマス（Bi）単位換算ツール",
     "description": "血清ビスマス（Bi）を µg/L・µg/dL・nmol/L 間で双方向換算（原子量約 208.98 g/mol: 1 µg/L = 0.1 µg/dL ≈ 4.79 nmol/L）。参考区分対照表付きで、血清ビスマスは通常極めて低値ですが、ビスマス職業曝露やクエン酸ビスマスカリウム・次サリチル酸ビスマス等の含ビスマス薬剤（長期・高用量使用でビスマス脳症のおそれ）で血中ビスマスが上昇し得る点、上昇時は職業/薬剤曝露確認と曝露歴を踏まえて受診評価し自己キレート排泄を行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
+  },
+  "urine-thallium-converter": {
+    "name": "尿中タリウム（Tl）単位換算ツール",
+    "description": "尿中タリウム（Tl）を µg/L・µg/dL・nmol/L 間で双方向換算（原子量約 204.38 g/mol: 1 µg/L = 0.1 µg/dL ≈ 4.89 nmol/L）。参考区分対照表付きで、タリウムは劇毒元素であり電子・光学ガラス・合金などの職業曝露や誤飲・中毒で尿中タリウムが著明に上昇し中毒モニタリングの重要指標となる点、上昇時は直ちに受診し中毒/職業曝露確認と尿中クレアチニン補正・曝露歴を踏まえた評価を受け自己排泄を行わない点を案内（基準範囲は検査機関・集団により異なり、医師の判断に代わるものではありません）"
   },
   "lung-capacity-calculator": {
     "name": "肺活量評価計算機",
