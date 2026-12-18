@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "node scripts/generate-sitemap.mjs && tsc && vite build && node scripts/prerender-seo.mjs",
     "sitemap": "node scripts/generate-sitemap.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prerender": "node scripts/prerender-seo.mjs"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
