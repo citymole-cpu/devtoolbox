@@ -105,6 +105,7 @@ const CssGradientGenerator = lazy(() => import('./pages/css/CssGradientGenerator
 const CssEasingGenerator = lazy(() => import('./pages/css/CssEasingGenerator'))
 const BoxShadowGenerator = lazy(() => import('./pages/css/BoxShadowGenerator'))
 const ColorPaletteGenerator = lazy(() => import('./pages/css/ColorPaletteGenerator'))
+const CssClampGenerator = lazy(() => import('./pages/css/CssClampGenerator'))
 
 // Text Tools
 const TextDiff = lazy(() => import('./pages/text/TextDiff'))
@@ -496,6 +497,7 @@ export default function App() {
         <Route path="/css/easing-generator" element={<CssEasingGenerator />} />
         <Route path="/css/box-shadow-generator" element={<BoxShadowGenerator />} />
         <Route path="/css/color-palette-generator" element={<ColorPaletteGenerator />} />
+        <Route path="/css/clamp-generator" element={<CssClampGenerator />} />
 
         {/* Text */}
         <Route path="/text/diff" element={<TextDiff />} />

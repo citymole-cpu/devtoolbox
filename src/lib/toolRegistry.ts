@@ -249,6 +249,7 @@ export const categories: CategoryInfo[] = [
       { id: 'css-easing-generator', name: 'CSS 缓动函数生成器', description: '可视化拖拽调校 cubic-bezier 缓动曲线，支持回弹过冲、实时动画对比预览与 CSS 代码一键复制', path: '/css/easing-generator', icon: Activity, keywords: ['css', 'easing', 'cubic-bezier', '缓动函数', '贝塞尔曲线', '动画曲线', 'transition', 'animation', 'ease-out', 'bounce', 'イージング'] },
       { id: 'box-shadow-generator', name: 'CSS 盒子阴影生成器', description: '可视化调校多层 box-shadow 投影与内阴影（inset），支持最多 5 层叠加、图层显隐排序、浅深色预览与预设一键填入', path: '/css/box-shadow-generator', icon: Layers, keywords: ['css', 'box-shadow', '盒子阴影', '阴影生成器', '多层阴影', '内阴影', 'inset', 'shadow', '投影', 'ボックスシャドウ'] },
       { id: 'color-palette-generator', name: '配色方案生成器', description: '按基础色一键生成单色、类似、互补、三色、四色、分裂互补与方形配色方案，支持锁定色块、饱和度/亮度微调、复制 HEX/RGB/HSL 及导出 CSS 变量、Tailwind 色板与 PNG', path: '/css/color-palette-generator', icon: Palette, keywords: ['配色方案', '配色生成器', '色板', '调色板', 'color palette', 'palette generator', '互补色', '类似色', '三色配色', 'css变量', 'tailwind', 'hex', 'rgb', 'hsl', 'カラーパレット'] },
+      { id: 'css-clamp-generator', name: 'CSS clamp() 生成器', description: '在线计算 CSS clamp() 流式响应式字号与间距表达式，支持 px/rem 换算、根字号自定义、视口滑杆实时预览及 min/mid/max 对照表', path: '/css/clamp-generator', icon: Ruler, keywords: ['css', 'clamp', 'clamp()', 'css clamp', '流式字号', '响应式字体', '流式布局', 'fluid typography', 'fluid spacing', 'vw', 'rem', 'viewport', 'レスポンシブフォント', 'フルードタイポグラフィ'] },
     ],
   },
   {
