@@ -293,6 +293,7 @@ export const categories: CategoryInfo[] = [
       { id: 'html-to-markdown', name: 'HTML 转 Markdown', description: '纯前端将 HTML 网页片段转换为标准 Markdown，支持标题、嵌套列表、表格、代码块（含语言标注）与渲染预览，自动忽略 script/style 与行内样式', path: '/text/html-to-markdown', icon: FileCode2, keywords: ['html', 'markdown', 'html转markdown', 'html to markdown', 'html2md', '网页转markdown', 'md转换', 'html markdown変換'] },
       { id: 'html-to-text', name: 'HTML 转纯文本', description: '纯前端剥离 HTML 标签输出干净纯文本，支持块级换行、实体解码、链接 URL 附加、忽略脚本样式与空白清理', path: '/text/html-to-text', icon: FileText, keywords: ['html', '纯文本', 'html转纯文本', 'html to text', 'html2txt', '剥离标签', '提取正文', '富文本清理', 'strip html', 'html テキスト変換'] },
       { id: 'word-frequency', name: '词频统计分析', description: '纯前端中英文词频分布统计，支持中文分词、大小写开关、中英文停用词过滤、词长筛选、Top N 排序、条形图展示与 CSV 导出', path: '/text/word-frequency', icon: BarChart3, keywords: ['词频统计', '词频分析', '词云', '分词统计', '停用词', 'word frequency', 'word cloud', 'token frequency', 'seo', '単語頻度'] },
+      { id: 'llm-token-counter', name: 'LLM Token 计数估算器', description: '纯前端离线启发式估算文本在常见大模型（GPT-4o/Claude/Gemini/DeepSeek）下的 Token 数，按字符类别拆解统计并对照 8K/32K/128K/200K/1M/2M 上下文窗口占用', path: '/text/llm-token-counter', icon: Gauge, keywords: ['token', 'llm', 'token计算器', 'token计数', 'token估算', '大模型token', '上下文窗口', 'context window', 'gpt token', 'claude token', 'gemini token', 'deepseek token', 'qwen token', 'llm token counter', 'token estimator', 'tokenizer', 'トークン数', 'トークン計算', 'llmトークン'] },
     ],
   },
   {
