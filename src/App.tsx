@@ -23,6 +23,7 @@ const JsonSchema = lazy(() => import('./pages/json/JsonSchema'))
 
 // Convert Tools
 const CurlToCode = lazy(() => import('./pages/convert/CurlToCode'))
+const DockerRunToCompose = lazy(() => import('./pages/convert/DockerRunToCompose'))
 const JsonToSql = lazy(() => import('./pages/convert/JsonToSql'))
 const HtmlMarkdown = lazy(() => import('./pages/convert/HtmlMarkdown'))
 const MarkdownToHtml = lazy(() => import('./pages/convert/MarkdownToHtml'))
@@ -411,6 +412,7 @@ export default function App() {
 
         {/* Convert */}
         <Route path="/convert/curl-to-code" element={<CurlToCode />} />
+        <Route path="/convert/docker-run-to-compose" element={<DockerRunToCompose />} />
         <Route path="/convert/json-to-sql" element={<JsonToSql />} />
         <Route path="/convert/html-markdown" element={<HtmlMarkdown />} />
         <Route path="/convert/markdown-to-html" element={<MarkdownToHtml />} />

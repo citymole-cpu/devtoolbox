@@ -137,6 +137,7 @@ export const categories: CategoryInfo[] = [
     color: 'text-blue-500',
     tools: [
       { id: 'curl-to-code', name: 'cURL 转代码', description: 'cURL 请求转换为 Fetch / Python / Go 代码', path: '/convert/curl-to-code', icon: Terminal, keywords: ['curl', 'python', 'fetch', 'requests', '代码生成', '爬虫'] },
+      { id: 'docker-run-to-compose', name: 'docker run 转 Compose', description: '将 docker run 命令实时解析并转换为标准 docker-compose.yml，支持多行续行、引号、端口/卷/环境变量/资源限制与未识别参数提醒', path: '/convert/docker-run-to-compose', icon: Terminal, keywords: ['docker', 'docker run', 'docker-compose', 'docker compose', 'compose', 'yaml', 'yml', 'docker转compose', 'docker run转compose', 'docker run to compose', 'composerize', '容器', 'container', 'devops', 'docker 変換', 'compose 変換'] },
       { id: 'json-to-sql', name: 'JSON 转 SQL', description: '将 JSON 对象数组一键生成批量 SQL INSERT 语句', path: '/convert/json-to-sql', icon: Database, keywords: ['sql', 'insert', 'json转sql', '数据库', '批量插入'] },
       { id: 'html-markdown', name: 'HTML ↔ Markdown', description: 'HTML 网页代码与 Markdown 双向互转', path: '/convert/html-markdown', icon: CodeXml, keywords: ['html', 'markdown', 'md', '转换'] },
       { id: 'markdown-to-html', name: 'Markdown 转 HTML', description: '纯前端将 Markdown 文档转换为干净安全的 HTML 源码或完整网页，支持 GFM 表格、任务列表、代码高亮类名、XSS 清洗与渲染预览', path: '/convert/markdown-to-html', icon: FileCode2, keywords: ['markdown', 'html', 'markdown转html', 'markdown to html', 'md2html', 'md转html', 'gfm', '博客排版', '邮件html', 'markdown html変換'] },
