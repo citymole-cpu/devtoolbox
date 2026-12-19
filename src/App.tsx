@@ -195,6 +195,7 @@ const PeriodicTable = lazy(() => import('./pages/ref/PeriodicTable'))
 const AndroidPermissions = lazy(() => import('./pages/ref/AndroidPermissions'))
 const JsEvents = lazy(() => import('./pages/ref/JsEvents'))
 const WebFonts = lazy(() => import('./pages/ref/WebFonts'))
+const SemverChecker = lazy(() => import('./pages/ref/SemverChecker'))
 
 // Misc Tools
 const QrDecode = lazy(() => import('./pages/misc/QrDecode'))
@@ -594,6 +595,7 @@ export default function App() {
         <Route path="/ref/android-permissions" element={<AndroidPermissions />} />
         <Route path="/ref/js-events" element={<JsEvents />} />
         <Route path="/ref/web-fonts" element={<WebFonts />} />
+        <Route path="/ref/semver-checker" element={<SemverChecker />} />
 
         {/* Misc */}
         <Route path="/misc/qr-decode" element={<QrDecode />} />

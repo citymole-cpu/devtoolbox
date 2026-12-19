@@ -357,6 +357,7 @@ export const categories: CategoryInfo[] = [
       { id: 'android-permissions', name: 'Android 权限清单大全', description: 'Android 常用与危险运行时权限清单、版本说明与 AndroidManifest.xml 复制', path: '/ref/android-permissions', icon: ShieldCheck, keywords: ['android权限', '安卓权限', '危险权限', 'manifest', 'uses-permission', '权限申请'] },
       { id: 'js-events', name: 'JavaScript 事件速查', description: '鼠标、键盘、表单、触摸、剪贴板、视口生命周期等 DOM 事件冒泡属性速查', path: '/ref/js-events', icon: Zap, keywords: ['js事件', 'javascript事件', 'event', 'click', 'keydown', '冒泡'] },
       { id: 'web-fonts', name: '网页常用安全字体栈', description: '主流平台无衬线、宋体、楷体、等宽代码字体 CSS 回退栈参考与实时预览', path: '/ref/web-fonts', icon: TypeIcon, keywords: ['字体', 'web字体', 'font-family', '安全字体', '苹方', '微软雅黑', '等宽'] },
+      { id: 'semver-checker', name: 'Semver 版本比较与范围校验器', description: '纯前端语义化版本（SemVer 2.0.0）解析、逐段比较（含 prerelease 优先级规则与 build 忽略说明）与范围表达式校验（支持 ^、~、>=、<=、>、<、=、x 通配、||、空格 AND 与连字符范围）', path: '/ref/semver-checker', icon: GitCompareArrows, keywords: ['semver', 'semver checker', 'semver range', 'semantic versioning', '语义化版本', '版本比较', '版本号校验', '版本范围', 'npm semver', 'caret', 'tilde', 'prerelease', 'version compare', 'version range checker', 'セマンティックバージョニング', 'バージョン比較', 'semverチェック'] },
     ],
   },
   {
