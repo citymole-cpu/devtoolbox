@@ -182,6 +182,7 @@ export const categories: CategoryInfo[] = [
       { id: 'ip-lookup', name: 'IP 查询', description: '查询公网 IP 的归属地、运营商、ASN 与时区', path: '/net/ip', icon: MapPin, keywords: ['ip', 'ip查询', '归属地', '运营商', 'asn', '本机ip', '公网ip'] },
       { id: 'url-parser', name: 'URL 解析器', description: '拆解 URL 的协议、认证信息、主机、端口、路径、查询参数与锚点，支持逐项复制与参数编辑重拼', path: '/net/url-parser', icon: Link, keywords: ['url', 'url解析', 'url解析器', 'url parser', '网址解析', '链接解析', 'protocol', 'host', 'port', 'pathname', 'query', 'hash', 'fragment', 'ipv6'] },
       { id: 'utm-builder', name: 'UTM 参数生成器', description: '生成带 utm_source / utm_medium / utm_campaign / utm_term / utm_content 的推广链接，保留原有 query 与 #fragment，支持常用渠道预设、空格编码口径切换与参数拆解表', path: '/net/utm-builder', icon: Tags, keywords: ['utm', 'utm生成器', 'utm参数生成器', 'utm builder', 'campaign url builder', 'ga4', 'google analytics', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', '推广链接', '渠道追踪', '营销链接', 'utmパラメータ', 'utm生成', 'キャンペーンurl'] },
+      { id: 'nginx-reverse-proxy-generator', name: 'Nginx 反向代理配置生成器', description: '纯前端可视化生成 Nginx 反向代理 server 配置片段，支持 HTTP/HTTPS 监听与 301 重定向、SSL 证书路径占位、host:port 或 Unix Socket 上游、WebSocket、真实 IP 头、Gzip、超时与静态根目录，可复制或下载 .conf', path: '/net/nginx-reverse-proxy-generator', icon: Server, keywords: ['nginx', 'nginx反向代理', 'nginx配置生成器', '反向代理', 'reverse proxy', 'nginx reverse proxy generator', 'nginx config generator', 'proxy_pass', 'websocket', 'ssl', 'https', 'unix socket', 'gzip', 'server块', 'nginx.conf', 'リバースプロキシ', 'nginx設定生成'] },
     ],
   },
   {
