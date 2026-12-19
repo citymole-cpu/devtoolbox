@@ -90,6 +90,7 @@ const PasswordStrength = lazy(() => import('./pages/crypto/PasswordStrength'))
 const Bcrypt = lazy(() => import('./pages/crypto/Bcrypt'))
 const TotpGenerator = lazy(() => import('./pages/crypto/TotpGenerator'))
 const UuidGenerator = lazy(() => import('./pages/dev/UuidGenerator'))
+const NanoidUlidGenerator = lazy(() => import('./pages/crypto/NanoidUlidGenerator'))
 
 // Format Tools
 const HtmlFormat = lazy(() => import('./pages/format/HtmlFormat'))
@@ -489,6 +490,7 @@ export default function App() {
         <Route path="/crypto/bcrypt" element={<Bcrypt />} />
         <Route path="/crypto/totp" element={<TotpGenerator />} />
         <Route path="/dev/uuid-generator" element={<UuidGenerator />} />
+        <Route path="/crypto/nanoid-ulid-generator" element={<NanoidUlidGenerator />} />
 
         {/* Format */}
         <Route path="/format/html" element={<HtmlFormat />} />

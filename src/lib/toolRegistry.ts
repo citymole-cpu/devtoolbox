@@ -222,6 +222,7 @@ export const categories: CategoryInfo[] = [
       { id: 'bcrypt', name: 'bcrypt 生成器', description: '纯前端生成与验证 bcrypt 密码哈希，支持 cost 调节', path: '/crypto/bcrypt', icon: Lock, keywords: ['bcrypt', '密码哈希', 'hash', '加密', '密码存储', '加盐'] },
       { id: 'totp-generator', name: 'TOTP 验证码生成器', description: '输入 Base32 密钥生成与 Google Authenticator 一致的 6/8 位动态验证码，带实时倒计时', path: '/crypto/totp', icon: KeyRound, keywords: ['totp', 'otp', '2fa', 'mfa', '双因素认证', '动态验证码', '验证码', 'google authenticator', 'rfc6238', 'base32', 'authenticator', '二段階認証'] },
       { id: 'uuid-generator', name: 'UUID 生成器（v1 / v4）', description: '纯前端生成 UUID v4（随机）与 v1（时间戳+随机节点），支持批量 1–100 个、大小写与连字符切换、每行导出 .txt 及最近 20 次历史记录', path: '/dev/uuid-generator', icon: Fingerprint, keywords: ['uuid', 'uuid generator', 'uuid生成器', 'guid', 'uuid v4', 'uuid v1', '批量uuid', '唯一标识', '主键生成', 'uuid生成'] },
+      { id: 'nanoid-ulid-generator', name: 'NanoID / ULID 生成器', description: '纯前端批量生成 NanoID（可调长度与自定义字母表）与标准 26 位 ULID（Crockford Base32、支持单调递增与指定时间戳），实时解码 ULID 时间戳并支持复制与 .txt 导出', path: '/crypto/nanoid-ulid-generator', icon: Fingerprint, keywords: ['nanoid', 'ulid', 'nanoid generator', 'ulid generator', 'nanoid生成器', 'ulid生成器', 'crockford base32', '可排序id', 'sortable id', 'monotonic ulid', '唯一id', '唯一标识符', '批量id', '主键生成', 'nanoid生成', 'ulid生成'] },
     ],
   },
   {
