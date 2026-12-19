@@ -127,6 +127,7 @@ export const categories: CategoryInfo[] = [
       { id: 'json-to-csharp', name: 'JSON → C# Class', description: '从 JSON 生成 C# 实体类', path: '/json/to-csharp', icon: FileCode, keywords: ['json', 'c#', 'csharp', 'class', '实体类', 'dotnet'] },
       { id: 'json-to-rust', name: 'JSON 转 Rust 结构体', description: '从 JSON 生成带 serde 注解的 Rust struct 定义，支持嵌套结构体与数组类型推断', path: '/json/json-to-rust', icon: FileCode2, keywords: ['json', 'rust', 'struct', '结构体', 'serde', 'serialize', 'deserialize', 'json转rust', 'json to rust'] },
       { id: 'json-to-python', name: 'JSON 转 Python 数据类', description: '从 JSON 生成带类型注解的 Python @dataclass、Pydantic v2 BaseModel 与 TypedDict 定义，支持嵌套类与数组类型推断', path: '/json/json-to-python', icon: FileCode2, keywords: ['json', 'python', 'dataclass', 'pydantic', 'basemodel', 'typeddict', '数据类', '类型注解', 'json转python', 'json to python'] },
+      { id: 'json-to-zod', name: 'JSON 转 Zod Schema', description: '从任意 JSON 自动推断生成 Zod 校验 Schema 与 TypeScript z.infer 类型，支持嵌套对象、数组对象合并与可选字段、.int()/.nullable() 以及 ISO 日期/Email/URL 格式识别', path: '/json/json-to-zod', icon: FileCode2, keywords: ['json', 'zod', 'zod schema', 'schema', 'typescript', 'ts', 'validation', '校验', '验证', 'json转zod', 'json to zod', 'z.object', 'z.infer', 'zod スキーマ', 'json zod 変換'] },
       { id: 'json-schema', name: 'JSON Schema', description: '从 JSON 数据生成 JSON Schema 定义', path: '/json/schema', icon: FileJson2, keywords: ['json', 'schema', '模式', '定义'] },
     ],
   },
