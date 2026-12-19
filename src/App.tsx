@@ -27,6 +27,7 @@ const CurlToCode = lazy(() => import('./pages/convert/CurlToCode'))
 const DockerRunToCompose = lazy(() => import('./pages/convert/DockerRunToCompose'))
 const JsonToSql = lazy(() => import('./pages/convert/JsonToSql'))
 const SqlInClauseGenerator = lazy(() => import('./pages/convert/SqlInClauseGenerator'))
+const CsvToSqlInsertGenerator = lazy(() => import('./pages/convert/CsvToSqlInsertGenerator'))
 const HtmlMarkdown = lazy(() => import('./pages/convert/HtmlMarkdown'))
 const MarkdownToHtml = lazy(() => import('./pages/convert/MarkdownToHtml'))
 const HtmlToJsx = lazy(() => import('./pages/convert/HtmlToJsx'))
@@ -420,6 +421,7 @@ export default function App() {
         <Route path="/convert/docker-run-to-compose" element={<DockerRunToCompose />} />
         <Route path="/convert/json-to-sql" element={<JsonToSql />} />
         <Route path="/convert/sql-in-clause-generator" element={<SqlInClauseGenerator />} />
+        <Route path="/convert/csv-to-sql-insert-generator" element={<CsvToSqlInsertGenerator />} />
         <Route path="/convert/html-markdown" element={<HtmlMarkdown />} />
         <Route path="/convert/markdown-to-html" element={<MarkdownToHtml />} />
         <Route path="/convert/html-jsx" element={<HtmlToJsx />} />
