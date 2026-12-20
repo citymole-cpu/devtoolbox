@@ -782,7 +782,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "cron": {
     "name": "Cron Expression Generator",
-    "description": "Build and validate scheduled Cron tasks"
+    "description": "Visually build, parse, and validate standard 5-field Cron / Crontab expressions with field-level errors and the next 10 local execution times"
   },
   "password": {
     "name": "Secure Password Generator",
@@ -2272,7 +2272,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "cron": {
     "name": "Cron 式ジェネレータ",
-    "description": "定期実行タスク用の Cron 式生成と次回実行予定時刻の検証"
+    "description": "標準 5 フィールドの Cron / Crontab 式をビジュアル構築・解析し、フィールド単位のエラー表示とローカル時刻での次回 10 回実行予定を確認"
   },
   "password": {
     "name": "強力パスワード生成器",
