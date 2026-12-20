@@ -437,8 +437,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "Escape HTML entities (&, <, >, quotes)"
   },
   "jwt": {
-    "name": "JWT Token Inspector",
-    "description": "Decode and inspect JWT headers, claims, and expiry"
+    "name": "JWT Decoder",
+    "description": "Decode JSON Web Tokens locally in your browser to inspect Header, Payload, standard claims, and expiry status (no signature verification)"
   },
   "morse": {
     "name": "Morse Code Converter",
@@ -1928,7 +1928,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "jwt": {
     "name": "JWT デコーダ",
-    "description": "JWT トークンのペイロードと有効期限を即座に解析"
+    "description": "ブラウザ内で JWT をローカル解析し、Header・Payload・標準クレーム・有効期限を確認（署名検証なし）"
   },
   "morse": {
     "name": "モールス信号変換器",

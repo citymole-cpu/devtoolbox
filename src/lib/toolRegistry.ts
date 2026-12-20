@@ -197,7 +197,7 @@ export const categories: CategoryInfo[] = [
       { id: 'url-encode', name: 'URL 编解码', description: 'URL 编码 (UrlEncode) 与解码 (UrlDecode)', path: '/encode/url', icon: Link, keywords: ['url', '编码', '解码', 'encode', 'decode', 'urlencode'] },
       { id: 'unicode', name: 'Unicode 编解码', description: 'Unicode 与中文字符互相转换', path: '/encode/unicode', icon: Languages, keywords: ['unicode', '编码', '解码', '中文', 'utf'] },
       { id: 'html-entities', name: 'HTML 实体编解码', description: 'HTML 实体字符编码与解码', path: '/encode/html-entities', icon: Code2, keywords: ['html', '实体', 'entity', '编码', '解码', '&amp;'] },
-      { id: 'jwt', name: 'JWT 解析', description: '解析和验证 JSON Web Token', path: '/encode/jwt', icon: Key, keywords: ['jwt', 'token', '解析', 'json web token', '令牌'] },
+      { id: 'jwt', name: 'JWT 解析', description: '纯前端本地解码 JSON Web Token，查看 Header、Payload、标准声明与有效期状态（不验证签名）', path: '/encode/jwt', icon: Key, keywords: ['jwt', 'jwt decoder', 'decode jwt online', 'jwt parser', 'jwt inspector', 'json web token', 'token', 'jwt 解码', 'jwt 解析', 'jwt 在线解析', '解析', '令牌', 'payload', 'claims', 'jwt デコーダ', 'jwt デコード'] },
       { id: 'jwt-generator', name: 'JWT 生成器', description: '在线签发 HS256 / HS384 / HS512 JWT 并验证签名', path: '/jwt/generator', icon: KeyRound, keywords: ['jwt', 'token', '生成', '签发', 'json web token', '令牌', 'hs256'] },
       { id: 'morse', name: '摩斯密码编解码', description: '文本与莫尔斯电码(Morse)双向互转与发声播放', path: '/encode/morse', icon: Radio, keywords: ['摩斯', '莫尔斯', 'morse', '电码', '密码', '嘀嗒'] },
     ],
