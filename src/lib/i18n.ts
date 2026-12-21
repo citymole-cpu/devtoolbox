@@ -858,7 +858,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "lorem-ipsum": {
     "name": "Lorem Ipsum Generator",
-    "description": "Generate placeholder text by paragraphs, sentences or words"
+    "description": "Generate English Lorem Ipsum and Chinese placeholder text by paragraphs, sentences per paragraph, sentences, or words with classic start toggle, HTML <p> wrapping, plain/HTML dual output, and live word/character stats"
   },
   "slug": {
     "name": "Slug Generator",
@@ -2371,8 +2371,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "エントロピー・組み合わせ総数・弱いパターン・4段階の推定解読時間をローカルで分析し改善策を提示（外部送信なし）"
   },
   "lorem-ipsum": {
-    "name": "Lorem Ipsum 生成器",
-    "description": "段落・文・単語単位で英語のダミーテキストを生成"
+    "name": "Lorem Ipsum ダミーテキスト生成器",
+    "description": "英語 Lorem Ipsum と中国語ダミーテキストを段落数・1段落の文数・文数・単語数/文字数で生成。定番開始・HTML <p> ラップ・プレーン/HTML 両出力・文字数統計に対応"
   },
   "slug": {
     "name": "スラッグ生成器",
