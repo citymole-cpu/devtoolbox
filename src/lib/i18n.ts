@@ -406,7 +406,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "cidr": {
     "name": "CIDR Subnet Calculator",
-    "description": "Calculate IP ranges, network address and netmask bits"
+    "description": "Convert IPv4 CIDR & dotted subnet masks, inspect RFC 3021 /31 & /32 boundaries, classify special ranges, and split subnets"
   },
   "websocket": {
     "name": "WebSocket Online Tester",
@@ -1900,7 +1900,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "cidr": {
     "name": "CIDR サブネット計算機",
-    "description": "IP アドレスとサブネットマスクから範囲・ブロードキャストを算出"
+    "description": "IPv4 の CIDR・ドット区切りマスク相互変換、/31・/32・/0 境界判定、特殊レンジ分類、サブネット分割に対応"
   },
   "websocket": {
     "name": "WebSocket オンラインテスター",

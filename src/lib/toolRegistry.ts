@@ -172,7 +172,7 @@ export const categories: CategoryInfo[] = [
     color: 'text-cyan-500',
     tools: [
       { id: 'http-client', name: 'HTTP 接口调试', description: '浏览器轻量 API 测试工具 (GET/POST/PUT/DELETE)', path: '/net/http-client', icon: Send, keywords: ['http', 'api', '接口测试', 'postman', 'curl', '请求调试'] },
-      { id: 'cidr', name: 'CIDR 子网掩码计算', description: 'IP 地址与掩码位换算网络地址、广播地址与 IP 范围', path: '/net/cidr', icon: Network, keywords: ['ip', 'cidr', '掩码', '子网掩码', '广播地址', '网络规划'] },
+      { id: 'cidr', name: 'CIDR 子网掩码计算', description: 'IPv4 与 CIDR/点分掩码互转，计算网络与广播地址、可用主机范围、特殊网段判定及子网切分', path: '/net/cidr', icon: Network, keywords: ['ip', 'ipv4', 'cidr', '掩码', '子网掩码', '子网计算器', '子网划分', '子网切分', '广播地址', '反向掩码', '网络规划', 'subnet calculator', 'cidr calculator', 'subnet mask', 'wildcard', 'vlsm', 'サブネット計算'] },
       { id: 'websocket', name: 'WebSocket 在线测试', description: '在线连接 ws/wss 并实时收发消息调试', path: '/net/websocket', icon: RadioTower, keywords: ['ws', 'wss', 'websocket', '长连接', '测试', '调试'] },
       { id: 'robots-gen', name: 'Robots.txt 爬虫协议生成', description: '百度/谷歌/必应爬虫规范在线配置与 sitemap 声明', path: '/net/robots', icon: Globe, keywords: ['robots', '爬虫', '百度蜘蛛', 'googlebot', '搜索引擎', 'sitemap'] },
       { id: 'sitemap-generator', name: 'Sitemap 生成器', description: '批量输入 URL 自动去重校验，实时生成标准 sitemap.xml，支持配置更新频率与权重并一键复制下载', path: '/net/sitemap-generator', icon: FileCode, keywords: ['sitemap', 'sitemap.xml', '站点地图', '网站地图', 'seo', 'xml', 'url', '搜索引擎', 'changefreq', 'priority', 'sitemap generator'] },
