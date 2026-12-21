@@ -433,8 +433,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "Native Unicode character escape & conversion"
   },
   "html-entities": {
-    "name": "HTML Entities",
-    "description": "Escape HTML entities (&, <, >, quotes)"
+    "name": "HTML Entity Encoder / Decoder",
+    "description": "Encode and decode HTML entities locally: special chars (< > & \" '), named, decimal, and hex entities with non-ASCII & Emoji code-point support and invalid-entity detection"
   },
   "jwt": {
     "name": "JWT Decoder",
@@ -1947,8 +1947,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "Unicode 文字エスケープ (\\uXXXX) と文字の相互変換"
   },
   "html-entities": {
-    "name": "HTML エンティティ変換",
-    "description": "HTML 特殊文字 (&, <, >, クォート) のエスケープ"
+    "name": "HTML エンティティ エンコード/デコード",
+    "description": "HTML 特殊文字（< > & \" '）・名前付き・10進/16進数値文字参照をローカルで相互変換。非 ASCII・絵文字のコードポイント対応と不正エンティティ検出保持に対応"
   },
   "jwt": {
     "name": "JWT デコーダ",
