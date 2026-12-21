@@ -854,7 +854,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "password-strength": {
     "name": "Password Strength Checker",
-    "description": "Check password strength locally: rule scoring, entropy and crack-time estimate"
+    "description": "Locally estimate password entropy, combinations, weak patterns, and 4-tier crack times with actionable tips (never uploaded)"
   },
   "lorem-ipsum": {
     "name": "Lorem Ipsum Generator",
@@ -2364,7 +2364,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "password-strength": {
     "name": "パスワード強度チェッカー",
-    "description": "パスワード強度をローカルで判定：ルール採点・エントロピー・解読時間の推定"
+    "description": "エントロピー・組み合わせ総数・弱いパターン・4段階の推定解読時間をローカルで分析し改善策を提示（外部送信なし）"
   },
   "lorem-ipsum": {
     "name": "Lorem Ipsum 生成器",
