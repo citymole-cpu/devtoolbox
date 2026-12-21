@@ -241,6 +241,7 @@ const DepositInterestCalculator = lazy(() => import('./pages/misc/DepositInteres
 const CurrencyConverter = lazy(() => import('./pages/misc/CurrencyConverter'))
 const DiscountCalculator = lazy(() => import('./pages/misc/DiscountCalculator'))
 const PercentageCalculator = lazy(() => import('./pages/misc/PercentageCalculator'))
+const GpaCalculator = lazy(() => import('./pages/misc/GpaCalculator'))
 const TipCalculator = lazy(() => import('./pages/misc/TipCalculator'))
 const SalaryCalculator = lazy(() => import('./pages/misc/SalaryCalculator'))
 const OvertimePayCalculator = lazy(() => import('./pages/misc/OvertimePayCalculator'))
@@ -645,6 +646,7 @@ export default function App() {
         <Route path="/misc/currency-converter" element={<CurrencyConverter />} />
         <Route path="/misc/discount-calculator" element={<DiscountCalculator />} />
         <Route path="/misc/percentage-calculator" element={<PercentageCalculator />} />
+        <Route path="/misc/gpa-calculator" element={<GpaCalculator />} />
         <Route path="/misc/tip-calculator" element={<TipCalculator />} />
         <Route path="/misc/salary-calculator" element={<SalaryCalculator />} />
         <Route path="/misc/overtime-pay-calculator" element={<OvertimePayCalculator />} />

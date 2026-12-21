@@ -569,6 +569,7 @@ export const categories: CategoryInfo[] = [
       { id: 'grid-paper', name: '格子纸与书法练字帖', description: '生成可打印的米字格、田字格、坐标方格纸、点阵手账纸 A4 版', path: '/misc/grid-paper', icon: Grid, keywords: ['格子纸', '米字格', '田字格', '练字帖', '方格纸', '点阵纸'] },
       { id: 'file-inspector', name: '文件格式与魔数识别', description: '读取 16 进制文件头 Magic Bytes 魔数，识别真实格式防止扩展名伪装', path: '/misc/file-inspector', icon: FileQuestion, keywords: ['文件格式识别', '魔数', 'magic bytes', '文件头', '伪装检测'] },
       { id: 'text-to-speech', name: '文本转语音', description: '输入文本并使用浏览器内置 SpeechSynthesis 朗读，支持语速、音调、音量调节与发音人选择', path: '/misc/text-to-speech', icon: Volume2, keywords: ['文本转语音', '语音合成', '语音朗读', '朗读', 'tts', 'text to speech', 'speech synthesis', 'speech', 'voice', '配音', '音声読み上げ'] },
+      { id: 'gpa-calculator', name: 'GPA 绩点计算器', description: '纯前端在线 GPA 绩点计算器，支持动态增删课程、4.0 制字母等级（A+~F）与百分制换算、按学分加权计算学期 GPA 及并入已有 GPA/已修学分计算累计 GPA', path: '/misc/gpa-calculator', icon: GraduationCap, keywords: ['gpa', 'gpa calculator', 'college gpa calculator', 'cumulative gpa', 'semester gpa', 'grade point average', '4.0 gpa', 'weighted gpa', '绩点计算器', 'gpa计算器', '平均学分绩点', '学分绩点', '累计gpa', '学期gpa', '百分制转gpa', '4.0绩点', 'GPA計算', 'GPA計算機', '成績評価', '単位計算'] },
     ],
   },
 ]
