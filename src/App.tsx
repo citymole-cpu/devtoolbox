@@ -66,6 +66,7 @@ const NginxReverseProxyGenerator = lazy(() => import('./pages/net/NginxReversePr
 const CspHeaderGenerator = lazy(() => import('./pages/net/CspHeaderGenerator'))
 const MacAddressGenerator = lazy(() => import('./pages/net/MacAddressGenerator'))
 const Ipv6Converter = lazy(() => import('./pages/net/Ipv6Converter'))
+const DownloadTimeCalculator = lazy(() => import('./pages/net/DownloadTimeCalculator'))
 
 // Encode Tools
 const Base64 = lazy(() => import('./pages/encode/Base64'))
@@ -470,6 +471,7 @@ export default function App() {
         <Route path="/net/csp-header-generator" element={<CspHeaderGenerator />} />
         <Route path="/net/mac-address-generator" element={<MacAddressGenerator />} />
         <Route path="/net/ipv6-converter" element={<Ipv6Converter />} />
+        <Route path="/net/download-time-calculator" element={<DownloadTimeCalculator />} />
 
         {/* Encode */}
         <Route path="/encode/base64" element={<Base64 />} />
