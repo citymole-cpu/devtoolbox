@@ -64,6 +64,7 @@ const UrlParser = lazy(() => import('./pages/net/UrlParser'))
 const UtmBuilder = lazy(() => import('./pages/net/UtmBuilder'))
 const NginxReverseProxyGenerator = lazy(() => import('./pages/net/NginxReverseProxyGenerator'))
 const CspHeaderGenerator = lazy(() => import('./pages/net/CspHeaderGenerator'))
+const MacAddressGenerator = lazy(() => import('./pages/net/MacAddressGenerator'))
 
 // Encode Tools
 const Base64 = lazy(() => import('./pages/encode/Base64'))
@@ -464,6 +465,7 @@ export default function App() {
         <Route path="/net/utm-builder" element={<UtmBuilder />} />
         <Route path="/net/nginx-reverse-proxy-generator" element={<NginxReverseProxyGenerator />} />
         <Route path="/net/csp-header-generator" element={<CspHeaderGenerator />} />
+        <Route path="/net/mac-address-generator" element={<MacAddressGenerator />} />
 
         {/* Encode */}
         <Route path="/encode/base64" element={<Base64 />} />
