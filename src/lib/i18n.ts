@@ -622,7 +622,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "favicon-gen": {
     "name": "Favicon Generator",
-    "description": "Generate multi-resolution 16/32/48/64/128 ICO website icons"
+    "description": "Generate 16/32/48/180/192/512 PNG favicons, multi-size favicon.ico, HTML <link> tags, and site.webmanifest locally from images or 1–2 characters/Emoji"
   },
   "gif-frames": {
     "name": "GIF Frame Decompiler",
@@ -2135,8 +2135,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "階調グレースケール、2値化白黒、ネガ反転、セピア調加工"
   },
   "favicon-gen": {
-    "name": "Favicon アイコン生成",
-    "description": "複数サイズ対応の ICO 形式ウェブサイトアイコンを自動生成"
+    "name": "Favicon ジェネレーター",
+    "description": "画像または 1〜2 文字・絵文字から 16/32/48/180/192/512 PNG・favicon.ico・HTML コード・site.webmanifest をローカル生成"
   },
   "gif-frames": {
     "name": "GIF アニメーションコマ分解",
