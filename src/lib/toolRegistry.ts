@@ -310,7 +310,7 @@ export const categories: CategoryInfo[] = [
     color: 'text-pink-500',
     tools: [
       { id: 'image-crop', name: '图片裁剪工具', description: '纯前端自由比例与固定比例图片裁剪与精准导出', path: '/media/image-crop', icon: Crop, keywords: ['裁剪', '图片裁剪', '选区', 'crop', '尺寸截取'] },
-      { id: 'image-resize', name: '在线缩放照片', description: '高画质按百分比或像素缩放照片尺寸，支持锁定长宽比', path: '/media/image-resize', icon: Maximize2, keywords: ['缩放', '图片缩放', '照片缩放', '长宽比', 'resize', '像素缩放'] },
+      { id: 'image-resize', name: '图片尺寸调整器', description: '纯前端图片尺寸调整与缩放工具（本地 Canvas 处理不上传）：按像素或百分比缩放、锁定宽高比、内置 1080p/720p/微信头像/证件照常见尺寸预设，导出 PNG/JPEG/WebP', path: '/media/image-resize', icon: Maximize2, keywords: ['图片尺寸调整', '图片尺寸调整器', '图片缩放', '在线缩放照片', '改图片大小', '修改图片尺寸', '照片缩放', '像素缩放', '长宽比', 'image resizer', 'resize image online', 'resize image', 'image scale', 'photo resizer', '画像リサイズ', '画像サイズ変更', '画像縮小'] },
       { id: 'exif-viewer', name: '照片Exif信息查看与清除', description: '解析相机光圈、快门、ISO、焦距、拍摄时间与一键隐私脱敏', path: '/media/exif', icon: Camera, keywords: ['exif', '照片信息', '相机参数', '光圈', '快门', 'gps', '清除隐私', '摄影'] },
       { id: 'signature-extract', name: '手写签名提取工具', description: '手机拍摄白纸黑字签名，智能去除背景阴影提取透明 PNG 印章', path: '/media/signature-extract', icon: Feather, keywords: ['签名提取', '手写签名', '白底抠图', '透明签名', '公章提取'] },
       { id: 'image-to-pdf', name: '图片批量转 PDF', description: '多张图片纯前端打包合成高清 PDF 文档，支持纸张规格与边距', path: '/media/image-to-pdf', icon: FileText, keywords: ['图片转pdf', 'pdf生成', 'img2pdf', 'a4', '导出pdf'] },

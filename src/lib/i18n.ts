@@ -590,7 +590,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "image-resize": {
     "name": "Image Resizer",
-    "description": "High quality image scaling by percentage or dimensions"
+    "description": "Resize images locally in your browser by pixels or percentage with aspect-ratio lock, common presets (1080p, avatar, ID photo), and PNG/JPEG/WebP export (never uploaded)"
   },
   "exif-viewer": {
     "name": "Photo Exif Inspector & Cleaner",
@@ -2103,8 +2103,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "自由なアスペクト比での画像トリミングと高画質書き出し"
   },
   "image-resize": {
-    "name": "画像リサイズ・拡大縮小",
-    "description": "パーセンテージやピクセル指定による高画質リサイズ"
+    "name": "画像リサイズツール",
+    "description": "ピクセル・倍率指定、縦横比固定、定番プリセット（1080p・アイコン・証明写真）に対応したローカル画像リサイズ。PNG/JPEG/WebP 出力（アップロードなし）"
   },
   "exif-viewer": {
     "name": "Exif 情報閲覧・メタデータ削除",
