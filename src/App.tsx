@@ -43,6 +43,7 @@ const JsonToml = lazy(() => import('./pages/convert/JsonToml'))
 const PropertiesJson = lazy(() => import('./pages/convert/PropertiesJson'))
 const Radix = lazy(() => import('./pages/convert/Radix'))
 const BaseConverter = lazy(() => import('./pages/convert/BaseConverter'))
+const RomanNumeralConverter = lazy(() => import('./pages/convert/RomanNumeralConverter'))
 const TimestampConverter = lazy(() => import('./pages/convert/TimestampConverter'))
 const DiscordTimestampGenerator = lazy(() => import('./pages/convert/DiscordTimestampGenerator'))
 const TimezoneConverter = lazy(() => import('./pages/convert/TimezoneConverter'))
@@ -453,6 +454,7 @@ export default function App() {
         <Route path="/convert/properties-json" element={<PropertiesJson />} />
         <Route path="/convert/radix" element={<Radix />} />
         <Route path="/convert/base-converter" element={<BaseConverter />} />
+        <Route path="/convert/roman-numeral-converter" element={<RomanNumeralConverter />} />
         <Route path="/convert/timestamp" element={<TimestampConverter />} />
         <Route path="/convert/discord-timestamp-generator" element={<DiscordTimestampGenerator />} />
         <Route path="/convert/timezone" element={<TimezoneConverter />} />
