@@ -219,6 +219,7 @@ const PasswordGenerator = lazy(() => import('./pages/misc/PasswordGenerator'))
 const QrCode = lazy(() => import('./pages/misc/QrCode'))
 const QrCodeGenerator = lazy(() => import('./pages/misc/QrCodeGenerator'))
 const UserAgent = lazy(() => import('./pages/misc/UserAgent'))
+const ScreenResolutionChecker = lazy(() => import('./pages/misc/ScreenResolutionChecker'))
 const BarcodeGenerator = lazy(() => import('./pages/misc/BarcodeGenerator'))
 const LunarCalendar = lazy(() => import('./pages/misc/LunarCalendar'))
 const KeyCodeTester = lazy(() => import('./pages/misc/KeyCodeTester'))
@@ -628,6 +629,7 @@ export default function App() {
         <Route path="/misc/qrcode" element={<QrCode />} />
         <Route path="/misc/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/misc/user-agent" element={<UserAgent />} />
+        <Route path="/misc/screen-resolution-checker" element={<ScreenResolutionChecker />} />
         <Route path="/misc/barcode" element={<BarcodeGenerator />} />
         <Route path="/misc/lunar" element={<LunarCalendar />} />
         <Route path="/misc/keycode" element={<KeyCodeTester />} />
