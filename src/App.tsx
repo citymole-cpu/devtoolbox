@@ -231,6 +231,7 @@ const HealthCalculator = lazy(() => import('./pages/misc/HealthCalculator'))
 const TimerLuckyDraw = lazy(() => import('./pages/misc/TimerLuckyDraw'))
 const Stopwatch = lazy(() => import('./pages/misc/Stopwatch'))
 const PomodoroTimer = lazy(() => import('./pages/misc/PomodoroTimer'))
+const OnlineMetronome = lazy(() => import('./pages/misc/OnlineMetronome'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -645,6 +646,7 @@ export default function App() {
         <Route path="/misc/timer-lucky" element={<TimerLuckyDraw />} />
         <Route path="/misc/stopwatch" element={<Stopwatch />} />
         <Route path="/misc/pomodoro-timer" element={<PomodoroTimer />} />
+        <Route path="/misc/online-metronome" element={<OnlineMetronome />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
