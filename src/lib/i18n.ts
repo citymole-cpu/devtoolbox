@@ -813,8 +813,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "Build pie charts, bar charts, line graphs and export vector SVG"
   },
   "perception-lab": {
-    "name": "Reaction Speed & Colorblind Test",
-    "description": "Millisecond reaction time tester and Ishihara color perception test"
+    "name": "Reaction Time Test & Colorblind Test",
+    "description": "Local millisecond reaction speed test (5-round set with best/worst/average/median stats, rating, false-start detection, mouse/touch/Space support, copyable summary) plus Ishihara color blindness self-check"
   },
   "disk-bandwidth": {
     "name": "Disk Partition & Bandwidth Calc",
@@ -2343,8 +2343,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "円グラフ、棒グラフ、折れ線グラフを直感的に作成し SVG 出力"
   },
   "perception-lab": {
-    "name": "反応速度＆色覚・色盲テスト",
-    "description": "ミリ秒単位の変色反応時間測定と石原式色覚検査チャート"
+    "name": "反応速度テスト＆色覚・色盲テスト",
+    "description": "ブラウザ内でミリ秒単位の反応速度を測定（1.5〜5秒ランダム待機・5回1セット・最速/最遅/平均/中央値・評価・フライング判定・マウス/タッチ/スペースキー対応・結果コピー）と石原式色覚セルフチェック"
   },
   "disk-bandwidth": {
     "name": "HDD整数パーティション＆回線速度計算",
