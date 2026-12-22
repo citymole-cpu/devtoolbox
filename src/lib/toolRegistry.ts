@@ -89,6 +89,7 @@ import {
   Sun,
   Wind,
   Square,
+  Divide,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -578,6 +579,7 @@ export const categories: CategoryInfo[] = [
       { id: 'gpa-calculator', name: 'GPA 绩点计算器', description: '纯前端在线 GPA 绩点计算器，支持动态增删课程、4.0 制字母等级（A+~F）与百分制换算、按学分加权计算学期 GPA 及并入已有 GPA/已修学分计算累计 GPA', path: '/misc/gpa-calculator', icon: GraduationCap, keywords: ['gpa', 'gpa calculator', 'college gpa calculator', 'cumulative gpa', 'semester gpa', 'grade point average', '4.0 gpa', 'weighted gpa', '绩点计算器', 'gpa计算器', '平均学分绩点', '学分绩点', '累计gpa', '学期gpa', '百分制转gpa', '4.0绩点', 'GPA計算', 'GPA計算機', '成績評価', '単位計算'] },
       { id: 'screen-resolution-checker', name: '屏幕分辨率检测', description: '纯前端实时检测当前屏幕逻辑分辨率、可用区域、浏览器视口与窗口尺寸、DPR 设备像素比、色深及屏幕方向，估算物理像素并高亮对照常见分辨率', path: '/misc/screen-resolution-checker', icon: Monitor, keywords: ['screen resolution checker', 'what is my screen resolution', 'screen size checker', 'viewport size', 'device pixel ratio', 'dpr checker', '屏幕分辨率检测', '我的屏幕分辨率', '分辨率查询', '视口尺寸检测', '画面解像度確認', '画面サイズ確認', 'ビューポート確認'] },
       { id: 'grade-calculator', name: '成绩计算器', description: '纯前端在线成绩计算器，支持动态增删考核项按得分/满分/权重计算加权平均分与美式字母等级（A+~F），权重非 100% 时自动归一化提示，并支持反算期末要考多少分达到目标总评', path: '/misc/grade-calculator', icon: Calculator, keywords: ['grade calculator', 'final grade calculator', 'weighted grade calculator', 'what do i need on my final', 'class grade calculator', '成绩计算器', '加权平均分', '加权成绩计算器', '期末要考多少分', '期末成绩反算', '平时分期末分计算', '成績計算', '加重平均', '期末試験必要点'] },
+      { id: 'fraction-calculator', name: '分数计算器', description: '纯前端在线分数计算器，支持分数加减乘除与逐步通分/约分过程、带分数与假分数互转、最简分数约分、分数与小数（含循环节）及百分数双向精确互转，采用 BigInt 无精度误差计算', path: '/misc/fraction-calculator', icon: Divide, keywords: ['fraction calculator', 'adding fractions', 'subtracting fractions', 'multiplying fractions', 'dividing fractions', 'simplify fractions', 'mixed number calculator', 'fraction to decimal', 'decimal to fraction', 'fraction to percent', '分数计算器', '分数加减乘除', '分数约分', '带分数转假分数', '假分数转带分数', '分数转小数', '小数转分数', '分数转百分数', '通分', '分数計算', '分数計算機', '約分', '通分計算', '帯分数', '仮分数'] },
     ],
   },
 ]
