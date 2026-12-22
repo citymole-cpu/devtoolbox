@@ -250,6 +250,7 @@ const PercentageCalculator = lazy(() => import('./pages/misc/PercentageCalculato
 const GpaCalculator = lazy(() => import('./pages/misc/GpaCalculator'))
 const GradeCalculator = lazy(() => import('./pages/misc/GradeCalculator'))
 const FractionCalculator = lazy(() => import('./pages/misc/FractionCalculator'))
+const PrimeNumberChecker = lazy(() => import('./pages/misc/PrimeNumberChecker'))
 const TipCalculator = lazy(() => import('./pages/misc/TipCalculator'))
 const SalaryCalculator = lazy(() => import('./pages/misc/SalaryCalculator'))
 const OvertimePayCalculator = lazy(() => import('./pages/misc/OvertimePayCalculator'))
@@ -663,6 +664,7 @@ export default function App() {
         <Route path="/misc/gpa-calculator" element={<GpaCalculator />} />
         <Route path="/misc/grade-calculator" element={<GradeCalculator />} />
         <Route path="/misc/fraction-calculator" element={<FractionCalculator />} />
+        <Route path="/misc/prime-number-checker" element={<PrimeNumberChecker />} />
         <Route path="/misc/tip-calculator" element={<TipCalculator />} />
         <Route path="/misc/salary-calculator" element={<SalaryCalculator />} />
         <Route path="/misc/overtime-pay-calculator" element={<OvertimePayCalculator />} />
