@@ -303,6 +303,7 @@ export const categories: CategoryInfo[] = [
       { id: 'html-to-text', name: 'HTML 转纯文本', description: '纯前端剥离 HTML 标签输出干净纯文本，支持块级换行、实体解码、链接 URL 附加、忽略脚本样式与空白清理', path: '/text/html-to-text', icon: FileText, keywords: ['html', '纯文本', 'html转纯文本', 'html to text', 'html2txt', '剥离标签', '提取正文', '富文本清理', 'strip html', 'html テキスト変換'] },
       { id: 'word-frequency', name: '词频统计分析', description: '纯前端中英文词频分布统计，支持中文分词、大小写开关、中英文停用词过滤、词长筛选、Top N 排序、条形图展示与 CSV 导出', path: '/text/word-frequency', icon: BarChart3, keywords: ['词频统计', '词频分析', '词云', '分词统计', '停用词', 'word frequency', 'word cloud', 'token frequency', 'seo', '単語頻度'] },
       { id: 'llm-token-counter', name: 'LLM Token 计数估算器', description: '纯前端离线启发式估算文本在常见大模型（GPT-4o/Claude/Gemini/DeepSeek）下的 Token 数，按字符类别拆解统计并对照 8K/32K/128K/200K/1M/2M 上下文窗口占用', path: '/text/llm-token-counter', icon: Gauge, keywords: ['token', 'llm', 'token计算器', 'token计数', 'token估算', '大模型token', '上下文窗口', 'context window', 'gpt token', 'claude token', 'gemini token', 'deepseek token', 'qwen token', 'llm token counter', 'token estimator', 'tokenizer', 'トークン数', 'トークン計算', 'llmトークン'] },
+      { id: 'text-repeater', name: '文本重复器', description: '纯前端在线将任意文本按指定次数（1–10000）重复生成，支持无/空格/换行/自定义分隔符、每项自动编号、去除首尾空白、字符与行数统计及超长防卡死保护', path: '/text/text-repeater', icon: Repeat, keywords: ['文本重复器', '文字重复生成', '文本重复', '批量重复文本', '社媒重复文字', '测试数据生成', 'text repeater', 'repeat text online', 'text repeater online', 'repeat string', 'duplicate text', 'テキスト繰り返し', '文字繰り返し', '文字列リピーター'] },
     ],
   },
   {

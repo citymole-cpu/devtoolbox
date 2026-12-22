@@ -152,6 +152,7 @@ const HtmlToMarkdown = lazy(() => import('./pages/text/HtmlToMarkdown'))
 const HtmlToText = lazy(() => import('./pages/text/HtmlToText'))
 const WordFrequency = lazy(() => import('./pages/text/WordFrequency'))
 const LlmTokenCounter = lazy(() => import('./pages/text/LlmTokenCounter'))
+const TextRepeater = lazy(() => import('./pages/text/TextRepeater'))
 
 // Media Tools
 const ImageCrop = lazy(() => import('./pages/image/ImageCrop'))
@@ -560,6 +561,7 @@ export default function App() {
         <Route path="/text/html-to-text" element={<HtmlToText />} />
         <Route path="/text/word-frequency" element={<WordFrequency />} />
         <Route path="/text/llm-token-counter" element={<LlmTokenCounter />} />
+        <Route path="/text/text-repeater" element={<TextRepeater />} />
 
         {/* Media */}
         <Route path="/media/image-crop" element={<ImageCrop />} />

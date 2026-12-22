@@ -1881,6 +1881,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/text/text-repeater/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/text/typing-test/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
