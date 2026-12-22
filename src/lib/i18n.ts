@@ -669,8 +669,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "Quick reference for passport and visa photo dimensions with cropping"
   },
   "image-base64": {
-    "name": "Image ↔ Base64",
-    "description": "Convert local images to DataURL Base64 strings bidirectionally"
+    "name": "Image to Base64 Converter",
+    "description": "Convert PNG, JPEG, WebP, GIF, and SVG images locally to raw Base64, Data URI, HTML <img>, and CSS background-image with size expansion stats and Base64-to-image preview (no uploads)"
   },
   "image-compress": {
     "name": "Image Compressor",
@@ -2195,8 +2195,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "履歴書・パスポート用規格サイズの確認と簡易クロップ"
   },
   "image-base64": {
-    "name": "画像 ↔ Base64 相互変換",
-    "description": "画像ファイルと DataURL Base64 文字列の相互変換"
+    "name": "画像 Base64 変換ツール",
+    "description": "PNG・JPEG・WebP・GIF・SVG 画像をブラウザ内で純粋 Base64・Data URI・HTML <img>・CSS background-image に変換。元画像サイズと膨張率を表示し、Base64 からの画像復元にも対応（アップロード不要）"
   },
   "image-compress": {
     "name": "クライアント側画像圧縮",
