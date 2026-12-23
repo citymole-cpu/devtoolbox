@@ -1216,6 +1216,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/random-name-generator/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/random-number-generator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

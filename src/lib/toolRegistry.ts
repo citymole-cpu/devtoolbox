@@ -95,6 +95,7 @@ import {
   Music,
   Disc3,
   Users,
+  UserPlus,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -596,6 +597,7 @@ export const categories: CategoryInfo[] = [
       { id: 'team-generator', name: '随机分组生成器', description: '纯前端随机分组与分队工具：支持每行或逗号/分号/Tab 分隔名单、实时人数统计与可选去重、按组数或按每组人数两种均衡分配模式（组间人数差≤1，支持余数均分或并入前组）、数字/字母组名与自定义前缀、Web Crypto Fisher-Yates 洗牌、卡片展示与分行/紧凑一键复制、重新分组与重置，零上传零持久化', path: '/misc/team-generator', icon: Users, keywords: ['random team generator', 'team generator', 'group maker', 'random group generator', 'team divider', 'team picker', 'split into teams', 'random groups', '随机分组', '分队生成器', '随机分队', '分组工具', '名单分组', '随机组队', 'チーム分け', 'グループ分け', 'ランダムチーム', 'チームジェネレーター'] },
       { id: 'bingo-card-generator', name: '宾果卡生成器', description: '纯前端可打印 5×5 宾果卡批量生成工具：支持标准 B/I/N/G/O 五列数字（1-15/16-30/31-45/46-60/61-75 列内不重复）与自定义词条双模式、中心 FREE 格开关、1/2/4/6 张批量生成（张间不重复）、自定义标题、快速示例、一键复制与纯净打印样式，基于 Web Crypto API 本地生成，零上传零持久化', path: '/misc/bingo-card-generator', icon: LayoutGrid, keywords: ['bingo card generator', 'bingo cards printable', 'printable bingo cards', 'custom bingo card generator', '5x5 bingo', 'bingo maker', '宾果卡生成器', '宾果游戏卡', '可打印宾果卡', '自定义宾果卡', '宾果纸', 'ビンゴカード作成', 'ビンゴ', 'ビンゴカード', '無料ビンゴカード', '印刷用ビンゴ'] },
       { id: 'secret-santa-generator', name: '秘密圣诞老人抽签生成器', description: '纯前端秘密圣诞老人与礼物交换抽签工具：支持换行/逗号/分号分隔名单、实时人数统计与重名去重提示、单向/双向排除配对约束与无解检测（错排洗牌 + 二分图精确匹配回退）、默认防偷看逐人点击揭晓与全部显示开关、独立通知消息与全部配对双格式一键复制，零上传零持久化', path: '/misc/secret-santa-generator', icon: Gift, keywords: ['secret santa generator', 'secret santa draw', 'gift exchange generator', 'secret santa', 'gift exchange', 'christmas gift draw', '秘密圣诞老人', '圣诞抽签', '礼物交换抽签', '秘密圣诞老人抽签', '交换礼物', '圣诞礼物抽签', 'シークレットサンタ', 'プレゼント交換', 'クリスマスプレゼント交換', 'サンタ抽選'] },
+      { id: 'random-name-generator', name: '随机姓名生成器', description: '纯前端中英文随机姓名批量生成工具：内置常见姓氏与名字词库，支持中文/英文语言模式、性别倾向（不限/男/女，仅作名字池倾向）、1/5/10/20/50 数量选择与批内去重、逐行/逗号分隔预览、单条复制与一键复制全部、重新生成，零网络请求、零上传零持久化', path: '/misc/random-name-generator', icon: UserPlus, keywords: ['random name generator', 'fake name generator', 'name picker', 'chinese name generator', 'english name generator', 'name generator', '随机姓名生成器', '姓名生成器', '随机名字生成器', '中文姓名生成', '英文名生成', '起名工具', 'ランダム名前生成', '名前ジェネレーター', 'ランダムネーム', '中国語名前生成', '英語名生成'] },
     ],
   },
 ]
