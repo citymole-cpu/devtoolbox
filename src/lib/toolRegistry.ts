@@ -91,6 +91,7 @@ import {
   Square,
   Divide,
   Music,
+  Disc3,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -583,6 +584,7 @@ export const categories: CategoryInfo[] = [
       { id: 'fraction-calculator', name: '分数计算器', description: '纯前端在线分数计算器，支持分数加减乘除与逐步通分/约分过程、带分数与假分数互转、最简分数约分、分数与小数（含循环节）及百分数双向精确互转，采用 BigInt 无精度误差计算', path: '/misc/fraction-calculator', icon: Divide, keywords: ['fraction calculator', 'adding fractions', 'subtracting fractions', 'multiplying fractions', 'dividing fractions', 'simplify fractions', 'mixed number calculator', 'fraction to decimal', 'decimal to fraction', 'fraction to percent', '分数计算器', '分数加减乘除', '分数约分', '带分数转假分数', '假分数转带分数', '分数转小数', '小数转分数', '分数转百分数', '通分', '分数計算', '分数計算機', '約分', '通分計算', '帯分数', '仮分数'] },
       { id: 'prime-number-checker', name: '质数检测与质因数分解', description: '纯前端质数（素数）检测、质因数分解与区间质数列表工具：支持 ±10¹⁸ 整数确定性 Miller-Rabin 判定、指数与展开式分解、正因数统计、相邻质数跳转，以及分段筛法列出指定区间全部质数', path: '/misc/prime-number-checker', icon: Hash, keywords: ['prime number checker', 'prime factorization', 'is it prime', 'prime numbers list', 'next prime', 'previous prime', 'factor calculator', '质数检测', '质数判断', '质因数分解', '素数判定', '素因数分解', '区间质数', '质数列表', '下一个质数', '素数判定機', '素因数分解ツール', '素数一覧'] },
       { id: 'online-metronome', name: '在线节拍器', description: '纯前端 Web Audio 在线节拍器：支持 30–240 BPM 精细调节与快捷预设、2/4 至 12/8 拍号与自定义重音模式、Largo/Adagio/Andante/Moderato/Allegro/Presto 速度术语对照及 Tap Tempo 点击测速（自动过滤异常间隔）', path: '/misc/online-metronome', icon: Music, keywords: ['online metronome', 'metronome', 'metronome bpm', 'bpm metronome', 'tap tempo', 'tempo markings', '节拍器', '在线节拍器', '节拍器 bpm', '点击测速', '拍号节拍器', '速度术语', 'メトロノーム', 'オンラインメトロノーム', 'テンポ計測'] },
+      { id: 'spin-the-wheel', name: '转盘抽奖与随机选人', description: '纯前端自定义选项转盘抽奖工具：支持 2–100 个选项（自动去空行、可选去重）、SVG 彩色等分转盘与缓出旋转动画、预设示例（今天吃什么/谁来做/团建活动/做不做）、抽中后移除、历史记录与一键复制结果，零上传零持久化', path: '/misc/spin-the-wheel', icon: Disc3, keywords: ['spin the wheel', 'wheel spinner', 'random name picker', 'name picker wheel', 'prize wheel', 'decision wheel', 'roulette wheel', 'random wheel', 'lucky wheel', 'random picker', 'wheel of names', '转盘抽奖', '幸运大转盘', '随机选人', '抽签转盘', '决策转盘', '今天吃什么转盘', '随机点名转盘', 'ルーレット', '抽選ルーレット', 'ランダム選択', '名前抽選', 'ホイールスピナー'] },
     ],
   },
 ]
