@@ -238,6 +238,7 @@ const CoinFlip = lazy(() => import('./pages/misc/CoinFlip'))
 const ScientificCalculator = lazy(() => import('./pages/misc/ScientificCalculator'))
 const ClickSpeedTest = lazy(() => import('./pages/misc/ClickSpeedTest'))
 const MouseTest = lazy(() => import('./pages/misc/MouseTest'))
+const TeamGenerator = lazy(() => import('./pages/misc/TeamGenerator'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -659,6 +660,7 @@ export default function App() {
         <Route path="/misc/scientific-calculator" element={<ScientificCalculator />} />
         <Route path="/misc/click-speed-test" element={<ClickSpeedTest />} />
         <Route path="/misc/mouse-test" element={<MouseTest />} />
+        <Route path="/misc/team-generator" element={<TeamGenerator />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />

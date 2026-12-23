@@ -94,6 +94,7 @@ import {
   Divide,
   Music,
   Disc3,
+  Users,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -592,6 +593,7 @@ export const categories: CategoryInfo[] = [
       { id: 'scientific-calculator', name: '科学计算器', description: '纯前端在线科学计算器：自写解析器（禁用 eval/Function），支持四则运算、括号、幂、百分号、阶乘、三角/反三角函数（角度/弧度切换）、ln/log10/log2、开方与 π/e 常数，附历史记录、键盘输入、示例预设与一键复制，零上传零持久化', path: '/misc/scientific-calculator', icon: Calculator, keywords: ['scientific calculator', 'online calculator', 'math calculator', 'trig calculator', 'log calculator', 'factorial calculator', '科学计算器', '在线计算器', '三角函数计算器', '对数计算器', '阶乘计算器', '関数電卓', 'オンライン電卓', '科学電卓', '三角関数計算'] },
       { id: 'click-speed-test', name: '点击速度测试（CPS）', description: '纯前端限时点击速度与 CPS 测试工具：支持 1/5/10/30/60 秒档位、大面积鼠标/触控点击区（防选中与双击缩放干扰）、实时点击数/剩余时间/CPS、结束成绩卡（总点击、平均/峰值 CPS、平均与最快间隔、评级区间）、节奏分布图与一键复制成绩，零上传零持久化', path: '/misc/click-speed-test', icon: MousePointerClick, keywords: ['click speed test', 'cps test', 'clicks per second', 'cps counter', 'click test', 'jitter click test', '点击速度测试', 'cps测试', '连点测试', '手速测试', '每秒点击次数', 'クリック速度テスト', '連打テスト', 'cpsテスト', 'クリック数測定'] },
       { id: 'mouse-test', name: '鼠标测试', description: '纯前端鼠标按键、滚轮与双击检测工具：实时高亮左键/中键/右键/侧键（后退/前进）示意图与按下松开计数、上下左右滚轮次数与累计增量、双击判定窗口与超快连击抖动（<80ms）提示、最近事件与掩码详情、一键复制报告与重置，测试区屏蔽右键菜单/中键滚屏/页面滚动，零上传零持久化', path: '/misc/mouse-test', icon: Mouse, keywords: ['mouse test', 'mouse tester', 'mouse button test', 'mouse wheel test', 'scroll wheel test', 'double click test', 'mouse debounce test', '鼠标测试', '鼠标按键测试', '滚轮测试', '鼠标双击测试', '侧键测试', '鼠标微动测试', 'マウステスト', 'マウスボタン確認', 'ホイールテスト', 'ダブルクリックテスト', 'チャタリング確認'] },
+      { id: 'team-generator', name: '随机分组生成器', description: '纯前端随机分组与分队工具：支持每行或逗号/分号/Tab 分隔名单、实时人数统计与可选去重、按组数或按每组人数两种均衡分配模式（组间人数差≤1，支持余数均分或并入前组）、数字/字母组名与自定义前缀、Web Crypto Fisher-Yates 洗牌、卡片展示与分行/紧凑一键复制、重新分组与重置，零上传零持久化', path: '/misc/team-generator', icon: Users, keywords: ['random team generator', 'team generator', 'group maker', 'random group generator', 'team divider', 'team picker', 'split into teams', 'random groups', '随机分组', '分队生成器', '随机分队', '分组工具', '名单分组', '随机组队', 'チーム分け', 'グループ分け', 'ランダムチーム', 'チームジェネレーター'] },
     ],
   },
 ]
