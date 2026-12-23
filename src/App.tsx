@@ -234,6 +234,7 @@ const PomodoroTimer = lazy(() => import('./pages/misc/PomodoroTimer'))
 const OnlineMetronome = lazy(() => import('./pages/misc/OnlineMetronome'))
 const SpinTheWheel = lazy(() => import('./pages/misc/SpinTheWheel'))
 const RandomNumberGenerator = lazy(() => import('./pages/misc/RandomNumberGenerator'))
+const CoinFlip = lazy(() => import('./pages/misc/CoinFlip'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -651,6 +652,7 @@ export default function App() {
         <Route path="/misc/online-metronome" element={<OnlineMetronome />} />
         <Route path="/misc/spin-the-wheel" element={<SpinTheWheel />} />
         <Route path="/misc/random-number-generator" element={<RandomNumberGenerator />} />
+        <Route path="/misc/coin-flip" element={<CoinFlip />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
