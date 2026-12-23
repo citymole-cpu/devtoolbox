@@ -809,8 +809,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "Solar and Lunar calendar converter with Chinese Zodiac and solar terms"
   },
   "keycode-tester": {
-    "name": "Keyboard KeyCode Tester",
-    "description": "Capture keyboard event.key, code, and keyCode with cheat sheet"
+    "name": "Keyboard Test & KeyCode Tester",
+    "description": "Local full-size ANSI 104-key keyboard tester & KeyCode inspector: live pressed/tested key highlights, coverage progress & simultaneous NKRO counter, event.key/code/keyCode/which/location and modifier status, safe unknown code handling, reset, and searchable KeyCode cheat sheet. Zero uploads or storage."
   },
   "chart-generator": {
     "name": "Lightweight Chart Builder",
@@ -2371,8 +2371,8 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
     "description": "新暦と旧暦の相互変換、干支、二十四節気、伝統時刻の算出"
   },
   "keycode-tester": {
-    "name": "キーボード KeyCode テスター",
-    "description": "キー押下時の event.key、code、keyCode のリアルタイム検知"
+    "name": "キーボードテスト & KeyCode テスター",
+    "description": "ブラウザ完結のフルサイズ ANSI 104 キー配列キーボードテスト＆KeyCode 検知ツール。押下/テスト済みハイライト、進捗率・最大同時押し数（NKRO）、event.key/code/keyCode/which/location・修飾キー状態、未知コード分類、リセット、検索可能な KeyCode 一覧表に対応。送信・保存なし。"
   },
   "chart-generator": {
     "name": "軽量グラフ作成ツール",
