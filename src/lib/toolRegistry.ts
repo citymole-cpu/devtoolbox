@@ -78,6 +78,7 @@ import {
   Ruler,
   Eye,
   Dices,
+  MousePointerClick,
   Minimize2,
   Wine,
   Footprints,
@@ -588,6 +589,7 @@ export const categories: CategoryInfo[] = [
       { id: 'random-number-generator', name: '随机数生成器', description: '纯前端随机数生成器：支持指定范围与个数（1–1000）批量生成随机整数或小数（0–10 位小数）、不重复抽样、升序/降序排序、最小/最大/平均/总和统计、快速预设与一键复制，基于 Web Crypto API 本地生成，零上传零持久化', path: '/misc/random-number-generator', icon: Shuffle, keywords: ['random number generator', 'random number picker', 'rng', 'random integer', 'random decimal', 'unique random numbers', 'random number', 'number generator', '随机数生成器', '随机数字', '随机整数', '随机小数', '不重复随机数', '批量随机数', '乱数生成', '乱数ジェネレーター', 'ランダム数字', '重複なし乱数'] },
       { id: 'coin-flip', name: '抛硬币', description: '纯前端 3D 动画抛硬币工具：支持单抛与连抛（10/100 次及自定义 1–1000 次）、正反面次数/占比条与最长连串统计、历史序列记录、一键复制结果与重置，基于 Web Crypto API 随机判定，零上传零持久化', path: '/misc/coin-flip', icon: Coins, keywords: ['coin flip', 'flip a coin', 'heads or tails', 'coin toss', 'virtual coin', 'online coin flip', 'random coin', '抛硬币', '扔硬币', '掷硬币', '正反面', '硬币正反面', '抛硬币模拟器', 'コイントス', 'コイン投げ', '表裏', 'ランダムコイン'] },
       { id: 'scientific-calculator', name: '科学计算器', description: '纯前端在线科学计算器：自写解析器（禁用 eval/Function），支持四则运算、括号、幂、百分号、阶乘、三角/反三角函数（角度/弧度切换）、ln/log10/log2、开方与 π/e 常数，附历史记录、键盘输入、示例预设与一键复制，零上传零持久化', path: '/misc/scientific-calculator', icon: Calculator, keywords: ['scientific calculator', 'online calculator', 'math calculator', 'trig calculator', 'log calculator', 'factorial calculator', '科学计算器', '在线计算器', '三角函数计算器', '对数计算器', '阶乘计算器', '関数電卓', 'オンライン電卓', '科学電卓', '三角関数計算'] },
+      { id: 'click-speed-test', name: '点击速度测试（CPS）', description: '纯前端限时点击速度与 CPS 测试工具：支持 1/5/10/30/60 秒档位、大面积鼠标/触控点击区（防选中与双击缩放干扰）、实时点击数/剩余时间/CPS、结束成绩卡（总点击、平均/峰值 CPS、平均与最快间隔、评级区间）、节奏分布图与一键复制成绩，零上传零持久化', path: '/misc/click-speed-test', icon: MousePointerClick, keywords: ['click speed test', 'cps test', 'clicks per second', 'cps counter', 'click test', 'jitter click test', '点击速度测试', 'cps测试', '连点测试', '手速测试', '每秒点击次数', 'クリック速度テスト', '連打テスト', 'cpsテスト', 'クリック数測定'] },
     ],
   },
 ]
