@@ -98,6 +98,7 @@ import {
   UserPlus,
   Bomb,
   Worm,
+  CircleDot,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -610,6 +611,7 @@ export const categories: CategoryInfo[] = [
       { id: 'snake-game', name: '贪吃蛇游戏', description: '纯前端经典贪吃蛇在线玩工具：20×20 高清 Canvas 棋盘，支持键盘方向键/WASD、触屏滑动与屏幕方向按钮，慢速/标准/快速/极速四档速度，防反向掉头与方向缓冲，实时得分、本页最佳、蛇身长度与已吃食物统计，支持开始/暂停/重开；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/snake-game', icon: Worm, keywords: ['snake game', 'play snake', 'play snake online', 'snake online', 'classic snake', 'retro snake', '贪吃蛇', '贪吃蛇游戏', '在线贪吃蛇', '网页贪吃蛇', '经典贪吃蛇', 'スネークゲーム', 'へびゲーム', '蛇ゲーム', 'オンラインスネーク', 'クラシックゲーム'] },
       { id: 'tic-tac-toe', name: '井字棋游戏', description: '纯前端经典井字棋（三连棋 / ○×ゲーム）在线玩工具：3×3 棋盘支持双人对弈与对阵电脑 AI（简单随机 / 中等防守 / 困难 Minimax 不败），可自由选择先手与执 X/O，实时比分统计（仅本页内存）、获胜连线高亮与重新开始；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/tic-tac-toe', icon: Hash, keywords: ['tic tac toe', 'tic tac toe online', 'play tic tac toe', 'tictactoe', 'noughts and crosses', 'tic tac toe ai', '井字棋', '井字棋游戏', '在线井字棋', '三连棋', '井字过三关', '○×ゲーム', 'マルバツゲーム', '三目並べ', 'オンライン三目並べ'] },
       { id: 'hangman-game', name: '猜词游戏（Hangman）', description: '纯前端经典猜词游戏（Hangman / 吊死鬼）在线玩工具：内置编程、动物、美食、科学、旅行 5 大分类与简单/中等/困难三档难度的 90 个中英日三语提示词库，SVG 矢量进度图绘制，支持屏幕字母键盘与物理键盘 A–Z 输入、提示显示/隐藏切换、换词与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/hangman-game', icon: CaseSensitive, keywords: ['hangman', 'hangman game', 'play hangman', 'hangman online', 'play hangman online', 'word guessing game', 'guess the word', '猜词游戏', '吊死鬼游戏', '单词猜谜', '猜单词游戏', '在线猜词', 'ハングマン', '単語当てゲーム', '言葉当てゲーム', '英単語ゲーム'] },
+      { id: 'gomoku', name: '五子棋游戏', description: '纯前端经典五子棋（Gomoku / 五目並べ）在线玩工具：15×15 木纹棋盘支持双人对弈与简单战术 AI（优先成五、拦截对方四/活三），自由规则（无禁手），支持悔棋、重新开始、获胜五子高亮、落子坐标提示与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/gomoku', icon: CircleDot, keywords: ['gomoku', 'play gomoku', 'gomoku online', 'five in a row', 'gomoku game', 'gobang', '五子棋', '在线五子棋', '五子棋游戏', '五子连珠', '五目並べ', 'オンライン五目並べ', '五目並べゲーム'] },
     ],
   },
 ]
