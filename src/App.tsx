@@ -254,6 +254,7 @@ const TicTacToe = lazy(() => import('./pages/misc/TicTacToe'))
 const HangmanGame = lazy(() => import('./pages/misc/HangmanGame'))
 const Gomoku = lazy(() => import('./pages/misc/Gomoku'))
 const Reversi = lazy(() => import('./pages/misc/Reversi'))
+const SlidingPuzzle = lazy(() => import('./pages/misc/SlidingPuzzle'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -691,6 +692,7 @@ export default function App() {
         <Route path="/misc/hangman-game" element={<HangmanGame />} />
         <Route path="/misc/gomoku" element={<Gomoku />} />
         <Route path="/misc/reversi" element={<Reversi />} />
+        <Route path="/misc/sliding-puzzle" element={<SlidingPuzzle />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
