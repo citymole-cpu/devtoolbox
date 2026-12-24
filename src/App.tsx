@@ -244,6 +244,7 @@ const SecretSantaGenerator = lazy(() => import('./pages/misc/SecretSantaGenerato
 const RandomNameGenerator = lazy(() => import('./pages/misc/RandomNameGenerator'))
 const WordSearchGenerator = lazy(() => import('./pages/misc/WordSearchGenerator'))
 const SudokuGenerator = lazy(() => import('./pages/misc/SudokuGenerator'))
+const CrosswordGenerator = lazy(() => import('./pages/misc/CrosswordGenerator'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -671,6 +672,7 @@ export default function App() {
         <Route path="/misc/random-name-generator" element={<RandomNameGenerator />} />
         <Route path="/misc/word-search-generator" element={<WordSearchGenerator />} />
         <Route path="/misc/sudoku-generator" element={<SudokuGenerator />} />
+        <Route path="/misc/crossword-generator" element={<CrosswordGenerator />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />

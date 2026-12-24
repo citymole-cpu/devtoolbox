@@ -3,7 +3,7 @@ import {
   FileJson2, Search, Quote, ArrowLeftRight, Binary, Link,
   Languages, Code2, Key, Hash, Shield, ShieldCheck, Lock,
   Fingerprint, FileCode, Paintbrush, Database, Type as TypeIcon,
-  Clock, Palette, Timer, KeyRound, QrCode, ScanSearch, Grid3x3,
+  Clock, Palette, Timer, KeyRound, QrCode, ScanSearch, Grid3x3, Puzzle,
   ArrowUpDown, BarChart3, FileText, Regex, Calculator, Coins,
   Radio, BookOpen, Network, HardDrive, Terminal, Table, Image,
   Sparkles, Monitor, CaseSensitive, Minimize, Globe, RadioTower,
@@ -600,6 +600,7 @@ export const categories: CategoryInfo[] = [
       { id: 'random-name-generator', name: '随机姓名生成器', description: '纯前端中英文随机姓名批量生成工具：内置常见姓氏与名字词库，支持中文/英文语言模式、性别倾向（不限/男/女，仅作名字池倾向）、1/5/10/20/50 数量选择与批内去重、逐行/逗号分隔预览、单条复制与一键复制全部、重新生成，零网络请求、零上传零持久化', path: '/misc/random-name-generator', icon: UserPlus, keywords: ['random name generator', 'fake name generator', 'name picker', 'chinese name generator', 'english name generator', 'name generator', '随机姓名生成器', '姓名生成器', '随机名字生成器', '中文姓名生成', '英文名生成', '起名工具', 'ランダム名前生成', '名前ジェネレーター', 'ランダムネーム', '中国語名前生成', '英語名生成'] },
       { id: 'word-search-generator', name: '单词搜索谜题生成器', description: '纯前端可打印单词搜索（Word Search）字母谜题生成工具：支持自定义词表解析校验（仅字母、去重、长度检查）、8×8 至 20×20 网格尺寸、简单/中等/困难三档方向集合（横/竖/斜及反向）、随机交叉排词与答案坐标表、显示/隐藏答案高亮、一键复制谜题/答案与纯净打印样式，零网络请求、零上传零持久化', path: '/misc/word-search-generator', icon: ScanSearch, keywords: ['word search generator', 'word search maker', 'word search puzzle', 'printable word search', 'find word puzzle', 'letter grid puzzle', '单词搜索生成器', '找单词游戏', '字母谜题生成', '单词谜题', '可打印单词搜索', 'ワードサーチ作成', 'ワードサーチ', '単語探しパズル', '単語探し', '英語パズル'] },
       { id: 'sudoku-generator', name: '数独生成器', description: '纯前端唯一解数独生成与在线作答工具：支持简单（36–44 给定数）、中等（30–35）、困难（24–29）三档难度，挖空时用求解计数严格验证唯一解，支持 9×9 在线填数与方向键移动、实时行/列/宫冲突高亮、检查/提示/显示答案（保留作答进度）、可选计时器、一键复制题目与答案以及纯净题目打印样式，零网络请求、零上传零持久化', path: '/misc/sudoku-generator', icon: Grid3x3, keywords: ['sudoku generator', 'sudoku puzzle', 'play sudoku online', 'printable sudoku', 'sudoku maker', 'sudoku solver', '数独生成器', '数独题目', '在线数独', '数独打印', '数独游戏', '唯一解数独', '数独ジェネレーター', '数独パズル', '無料数独', '数独印刷', 'ナンプレ'] },
+      { id: 'crossword-generator', name: '填字游戏生成器', description: '纯前端交叉填字游戏（Crossword）生成与在线作答工具：支持自定义“单词: 提示”词表（兼容 : | Tab ; , - 等分隔符、自动大写去重与非法字符校验）、三档布局规模与网格上限（10–20）、优先交叉连通排版并明确报告排不下的单词、标准横/竖线索编号、在线键盘填字与方向键移动、检查/提示/显示答案（保留进度）、一键复制题目与答案以及纯净打印样式，零网络请求、零上传零持久化', path: '/misc/crossword-generator', icon: Puzzle, keywords: ['crossword generator', 'crossword puzzle maker', 'create crossword', 'crossword maker', 'printable crossword', 'crossword puzzle generator', '填字游戏生成器', '填字游戏制作', '在线填字游戏', '英语填字游戏', '可打印填字游戏', 'クロスワード作成', 'クロスワードジェネレーター', 'クロスワードパズル', 'クロスワード印刷'] },
     ],
   },
 ]
