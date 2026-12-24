@@ -1396,6 +1396,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/snake-game/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/social-insurance-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

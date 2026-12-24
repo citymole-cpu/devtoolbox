@@ -97,6 +97,7 @@ import {
   Users,
   UserPlus,
   Bomb,
+  Worm,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -606,6 +607,7 @@ export const categories: CategoryInfo[] = [
       { id: 'minesweeper', name: '扫雷游戏', description: '纯前端经典扫雷在线玩工具：支持初级（9×9/10 雷）、中级（16×16/40 雷）、高级（16×30/99 雷）三档难度，首击绝对安全并自动展开空白区，支持左键翻开、右键插旗、数字格双击/点击快速排雷（Chord）、移动端长按插旗与翻开/插旗模式切换、实时计时与剩余雷数、胜负提示与重新开始，零网络请求、零上传零持久化', path: '/misc/minesweeper', icon: Bomb, keywords: ['minesweeper', 'minesweeper online', 'play minesweeper', 'classic minesweeper', 'mine sweeper', '扫雷', '扫雷游戏', '在线扫雷', '经典扫雷', '网页扫雷', 'マインスイーパー', 'マインスイーパー 無料', 'マインスイーパー オンライン', '地雷ゲーム'] },
       { id: 'memory-match-game', name: '记忆配对游戏', description: '纯前端翻牌记忆配对游戏：支持趣味表情、可爱动物、经典符号、清晰数字 4 种无图主题与简单（4×3/6 对）、中等（4×4/8 对）、困难（6×4/12 对）、专家（6×6/18 对）4 档难度，提供流畅 3D 翻牌动画、步数/配对进度/准确率/计时统计、星级评价与通关庆祝，零网络请求、零上传零持久化', path: '/misc/memory-match-game', icon: Layers, keywords: ['memory match game', 'memory card game', 'matching game', 'card matching game', 'concentration game', 'flip card game', '记忆配对游戏', '翻牌配对', '记忆力游戏', '翻牌游戏', '连连翻', '神経衰弱', 'メモリーゲーム', 'カードめくり', '記憶ゲーム'] },
       { id: '2048-game', name: '2048 游戏', description: '纯前端经典 2048 数字合并游戏：4×4 棋盘支持键盘方向键/WASD、触屏滑动与屏幕方向按钮，相同数字单次合并规则与流畅合并/出块动画，实时分数、本页最佳、步数与最大数字统计，达成 2048 提示并支持继续挑战更高分；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/2048-game', icon: LayoutGrid, keywords: ['2048 game', 'play 2048', '2048 online', '2048', 'number merge game', 'sliding tile puzzle', '2048游戏', '在线2048', '数字合并游戏', '网页2048', '经典2048', '2048ゲーム', 'オンライン2048', '数字マージゲーム', 'スライドパズル'] },
+      { id: 'snake-game', name: '贪吃蛇游戏', description: '纯前端经典贪吃蛇在线玩工具：20×20 高清 Canvas 棋盘，支持键盘方向键/WASD、触屏滑动与屏幕方向按钮，慢速/标准/快速/极速四档速度，防反向掉头与方向缓冲，实时得分、本页最佳、蛇身长度与已吃食物统计，支持开始/暂停/重开；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/snake-game', icon: Worm, keywords: ['snake game', 'play snake', 'play snake online', 'snake online', 'classic snake', 'retro snake', '贪吃蛇', '贪吃蛇游戏', '在线贪吃蛇', '网页贪吃蛇', '经典贪吃蛇', 'スネークゲーム', 'へびゲーム', '蛇ゲーム', 'オンラインスネーク', 'クラシックゲーム'] },
     ],
   },
 ]
