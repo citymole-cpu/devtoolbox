@@ -1106,6 +1106,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/match-three/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/maternity-leave-benefit-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

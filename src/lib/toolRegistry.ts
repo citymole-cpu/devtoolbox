@@ -104,6 +104,7 @@ import {
   Anchor,
   Spade,
   Target,
+  Gem,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -627,6 +628,7 @@ export const categories: CategoryInfo[] = [
       { id: 'chess', name: '国际象棋游戏', description: '纯前端经典国际象棋（Chess / チェス）在线玩工具：8×8 棋盘支持完整 FIDE 规则（王车易位、吃过路兵、兵升变、将军/将死/逼和/三次重复/50 回合和棋），提供双人对弈与两档 AI（1 层评分 / 2 层 Alpha-Beta 搜索），支持合法落点高亮、棋盘翻转、悔棋、SAN 走法记录、吃子与子力差统计、本页战绩统计与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/chess', icon: Crown, keywords: ['chess', 'play chess', 'chess online', 'online chess game', 'chess game', 'chess vs ai', 'chessboard', '国际象棋', '在线国际象棋', '国际象棋游戏', '下棋游戏', '国际象棋人机', 'チェス', 'オンラインチェス', 'チェスゲーム', 'チェス無料'] },
       { id: 'solitaire', name: '纸牌接龙游戏', description: '纯前端经典纸牌接龙（Klondike Solitaire / ソリティア）在线玩工具：52 张扑克牌支持翻 1 张/翻 3 张抽牌模式、回收重抽、7 列红黑交替递减叠放、4 基础堆同花 A–K 递增归位、自动翻开暗牌、双击快速上基础堆、全部明牌后自动收牌、提示、撤销、步数与计时、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/solitaire', icon: Spade, keywords: ['solitaire', 'play solitaire', 'solitaire online', 'klondike solitaire', 'klondike', 'card game', '纸牌接龙', '接龙游戏', '在线接龙', '单人纸牌', '经典纸牌接龙', '纸牌游戏', 'ソリティア', 'クロンダイク', 'トランプソリティア', '一人遊びトランプ'] },
       { id: 'bubble-shooter', name: '泡泡龙游戏', description: '纯前端经典泡泡龙（Bubble Shooter / バブルシューター）在线玩工具：六边形错位网格支持瞄准虚线与左右墙面反弹、同色连通 ≥3 消除、悬空泡泡整体掉落双倍加分、3 档难度关卡（4/5/6 色）、顶板下压倒计时、当前/下一颗交换、色盲符号开关、鼠标/触屏/键盘三模式操控、消除与掉落动画、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/bubble-shooter', icon: Target, keywords: ['bubble shooter', 'play bubble shooter', 'bubble shooter online', 'bubble pop game', 'bubble game online', 'shoot bubbles', '泡泡龙', '在线泡泡龙', '泡泡消除游戏', '打泡泡', '经典泡泡龙', '弹射泡泡', 'バブルシューター', '泡撃ちゲーム', 'バブルポップ', 'オンラインバブルゲーム'] },
+      { id: 'match-three', name: '三消游戏', description: '纯前端经典宝石三消（Match Three / マッチスリー）在线玩工具：8×8 棋盘支持 5/6/7 色三档难度与目标分数挑战，无初始三连且保证至少一步可走，支持点击/拖拽滑动/键盘三种交换操作、无效交换自动回退、三连及以上消除、连锁下落补位与倍数计分、无步可走自动重洗、智能提示、色盲数字辅助开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/match-three', icon: Gem, keywords: ['match 3 game', 'match three game', 'play match 3 online', 'match 3 puzzle', 'gem match game', 'match three online', '宝石三消', '三消游戏', '在线三消', '消除游戏', '消消乐玩法', '宝石消除', 'マッチ3', 'マッチスリー', 'マッチ3ゲーム', 'パズル消除', '宝石パズル'] },
     ],
   },
 ]
