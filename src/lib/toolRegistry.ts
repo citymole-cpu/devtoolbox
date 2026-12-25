@@ -106,6 +106,7 @@ import {
   Target,
   Gem,
   BrickWall,
+  Castle,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -631,6 +632,7 @@ export const categories: CategoryInfo[] = [
       { id: 'bubble-shooter', name: '泡泡龙游戏', description: '纯前端经典泡泡龙（Bubble Shooter / バブルシューター）在线玩工具：六边形错位网格支持瞄准虚线与左右墙面反弹、同色连通 ≥3 消除、悬空泡泡整体掉落双倍加分、3 档难度关卡（4/5/6 色）、顶板下压倒计时、当前/下一颗交换、色盲符号开关、鼠标/触屏/键盘三模式操控、消除与掉落动画、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/bubble-shooter', icon: Target, keywords: ['bubble shooter', 'play bubble shooter', 'bubble shooter online', 'bubble pop game', 'bubble game online', 'shoot bubbles', '泡泡龙', '在线泡泡龙', '泡泡消除游戏', '打泡泡', '经典泡泡龙', '弹射泡泡', 'バブルシューター', '泡撃ちゲーム', 'バブルポップ', 'オンラインバブルゲーム'] },
       { id: 'match-three', name: '三消游戏', description: '纯前端经典宝石三消（Match Three / マッチスリー）在线玩工具：8×8 棋盘支持 5/6/7 色三档难度与目标分数挑战，无初始三连且保证至少一步可走，支持点击/拖拽滑动/键盘三种交换操作、无效交换自动回退、三连及以上消除、连锁下落补位与倍数计分、无步可走自动重洗、智能提示、色盲数字辅助开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/match-three', icon: Gem, keywords: ['match 3 game', 'match three game', 'play match 3 online', 'match 3 puzzle', 'gem match game', 'match three online', '宝石三消', '三消游戏', '在线三消', '消除游戏', '消消乐玩法', '宝石消除', 'マッチ3', 'マッチスリー', 'マッチ3ゲーム', 'パズル消除', '宝石パズル'] },
       { id: 'brick-breaker', name: '打砖块游戏', description: '纯前端经典打砖块（Brick Breaker / ブロック崩し）在线玩工具：高清 Canvas 渲染 5 个渐进关卡与 1/2/3 HP 加固砖块，支持挡板角度反弹、连击加分、掉落道具（加宽挡板/减速小球/额外生命）、鼠标/触屏/键盘三模式操控、暂停/重开/选关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/brick-breaker', icon: BrickWall, keywords: ['brick breaker', 'brick breaker online', 'breakout game', 'play brick breaker', 'ball and paddle game', 'brick game online', '打砖块', '在线打砖块', '打砖块游戏', '弹球打砖块', '砖块消除', 'ブロック崩し', 'ブロック崩しゲーム', 'レンガ崩し', 'オンラインブロック崩し'] },
+      { id: 'tower-defense', name: '塔防游戏', description: '纯前端经典塔防游戏（Tower Defense / タワーディフェンス）在线玩工具：14×9 蜿蜒固定路径地图与 10 波递进敌人（步兵/疾行/重甲/首领），内置箭塔（单体高射速）、冰塔（范围减速）、炮塔（爆裂溅射）3 种可升级防御塔（最高 Lv.3）、索敌策略切换（最前/最肉/最近）、70% 出售返金、射程预览、1×/2× 倍速、暂停/重开与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/tower-defense', icon: Castle, keywords: ['tower defense', 'tower defense game', 'play tower defense online', 'td game', 'strategy defense game', '塔防游戏', '在线塔防', '塔防', '经典塔防', '网页塔防', 'タワーディフェンス', 'タワーディフェンスゲーム', '防衛ゲーム', 'オンラインタワーディフェンス'] },
     ],
   },
 ]

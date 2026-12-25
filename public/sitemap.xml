@@ -1561,6 +1561,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/tower-defense/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/travel-budget-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
