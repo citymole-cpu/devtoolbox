@@ -761,6 +761,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/connect-four/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/contrast-checker/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
