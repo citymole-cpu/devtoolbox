@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 412 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 413 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 412 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 413 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '412 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '413 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 412 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 413 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など412の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など413の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 412 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 413 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1235,6 +1235,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "tile-matching-game": {
     "name": "Tile Matching Game (Mahjong Connect)",
     "description": "Play classic Tile Matching (Mahjong Connect / Shisen-Sho) online in your browser: eliminate pairs connectable within 2 turns (straight, L-shape, or Z/U-shape) including outer-border paths, with 4 no-image CSS/Unicode themes (Fruits, Animals, Mahjong, Symbols), 4 difficulties (6×4 to 12×8), SVG path highlights, hints, manual shuffle, automatic deadlock reshuffling, combo scoring, timer, star ratings, and keyboard shortcuts (H/S/R). Zero network requests, uploads, or localStorage persistence."
+  },
+  "block-fall-game": {
+    "name": "Block Fall Game",
+    "description": "Play classic falling blocks (Block Fall) online in your browser: 10×20 high-DPI Canvas board with all 7 block shapes, rotation with wall kicks, ghost landing preview, 7-bag randomizer, hold slot, next-3 preview, single/double/triple/quad line clears with combo bonus, levels 1–15, plus keyboard and touch controls. Zero network requests, uploads, or localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -2885,6 +2889,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "tile-matching-game": {
     "name": "二角取り・四川省（タイルマッチ）",
     "description": "ブラウザ完結で遊べるクラシックな連連看・二角取り（四川省 / タイルマッチ）ゲーム。2 回以内の屈折（直線・L 字・コの字/Z 字）と外周ルートでのペア消去に対応し、フルーツ・動物・麻雀文字・シンボルの 4 テーマ、6×4〜12×8 の 4 難易度、SVG 経路ハイライト、ヒント、シャッフル、手詰まり自動並び替え、コンボ加点、タイマー、星評価、ショートカット（H/S/R）を搭載。通信・送信・localStorage 保存なし。"
+  },
+  "block-fall-game": {
+    "name": "ブロック落としゲーム（Block Fall）",
+    "description": "ブラウザ完結で遊べるクラシックな落下ブロックパズル（Block Fall）。10×20 の高精細 Canvas 盤面で 7 種類のブロック移動・回転（簡易キック補正付き）、ゴースト落下予測、7-bag 抽選、ホールド、ネクスト 3 個表示、1〜4 ライン消去＆コンボ加点、レベル 1〜15 の速度上昇、キーボード＆タッチ操作に対応。通信・送信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",

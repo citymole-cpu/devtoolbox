@@ -100,6 +100,7 @@ import {
   Worm,
   CircleDot,
   Crown,
+  Blocks,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -618,6 +619,7 @@ export const categories: CategoryInfo[] = [
       { id: 'connect-four', name: '四子棋游戏', description: '纯前端经典四子棋（Connect Four / 四目並べ）在线玩工具：7×6 棋盘支持重力落子动画与列悬停预览，提供双人对弈与战术 AI 模式（优先自己成四、其次堵对方三连并避免送胜），支持键盘 1–7 落子、悔棋、重新开始、获胜四子高亮、最近落子记录与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/connect-four', icon: LayoutGrid, keywords: ['connect four', 'play connect four', 'connect 4', 'connect 4 online', 'four in a row', '4 in a row', 'connect four game', 'connect four ai', '四子棋', '在线四子棋', '四子棋游戏', '四子连珠', '四目並べ', 'コネクトフォー', 'オンライン四目並べ', '4目並べ'] },
       { id: 'checkers', name: '国际跳棋游戏', description: '纯前端经典美式国际跳棋（Checkers / Draughts / チェッカー）在线玩工具：8×8 棋盘支持斜向走子、强制吃子、连跳与升王规则，提供双人对弈与 Alpha-Beta 搜索 AI 模式，支持可走棋子与吃子落点高亮提示、悔棋、重新开始、王棋与子数实时统计、最近走子记录与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/checkers', icon: Crown, keywords: ['checkers', 'play checkers', 'checkers online', 'checkers game', 'draughts', 'draughts online', 'american checkers', 'checkers ai', '国际跳棋', '在线国际跳棋', '跳棋游戏', '西洋跳棋', '国际跳棋在线玩', 'チェッカー', 'ドレーツ', 'オンラインチェッカー', 'チェッカーゲーム'] },
       { id: 'tile-matching-game', name: '连连看游戏', description: '纯前端经典连连看（Tile Matching / Mahjong Connect / 四川省）在线玩工具：支持两折以内（直线/L 形/Z 与 U 形）连线消除与外圈通道绕行判定，提供鲜果物语、可爱动物、国风麻将、经典符号 4 套纯 CSS/Unicode 主题（无外链图片）与简单（6×4）/中等（8×6）/困难（10×6）/专家（12×8）4 档难度，支持 SVG 路径高亮、提示、洗牌、无路可走自动重排、连击计分、计时步数、星级评价与快捷键操作（H/S/R）；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/tile-matching-game', icon: Route, keywords: ['tile matching game', 'mahjong connect', 'tile connect', 'matching tiles game', 'shisen-sho', 'onet connect', 'lianliankan', '连连看', '连连看在线玩', '在线连连看', '图案消除', '四川连连看', '经典连连看', 'タイルマッチ', '麻雀ソリティア', '二角取り', '四川省', '絵合わせパズル'] },
+      { id: 'block-fall-game', name: '方块下落消除', description: '纯前端经典方块下落消除（Block Fall）在线玩工具：10×20 高清 Canvas 棋盘支持七种方块下落、旋转与踢墙偏移、幽灵落点预览、7-bag 随机发牌、暂存（Hold）与接下来 3 块预览、单/双/三/四行消除与连消计分、1–15 级加速以及键盘与触屏双控制；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/block-fall-game', icon: Blocks, keywords: ['block fall game', 'falling blocks game', 'block puzzle falling', 'falling block puzzle', 'block fall online', 'block stack game', '方块消除', '方块下落游戏', '在线方块游戏', '方块消除游戏', '俄罗斯方块玩法', '经典方块游戏', '落下ブロック', 'ブロック落としゲーム', '落ち物パズル', 'ブロック消し'] },
     ],
   },
 ]
