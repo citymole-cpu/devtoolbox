@@ -10,18 +10,18 @@ const SITE_URL = 'https://zapbits.xyz/tools'
 const SITE_NAME = 'DevToolBox'
 
 const HOME_TITLE: Record<string, string> = {
-  'zh-CN': 'DevToolBox - 免费在线开发者工具箱 | 410个工具',
-  'en-US': 'DevToolBox - Free Online Developer Toolbox | 410 Tools',
-  'ja-JP': 'DevToolBox - 無料オンライン開発者ツールボックス | 410ツール',
+  'zh-CN': 'DevToolBox - 免费在线开发者工具箱 | 411个工具',
+  'en-US': 'DevToolBox - Free Online Developer Toolbox | 411 Tools',
+  'ja-JP': 'DevToolBox - 無料オンライン開発者ツールボックス | 411ツール',
 }
 
 const HOME_DESC: Record<string, string> = {
   'zh-CN':
-    'DevToolBox - 免费在线开发者工具箱：JSON格式化、编解码、加密哈希、格式转换、文本处理、图片处理等410个实用工具，全部在浏览器本地运行，无需上传，安全免费。',
+    'DevToolBox - 免费在线开发者工具箱：JSON格式化、编解码、加密哈希、格式转换、文本处理、图片处理等411个实用工具，全部在浏览器本地运行，无需上传，安全免费。',
   'en-US':
-    'DevToolBox - free online developer toolbox: 410 handy tools for JSON formatting, encoding, encryption & hashing, format conversion, text and image processing. Everything runs locally in your browser, no uploads.',
+    'DevToolBox - free online developer toolbox: 411 handy tools for JSON formatting, encoding, encryption & hashing, format conversion, text and image processing. Everything runs locally in your browser, no uploads.',
   'ja-JP':
-    'DevToolBox - 無料オンライン開発者ツールボックス：JSON 整形、エンコード、暗号化・ハッシュ、フォーマット変換、テキスト・画像処理など 410 の便利なツール。すべてブラウザでローカルに動作します。',
+    'DevToolBox - 無料オンライン開発者ツールボックス：JSON 整形、エンコード、暗号化・ハッシュ、フォーマット変換、テキスト・画像処理など 411 の便利なツール。すべてブラウザでローカルに動作します。',
 }
 
 const HOME_KEYWORDS: Record<string, string> = {

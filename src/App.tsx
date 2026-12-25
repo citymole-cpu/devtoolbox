@@ -256,6 +256,7 @@ const Gomoku = lazy(() => import('./pages/misc/Gomoku'))
 const Reversi = lazy(() => import('./pages/misc/Reversi'))
 const SlidingPuzzle = lazy(() => import('./pages/misc/SlidingPuzzle'))
 const ConnectFour = lazy(() => import('./pages/misc/ConnectFour'))
+const Checkers = lazy(() => import('./pages/misc/Checkers'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -695,6 +696,7 @@ export default function App() {
         <Route path="/misc/reversi" element={<Reversi />} />
         <Route path="/misc/sliding-puzzle" element={<SlidingPuzzle />} />
         <Route path="/misc/connect-four" element={<ConnectFour />} />
+        <Route path="/misc/checkers" element={<Checkers />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />

@@ -99,6 +99,7 @@ import {
   Bomb,
   Worm,
   CircleDot,
+  Crown,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -615,6 +616,7 @@ export const categories: CategoryInfo[] = [
       { id: 'reversi', name: '黑白棋游戏', description: '纯前端经典黑白棋（Reversi / Othello / オセロ）在线玩工具：8×8 棋盘支持双人对弈与策略 AI（综合翻子数与角/边权重评分），支持八方向翻子判定、可落子提示与翻子预览、无合法着法自动跳过回合、悔棋、重新开始、双方实时计数与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/reversi', icon: Contrast, keywords: ['reversi', 'play reversi', 'reversi online', 'reversi game', 'othello', 'othello game', 'play othello', 'othello online', '黑白棋', '在线黑白棋', '黑白棋游戏', '翻转棋', '奥赛罗棋', 'リバーシ', 'オセロ', 'オンラインリバーシ', 'オンラインオセロ', 'オセロゲーム'] },
       { id: 'sliding-puzzle', name: '数字华容道', description: '纯前端数字华容道（Sliding Puzzle / 15 Puzzle）滑块拼图游戏：支持 3×3（8 数）/4×4（15 数）/5×5（24 数）三档难度，随机合法移动打乱保证 100% 可解，支持点击相邻滑块、键盘方向键 / WASD 与触屏滑动操作，实时步数、用时、已归位进度、曼哈顿距离与归位高亮提示，以及本页最佳成绩记录；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/sliding-puzzle', icon: Grid3x3, keywords: ['sliding puzzle', '15 puzzle', 'play 15 puzzle online', '15 puzzle online', 'number sliding puzzle', 'sliding tile puzzle', '8 puzzle', '24 puzzle', 'n puzzle', '数字华容道', '华容道游戏', '滑块拼图', '数字拼图', '15拼图', '在线数字华容道', 'スライドパズル', '15パズル', '8パズル', '数字パズル', 'スライディングパズル'] },
       { id: 'connect-four', name: '四子棋游戏', description: '纯前端经典四子棋（Connect Four / 四目並べ）在线玩工具：7×6 棋盘支持重力落子动画与列悬停预览，提供双人对弈与战术 AI 模式（优先自己成四、其次堵对方三连并避免送胜），支持键盘 1–7 落子、悔棋、重新开始、获胜四子高亮、最近落子记录与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/connect-four', icon: LayoutGrid, keywords: ['connect four', 'play connect four', 'connect 4', 'connect 4 online', 'four in a row', '4 in a row', 'connect four game', 'connect four ai', '四子棋', '在线四子棋', '四子棋游戏', '四子连珠', '四目並べ', 'コネクトフォー', 'オンライン四目並べ', '4目並べ'] },
+      { id: 'checkers', name: '国际跳棋游戏', description: '纯前端经典美式国际跳棋（Checkers / Draughts / チェッカー）在线玩工具：8×8 棋盘支持斜向走子、强制吃子、连跳与升王规则，提供双人对弈与 Alpha-Beta 搜索 AI 模式，支持可走棋子与吃子落点高亮提示、悔棋、重新开始、王棋与子数实时统计、最近走子记录与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/checkers', icon: Crown, keywords: ['checkers', 'play checkers', 'checkers online', 'checkers game', 'draughts', 'draughts online', 'american checkers', 'checkers ai', '国际跳棋', '在线国际跳棋', '跳棋游戏', '西洋跳棋', '国际跳棋在线玩', 'チェッカー', 'ドレーツ', 'オンラインチェッカー', 'チェッカーゲーム'] },
     ],
   },
 ]
