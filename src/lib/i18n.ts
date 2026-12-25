@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 418 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 419 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 418 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 419 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '418 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '419 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 418 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 419 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など418の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など419の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 418 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 419 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1259,6 +1259,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "match-three": {
     "name": "Match Three Game",
     "description": "Play classic gem Match Three puzzle online in your browser: 8×8 board with 3 modes (5/6/7 colors), guaranteed match-free playable starts, click/swipe/keyboard swapping, automatic revert on non-matching swaps, 3+ match clearing, cascading gravity refills with combo multipliers, deadlock auto-reshuffle, smart hint, colorblind number toggle, and in-session stats in English, Chinese, and Japanese. Zero network requests, uploads, or localStorage persistence."
+  },
+  "brick-breaker": {
+    "name": "Brick Breaker",
+    "description": "Play classic Brick Breaker (Breakout-style) online in your browser: crisp Canvas physics with 5 handcrafted levels, 1/2/3-HP reinforced bricks, angle-based paddle deflection, combo bonuses, falling power-ups (Wide Paddle, Slow Ball, Extra Life), mouse/touch/keyboard controls, pause/restart/level select, and in-session stats in English, Chinese, and Japanese. Zero network requests, uploads, or localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -2933,6 +2937,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "match-three": {
     "name": "マッチスリーゲーム",
     "description": "ブラウザ完結で遊べる定番の宝石マッチ 3 パズル。8×8 盤面で 5/6/7 色の 3 モードに対応し、初期揃いなし・必ず 1 手以上ある盤面から開始。クリック/スワイプ/キーボード入替、無効操作の自動復元、3 つ以上の消去、連鎖落下と倍率スコア、手詰まり時の自動シャッフル、ヒント、色覚補助の数字表示、ページ内戦績（日英中 3 言語）に対応。通信・送信・localStorage 保存なし。"
+  },
+  "brick-breaker": {
+    "name": "ブロック崩し",
+    "description": "ブラウザ完結で遊べる定番のブロック崩し（Brick Breaker）。全 5 ステージと 1/2/3 HP 強化ブロック、パドル位置による反射角制御、コンボ加算、落下アイテム（パドル拡大・ボール減速・ライフ増加）、マウス/タッチ/キーボード操作、一時停止・やり直し・ステージ選択、ページ内戦績（日英中 3 言語）に対応。通信・送信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",
