@@ -261,6 +261,7 @@ const TileMatchingGame = lazy(() => import('./pages/misc/TileMatchingGame'))
 const BlockFallGame = lazy(() => import('./pages/misc/BlockFallGame'))
 const BattleshipGame = lazy(() => import('./pages/misc/BattleshipGame'))
 const Chess = lazy(() => import('./pages/misc/Chess'))
+const Solitaire = lazy(() => import('./pages/misc/Solitaire'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -705,6 +706,7 @@ export default function App() {
         <Route path="/misc/block-fall-game" element={<BlockFallGame />} />
         <Route path="/misc/battleship-game" element={<BattleshipGame />} />
         <Route path="/misc/chess" element={<Chess />} />
+        <Route path="/misc/solitaire" element={<Solitaire />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />

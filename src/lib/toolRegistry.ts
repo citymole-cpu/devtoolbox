@@ -102,6 +102,7 @@ import {
   Crown,
   Blocks,
   Anchor,
+  Spade,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -623,6 +624,7 @@ export const categories: CategoryInfo[] = [
       { id: 'block-fall-game', name: '方块下落消除', description: '纯前端经典方块下落消除（Block Fall）在线玩工具：10×20 高清 Canvas 棋盘支持七种方块下落、旋转与踢墙偏移、幽灵落点预览、7-bag 随机发牌、暂存（Hold）与接下来 3 块预览、单/双/三/四行消除与连消计分、1–15 级加速以及键盘与触屏双控制；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/block-fall-game', icon: Blocks, keywords: ['block fall game', 'falling blocks game', 'block puzzle falling', 'falling block puzzle', 'block fall online', 'block stack game', '方块消除', '方块下落游戏', '在线方块游戏', '方块消除游戏', '俄罗斯方块玩法', '经典方块游戏', '落下ブロック', 'ブロック落としゲーム', '落ち物パズル', 'ブロック消し'] },
       { id: 'battleship-game', name: '海战棋游戏', description: '纯前端经典海战棋（Battleship / Sea Battle / 戦艦ゲーム）在线玩工具：10×10 双棋盘支持 5 艘经典舰队手动排阵与随机布舰（按 R 旋转）、悬停合法性预览、轮流开炮命中与击沉全舰标红、简单随机与标准命中追击 AI、近期炮击日志与命中率统计、完整中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/battleship-game', icon: Anchor, keywords: ['battleship game', 'play battleship', 'battleship online', 'sea battle game', 'naval battle game', 'battleship vs ai', '海战棋', '在线海战棋', '战舰游戏', '打军舰', '海战棋游戏', '戦艦ゲーム', '海戦ゲーム', 'バトルシップ', 'オンライン海戦ゲーム'] },
       { id: 'chess', name: '国际象棋游戏', description: '纯前端经典国际象棋（Chess / チェス）在线玩工具：8×8 棋盘支持完整 FIDE 规则（王车易位、吃过路兵、兵升变、将军/将死/逼和/三次重复/50 回合和棋），提供双人对弈与两档 AI（1 层评分 / 2 层 Alpha-Beta 搜索），支持合法落点高亮、棋盘翻转、悔棋、SAN 走法记录、吃子与子力差统计、本页战绩统计与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/chess', icon: Crown, keywords: ['chess', 'play chess', 'chess online', 'online chess game', 'chess game', 'chess vs ai', 'chessboard', '国际象棋', '在线国际象棋', '国际象棋游戏', '下棋游戏', '国际象棋人机', 'チェス', 'オンラインチェス', 'チェスゲーム', 'チェス無料'] },
+      { id: 'solitaire', name: '纸牌接龙游戏', description: '纯前端经典纸牌接龙（Klondike Solitaire / ソリティア）在线玩工具：52 张扑克牌支持翻 1 张/翻 3 张抽牌模式、回收重抽、7 列红黑交替递减叠放、4 基础堆同花 A–K 递增归位、自动翻开暗牌、双击快速上基础堆、全部明牌后自动收牌、提示、撤销、步数与计时、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/solitaire', icon: Spade, keywords: ['solitaire', 'play solitaire', 'solitaire online', 'klondike solitaire', 'klondike', 'card game', '纸牌接龙', '接龙游戏', '在线接龙', '单人纸牌', '经典纸牌接龙', '纸牌游戏', 'ソリティア', 'クロンダイク', 'トランプソリティア', '一人遊びトランプ'] },
     ],
   },
 ]
