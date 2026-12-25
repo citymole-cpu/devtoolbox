@@ -586,6 +586,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/battleship-game/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/bilirubin-converter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -101,6 +101,7 @@ import {
   CircleDot,
   Crown,
   Blocks,
+  Anchor,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -620,6 +621,7 @@ export const categories: CategoryInfo[] = [
       { id: 'checkers', name: '国际跳棋游戏', description: '纯前端经典美式国际跳棋（Checkers / Draughts / チェッカー）在线玩工具：8×8 棋盘支持斜向走子、强制吃子、连跳与升王规则，提供双人对弈与 Alpha-Beta 搜索 AI 模式，支持可走棋子与吃子落点高亮提示、悔棋、重新开始、王棋与子数实时统计、最近走子记录与本页战绩统计；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/checkers', icon: Crown, keywords: ['checkers', 'play checkers', 'checkers online', 'checkers game', 'draughts', 'draughts online', 'american checkers', 'checkers ai', '国际跳棋', '在线国际跳棋', '跳棋游戏', '西洋跳棋', '国际跳棋在线玩', 'チェッカー', 'ドレーツ', 'オンラインチェッカー', 'チェッカーゲーム'] },
       { id: 'tile-matching-game', name: '连连看游戏', description: '纯前端经典连连看（Tile Matching / Mahjong Connect / 四川省）在线玩工具：支持两折以内（直线/L 形/Z 与 U 形）连线消除与外圈通道绕行判定，提供鲜果物语、可爱动物、国风麻将、经典符号 4 套纯 CSS/Unicode 主题（无外链图片）与简单（6×4）/中等（8×6）/困难（10×6）/专家（12×8）4 档难度，支持 SVG 路径高亮、提示、洗牌、无路可走自动重排、连击计分、计时步数、星级评价与快捷键操作（H/S/R）；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/tile-matching-game', icon: Route, keywords: ['tile matching game', 'mahjong connect', 'tile connect', 'matching tiles game', 'shisen-sho', 'onet connect', 'lianliankan', '连连看', '连连看在线玩', '在线连连看', '图案消除', '四川连连看', '经典连连看', 'タイルマッチ', '麻雀ソリティア', '二角取り', '四川省', '絵合わせパズル'] },
       { id: 'block-fall-game', name: '方块下落消除', description: '纯前端经典方块下落消除（Block Fall）在线玩工具：10×20 高清 Canvas 棋盘支持七种方块下落、旋转与踢墙偏移、幽灵落点预览、7-bag 随机发牌、暂存（Hold）与接下来 3 块预览、单/双/三/四行消除与连消计分、1–15 级加速以及键盘与触屏双控制；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/block-fall-game', icon: Blocks, keywords: ['block fall game', 'falling blocks game', 'block puzzle falling', 'falling block puzzle', 'block fall online', 'block stack game', '方块消除', '方块下落游戏', '在线方块游戏', '方块消除游戏', '俄罗斯方块玩法', '经典方块游戏', '落下ブロック', 'ブロック落としゲーム', '落ち物パズル', 'ブロック消し'] },
+      { id: 'battleship-game', name: '海战棋游戏', description: '纯前端经典海战棋（Battleship / Sea Battle / 戦艦ゲーム）在线玩工具：10×10 双棋盘支持 5 艘经典舰队手动排阵与随机布舰（按 R 旋转）、悬停合法性预览、轮流开炮命中与击沉全舰标红、简单随机与标准命中追击 AI、近期炮击日志与命中率统计、完整中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/battleship-game', icon: Anchor, keywords: ['battleship game', 'play battleship', 'battleship online', 'sea battle game', 'naval battle game', 'battleship vs ai', '海战棋', '在线海战棋', '战舰游戏', '打军舰', '海战棋游戏', '戦艦ゲーム', '海戦ゲーム', 'バトルシップ', 'オンライン海戦ゲーム'] },
     ],
   },
 ]
