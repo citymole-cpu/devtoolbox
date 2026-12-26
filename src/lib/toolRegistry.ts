@@ -111,6 +111,7 @@ import {
   Hammer,
   Slice,
   Disc,
+  Orbit,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -647,6 +648,7 @@ export const categories: CategoryInfo[] = [
       { id: 'bowling-game', name: '保龄球游戏', description: '纯前端经典十瓶保龄球（Bowling Game / ボウリング）在线玩工具：高清 Canvas 渲染枫木球道、油带反光、瞄准箭头、双侧球沟与 10 只立体红环球瓶，基于子步进固定步长物理引擎实现旋转弧线（Hook）、沟球判定、球瓶碰撞与连锁倒瓶、分瓶（Split）识别与完整 10 局标准计分（含全中/补中与第 10 局奖励球），支持鼠标/触屏瞄准与拉球蓄力、键盘微调、轨迹预测虚线、合成 Web Audio 音效开关、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/bowling-game', icon: Disc3, keywords: ['bowling game', 'bowling game online', 'play bowling', 'play bowling online', 'ten pin bowling', 'online bowling', 'bowling', '保龄球游戏', '在线保龄球', '保龄球', '十瓶保龄球', '网页保龄球', 'ボウリング', 'ボウリングゲーム', 'オンラインボウリング', 'テンピンボウリング'] },
       { id: 'darts-game', name: '飞镖游戏', description: '纯前端经典 501 飞镖游戏（Darts Game / ダーツゲーム）在线玩工具：高清 Canvas 渲染标准 20 分区剑麻飞镖靶、红心（50 分）/绿心（25 分）、双倍环与三倍环（T20=60），支持单人 501 与人机对战、自由收尾与双倍收尾规则、轻松/标准/大师三档难度、瞄准呼吸晃动开关与力度蓄力散布控制、爆分（Bust）判定与 170 以内推荐收尾路线、回合明细与本页内存战绩、合成 Web Audio 音效开关及中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/darts-game', icon: Target, keywords: ['darts game', 'darts game online', 'play darts', 'play darts online', '501 darts', 'online darts', 'dartboard game', '飞镖游戏', '在线飞镖', '飞镖', '501飞镖', '网页飞镖', 'ダーツ', 'ダーツゲーム', 'オンラインダーツ', '501ダーツ'] },
       { id: 'air-hockey', name: '空气曲棍球游戏', description: '纯前端经典空气曲棍球（Air Hockey / エアホッケー）在线玩工具：高清 Canvas 渲染冰感气垫球桌、中线与禁区圆弧、双侧球门与立柱，基于子步进固定步长物理引擎实现低摩擦滑行、圆角墙面与球门立柱反弹、球拍圆形碰撞与挥拍冲量传递、进球判定与开球重置、先到目标分（5/7/11 分制）胜负判定，支持轻松/标准/大师三档人机 AI、鼠标/触屏拖动与键盘（方向键/WASD）操控、暂停/重开、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/air-hockey', icon: Disc, keywords: ['air hockey game', 'play air hockey online', 'air hockey', 'play air hockey', 'air hockey online', 'table hockey game', '空气曲棍球游戏', '桌上冰球游戏', '在线空气曲棍球', '空气曲棍球', '桌上冰球', 'エアホッケー', 'エアホッケーゲーム', 'オンラインエアホッケー', 'テーブルホッケー'] },
+      { id: 'table-tennis', name: '乒乓球游戏', description: '纯前端经典乒乓球（Table Tennis / Ping Pong / 卓球）在线玩工具：高清 3D 透视 Canvas 渲染标准比例球台、半透明球网与立柱、球的高度阴影与旋转尾迹、红黑双拍与击球火花，基于固定步长物理引擎实现抛物线轨迹、平击/上旋/下旋（Magnus 弧线）与侧旋控制、发球双跳与擦网重发（LET）判定、二跳与出界规则、标准 11 分制（可选 7/21 分）与 10 平后领先 2 分胜负判定、三档人机 AI、鼠标/触屏与键盘操控、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/table-tennis', icon: Orbit, keywords: ['table tennis game', 'table tennis game online', 'ping pong game', 'ping pong game online', 'play table tennis', 'play ping pong', 'table tennis', 'ping pong', '乒乓球游戏', '在线乒乓球', '乒乓球', '网页乒乓球', '桌面乒乓球', '卓球ゲーム', 'ピンポンゲーム', 'オンライン卓球', '卓球'] },
     ],
   },
 ]
