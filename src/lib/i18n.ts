@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 426 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 427 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 426 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 427 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '426 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '427 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 426 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 427 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など426の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など427の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 426 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 427 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1291,6 +1291,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "pinball": {
     "name": "Pinball Game",
     "description": "Play classic arcade pinball online in your browser with substepped fixed-timestep 2D physics: gravity, dual flipper hit impulse, elastic pop bumpers, slingshots, side drop targets, top A/B/C rollover lanes, one-way shooter gate, ball-save shield, and multiplier combos (up to 5x). Features high-DPI neon canvas rendering, keyboard (Arrow keys, Z/slash, A/D, Space plunger charge) and touch controls, optional synthesized Web Audio sound effects, session-only best score, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
+  },
+  "mini-golf": {
+    "name": "Mini Golf Game",
+    "description": "Play classic mini golf online in your browser across 9 handcrafted holes with full par scorecard tracking. Features high-DPI canvas rendering with striped fairways, chamfered timber rails, sand bunkers, water hazards (+1 penalty & safe reset), angled bank walls, bounce bumpers, moving gates, and waving flags. Fixed-timestep physics handle speed-threshold cup capture vs lip-out flyovers, with slingshot mouse/touch drag aiming, bounce trajectory preview, keyboard fine-tuning, optional synthesized Web Audio sound effects, session-only best score, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -2997,6 +3001,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "pinball": {
     "name": "ピンボールゲーム",
     "description": "ブラウザ完結で遊べる定番アーケードピンボール（Pinball）。サブステップ固定物理エンジンで重力・左右フリッパー打撃・ポップバンパー・スリングショット・ドロップターゲット・上部 A/B/C ロールオーバー・逆流防止ゲート・ボールセーブ・倍率コンボ（最大 5×）を再現。高精細ネオン Canvas 描画、キーボード（矢印／Z・スラッシュ／A・D／Space 発射）とタッチ操作、合成効果音切替、ページ内ベストスコア、日英中 3 言語 UI に対応。通信・送信・localStorage 保存なし。"
+  },
+  "mini-golf": {
+    "name": "ミニゴルフゲーム",
+    "description": "ブラウザ完結で遊べる 9 ホール本格ミニゴルフ（Mini Golf）。ストライプ芝・木製フレーム・バンカー減速・池ポチャペナルティ（+1 打・安全地点復帰）・斜めバンク壁・円形バンパー・動くゲート・はためくフラッグを高精細 Canvas で描画。速度しきい値によるカップイン／リップアウト判定、マウス／タッチ引き打ち照準＆バウンス軌道プレビュー、キーボード微調整、合成効果音切替、ページ内ベストスコア、日英中 3 言語 UI に対応。通信・送信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",
