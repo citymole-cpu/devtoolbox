@@ -110,6 +110,7 @@ import {
   Rocket,
   Hammer,
   Slice,
+  Disc,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -645,6 +646,7 @@ export const categories: CategoryInfo[] = [
       { id: 'mini-golf', name: '迷你高尔夫游戏', description: '纯前端经典迷你高尔夫（Mini Golf / ミニゴルフ）在线玩工具：内置 9 个特色球洞与完整 Par 计分卡，高清 Canvas 渲染果岭条纹草皮、倒角木框、沙坑减速区、水池罚杆区、反弹斜墙、圆形弹柱、移动闸门与飘动旗杆，基于固定步长物理引擎实现速度阈值进洞/掠洞弹开判定，支持鼠标/触屏拉杆蓄力瞄准与轨迹反弹预览、键盘微调、合成 Web Audio 音效开关、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/mini-golf', icon: Flag, keywords: ['mini golf', 'mini golf game online', 'play mini golf', 'play mini golf online', 'online golf game', 'putting game', 'minigolf', '迷你高尔夫', '在线高尔夫', '高尔夫小游戏', '迷你高尔夫游戏', '网页高尔夫', 'ミニゴルフ', 'パターゴルフ', 'ミニゴルフゲーム', 'オンラインゴルフ'] },
       { id: 'bowling-game', name: '保龄球游戏', description: '纯前端经典十瓶保龄球（Bowling Game / ボウリング）在线玩工具：高清 Canvas 渲染枫木球道、油带反光、瞄准箭头、双侧球沟与 10 只立体红环球瓶，基于子步进固定步长物理引擎实现旋转弧线（Hook）、沟球判定、球瓶碰撞与连锁倒瓶、分瓶（Split）识别与完整 10 局标准计分（含全中/补中与第 10 局奖励球），支持鼠标/触屏瞄准与拉球蓄力、键盘微调、轨迹预测虚线、合成 Web Audio 音效开关、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/bowling-game', icon: Disc3, keywords: ['bowling game', 'bowling game online', 'play bowling', 'play bowling online', 'ten pin bowling', 'online bowling', 'bowling', '保龄球游戏', '在线保龄球', '保龄球', '十瓶保龄球', '网页保龄球', 'ボウリング', 'ボウリングゲーム', 'オンラインボウリング', 'テンピンボウリング'] },
       { id: 'darts-game', name: '飞镖游戏', description: '纯前端经典 501 飞镖游戏（Darts Game / ダーツゲーム）在线玩工具：高清 Canvas 渲染标准 20 分区剑麻飞镖靶、红心（50 分）/绿心（25 分）、双倍环与三倍环（T20=60），支持单人 501 与人机对战、自由收尾与双倍收尾规则、轻松/标准/大师三档难度、瞄准呼吸晃动开关与力度蓄力散布控制、爆分（Bust）判定与 170 以内推荐收尾路线、回合明细与本页内存战绩、合成 Web Audio 音效开关及中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/darts-game', icon: Target, keywords: ['darts game', 'darts game online', 'play darts', 'play darts online', '501 darts', 'online darts', 'dartboard game', '飞镖游戏', '在线飞镖', '飞镖', '501飞镖', '网页飞镖', 'ダーツ', 'ダーツゲーム', 'オンラインダーツ', '501ダーツ'] },
+      { id: 'air-hockey', name: '空气曲棍球游戏', description: '纯前端经典空气曲棍球（Air Hockey / エアホッケー）在线玩工具：高清 Canvas 渲染冰感气垫球桌、中线与禁区圆弧、双侧球门与立柱，基于子步进固定步长物理引擎实现低摩擦滑行、圆角墙面与球门立柱反弹、球拍圆形碰撞与挥拍冲量传递、进球判定与开球重置、先到目标分（5/7/11 分制）胜负判定，支持轻松/标准/大师三档人机 AI、鼠标/触屏拖动与键盘（方向键/WASD）操控、暂停/重开、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/air-hockey', icon: Disc, keywords: ['air hockey game', 'play air hockey online', 'air hockey', 'play air hockey', 'air hockey online', 'table hockey game', '空气曲棍球游戏', '桌上冰球游戏', '在线空气曲棍球', '空气曲棍球', '桌上冰球', 'エアホッケー', 'エアホッケーゲーム', 'オンラインエアホッケー', 'テーブルホッケー'] },
     ],
   },
 ]
