@@ -107,6 +107,7 @@ import {
   Gem,
   BrickWall,
   Castle,
+  Rocket,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -634,6 +635,7 @@ export const categories: CategoryInfo[] = [
       { id: 'brick-breaker', name: '打砖块游戏', description: '纯前端经典打砖块（Brick Breaker / ブロック崩し）在线玩工具：高清 Canvas 渲染 5 个渐进关卡与 1/2/3 HP 加固砖块，支持挡板角度反弹、连击加分、掉落道具（加宽挡板/减速小球/额外生命）、鼠标/触屏/键盘三模式操控、暂停/重开/选关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/brick-breaker', icon: BrickWall, keywords: ['brick breaker', 'brick breaker online', 'breakout game', 'play brick breaker', 'ball and paddle game', 'brick game online', '打砖块', '在线打砖块', '打砖块游戏', '弹球打砖块', '砖块消除', 'ブロック崩し', 'ブロック崩しゲーム', 'レンガ崩し', 'オンラインブロック崩し'] },
       { id: 'tower-defense', name: '塔防游戏', description: '纯前端经典塔防游戏（Tower Defense / タワーディフェンス）在线玩工具：14×9 蜿蜒固定路径地图与 10 波递进敌人（步兵/疾行/重甲/首领），内置箭塔（单体高射速）、冰塔（范围减速）、炮塔（爆裂溅射）3 种可升级防御塔（最高 Lv.3）、索敌策略切换（最前/最肉/最近）、70% 出售返金、射程预览、1×/2× 倍速、暂停/重开与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/tower-defense', icon: Castle, keywords: ['tower defense', 'tower defense game', 'play tower defense online', 'td game', 'strategy defense game', '塔防游戏', '在线塔防', '塔防', '经典塔防', '网页塔防', 'タワーディフェンス', 'タワーディフェンスゲーム', '防衛ゲーム', 'オンラインタワーディフェンス'] },
       { id: 'endless-runner', name: '跑酷游戏', description: '纯前端经典跑酷游戏（Endless Runner / エンドレスランナー）在线玩工具：高清 Canvas 视差滚动与昼夜渐进天空，支持跳跃（含空中快速下落）与下蹲躲避低障/高柱/双联障碍/低空滑翔机，速度随距离平滑递增且障碍间距物理保底必可过，支持键盘（空格/↑/↓）与触屏点击/下滑操作、本页内存最佳成绩、暂停/重开与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/endless-runner', icon: Footprints, keywords: ['endless runner game', 'play endless runner online', 'endless runner', 'running game', 'runner game online', 'jump and duck game', '跑酷游戏', '在线跑酷', '跑酷', '躲避障碍游戏', '网页跑酷', 'エンドレスランナー', 'ランゲーム', 'ランニングゲーム', 'オンラインランゲーム'] },
+      { id: 'space-shooter', name: '太空射击游戏', description: '纯前端经典太空射击（Space Shooter / スペースシューター）在线玩工具：高清 Canvas 视差星空与霓虹弹幕，驾驭战机在 5 个递进波次中对抗侦察机、突击机、重装炮舰与三阶段最终 Boss，支持武器四级升级（单发/双发/三向散射/重型等离子）、能量护盾与生命道具、键盘（方向键/WASD + 空格）与触屏拖动操作、自动射击开关、暂停/重开、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/space-shooter', icon: Rocket, keywords: ['space shooter game', 'play space shooter online', 'space shooter', 'shooting game', 'arcade space shooter', 'starfighter game', '太空射击游戏', '飞机大战', '在线射击游戏', '太空射击', '飞行射击游戏', '弹幕射击', 'スペースシューター', 'シューティングゲーム', '宇宙シューティング', 'オンラインシューティング'] },
     ],
   },
 ]
