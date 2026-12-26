@@ -269,6 +269,7 @@ const TowerDefense = lazy(() => import('./pages/misc/TowerDefense'))
 const EndlessRunner = lazy(() => import('./pages/misc/EndlessRunner'))
 const SpaceShooter = lazy(() => import('./pages/misc/SpaceShooter'))
 const WhackAMole = lazy(() => import('./pages/misc/WhackAMole'))
+const FruitSlicer = lazy(() => import('./pages/misc/FruitSlicer'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -721,6 +722,7 @@ export default function App() {
         <Route path="/misc/endless-runner" element={<EndlessRunner />} />
         <Route path="/misc/space-shooter" element={<SpaceShooter />} />
         <Route path="/misc/whack-a-mole" element={<WhackAMole />} />
+        <Route path="/misc/fruit-slicer" element={<FruitSlicer />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
