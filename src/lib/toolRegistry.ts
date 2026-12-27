@@ -113,6 +113,7 @@ import {
   Disc,
   Orbit,
   Crosshair,
+  Bird,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -652,6 +653,7 @@ export const categories: CategoryInfo[] = [
       { id: 'table-tennis', name: '乒乓球游戏', description: '纯前端经典乒乓球（Table Tennis / Ping Pong / 卓球）在线玩工具：高清 3D 透视 Canvas 渲染标准比例球台、半透明球网与立柱、球的高度阴影与旋转尾迹、红黑双拍与击球火花，基于固定步长物理引擎实现抛物线轨迹、平击/上旋/下旋（Magnus 弧线）与侧旋控制、发球双跳与擦网重发（LET）判定、二跳与出界规则、标准 11 分制（可选 7/21 分）与 10 平后领先 2 分胜负判定、三档人机 AI、鼠标/触屏与键盘操控、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/table-tennis', icon: Orbit, keywords: ['table tennis game', 'table tennis game online', 'ping pong game', 'ping pong game online', 'play table tennis', 'play ping pong', 'table tennis', 'ping pong', '乒乓球游戏', '在线乒乓球', '乒乓球', '网页乒乓球', '桌面乒乓球', '卓球ゲーム', 'ピンポンゲーム', 'オンライン卓球', '卓球'] },
       { id: 'basketball-shooting', name: '篮球投篮游戏', description: '纯前端篮球投篮（Basketball Shooting / バスケットボールシュート）在线玩工具：高清 Canvas 渲染室内木地板球场、玻璃篮板与红框、前后双层篮筐与弹簧摆动篮网、旋转篮球与抛物线轨迹预览虚线，基于子步进固定步长物理引擎实现抛物线重力、打板与篮筐碰撞反弹、自上而下穿筐判定（空心/打板/擦筐进）、2分/3分投篮点切换、空心额外+1与连进最高×3倍率计分，支持经典60秒/极速30秒/三分60秒三种模式、辅助线档位切换、鼠标/触屏反向拖动蓄力与键盘操控、合成 Web Audio 音效开关、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/basketball-shooting', icon: Flame, keywords: ['basketball shooting game', 'basketball game online', 'basketball game', 'shoot hoops game', 'basketball shooting', 'play basketball online', '篮球投篮游戏', '在线投篮', '投篮游戏', '篮球游戏', '网页投篮', 'バスケットボールゲーム', 'シュートゲーム', 'フリースローゲーム', 'オンラインバスケ'] },
       { id: 'archery-game', name: '射箭游戏', description: '纯前端经典射箭游戏（Archery Game / アーチェリーゲーム）在线玩工具：高清 Canvas 渲染户外靶场、10 环同心靶面与内十环 X 环、动态风向风速风筒、木质反曲弓拉弓弯曲动画、落箭标记与侧视弹道小图，基于固定步长物理引擎实现抛物线重力下坠、每箭横风漂移、呼吸晃动与 S–D 评级结算，支持短距 30m（6 箭）/标准 50m（10 箭）/远距 70m（12 箭）三种模式、横风/晃动/落点辅助开关、鼠标/触屏瞄准拉弓与键盘微调、合成 Web Audio 音效、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/archery-game', icon: Crosshair, keywords: ['archery game', 'archery game online', 'play archery', 'play archery online', 'archery target game', 'bow and arrow game', 'online archery', '射箭游戏', '在线射箭', '射箭', '弓箭游戏', '靶场射箭', '网页射箭', 'アーチェリーゲーム', '弓矢ゲーム', 'アーチェリー', 'オンラインアーチェリー'] },
+      { id: 'flying-bird-game', name: '飞翔小鸟游戏', description: '纯前端飞翔小鸟游戏（Flying Bird Game / 空を飛ぶ鳥ゲーム）在线玩工具：高清 Canvas 渲染蓝天白云、滚动山丘、立体绿色管道与动画扇翅小鸟，基于固定步长纯函数物理引擎实现重力下坠、扇翅冲量、随机间隙管道生成、圆形碰撞判定与穿管计分及铜/银/金/白金奖牌结算，支持轻松/标准/挑战三档难度、鼠标/触屏点击与空格/方向键扇翅、P 键暂停、R 键重开、合成 Web Audio 音效开关、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/flying-bird-game', icon: Bird, keywords: ['flying bird game', 'play flying bird online', 'bird flying game', 'bird game online', 'tap to fly game', 'online bird game', '飞翔小鸟', '小鸟游戏', '飞鸟游戏', '在线飞翔小鸟', '网页小鸟游戏', '空を飛ぶ鳥ゲーム', '鳥ゲーム', 'バードゲーム', 'オンライン鳥ゲーム'] },
     ],
   },
 ]
