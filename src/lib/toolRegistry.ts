@@ -116,6 +116,7 @@ import {
   Bird,
   WholeWord,
   Goal,
+  Fish,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -658,6 +659,7 @@ export const categories: CategoryInfo[] = [
       { id: 'flying-bird-game', name: '飞翔小鸟游戏', description: '纯前端飞翔小鸟游戏（Flying Bird Game / 空を飛ぶ鳥ゲーム）在线玩工具：高清 Canvas 渲染蓝天白云、滚动山丘、立体绿色管道与动画扇翅小鸟，基于固定步长纯函数物理引擎实现重力下坠、扇翅冲量、随机间隙管道生成、圆形碰撞判定与穿管计分及铜/银/金/白金奖牌结算，支持轻松/标准/挑战三档难度、鼠标/触屏点击与空格/方向键扇翅、P 键暂停、R 键重开、合成 Web Audio 音效开关、本页内存最佳成绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/flying-bird-game', icon: Bird, keywords: ['flying bird game', 'play flying bird online', 'bird flying game', 'bird game online', 'tap to fly game', 'online bird game', '飞翔小鸟', '小鸟游戏', '飞鸟游戏', '在线飞翔小鸟', '网页小鸟游戏', '空を飛ぶ鳥ゲーム', '鳥ゲーム', 'バードゲーム', 'オンライン鳥ゲーム'] },
       { id: 'word-guess-game', name: '猜词游戏（5字母）', description: '纯前端 5 字母英文猜词游戏（Word Guess Game / 5文字単語当てゲーム）在线玩工具：6 次机会猜测隐藏单词，内置常用答案词与合法猜测词校验，严格执行重复字母两遍扫描着色规则（绿/黄/灰），支持 5×6 格子翻转动画、屏幕虚拟键盘状态着色、物理键盘输入、非法词抖动提示、每日一词（按日期确定性选词）与随机模式切换、困难模式与高对比色模式、结算面板与表情网格分享复制、本页内存战绩与分布图以及中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/word-guess-game', icon: WholeWord, keywords: ['word guess game', 'guess the word game', '5 letter word game', 'guess the word', 'daily word game', 'word puzzle game', 'online word guess', '猜词游戏', '猜单词', '英文猜词', '五字母猜词', '每日猜词', '单词猜测游戏', '単語当てゲーム', '英単語ゲーム', '5文字単語当て', '言葉当てゲーム', 'ワードパズル'] },
       { id: 'penalty-kick-game', name: '点球大战游戏', description: '纯前端点球大战足球小游戏（Penalty Kick Game / Penalty Shootout / PKゲーム）在线玩工具：高清 Canvas 渲染夜间球场与灯光看台、立体球门与动态波纹球网、飞身扑救守门员动画、旋转足球飞行缩放与拖尾轨迹，支持鼠标/触屏拖动瞄准与长按蓄力松开射门、键盘微调与力度控制，基于固定步长纯函数物理与可注入随机源实现三档难度守门员 AI、进球/扑出/中柱/射偏精准判定、官方 5 轮点球大战（含提前决胜与突然死亡）、完整攻防模式与纯粹射手模式、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/penalty-kick-game', icon: Goal, keywords: ['penalty kick game', 'penalty shootout game', 'soccer penalty game', 'football penalty game', 'penalty kick online', 'play penalty kick', 'penalty shootout', '点球大战', '足球点球', '点球游戏', '在线点球大战', '网页点球游戏', '足球点球大战', 'PKゲーム', 'サッカーPKゲーム', 'PK戦ゲーム', 'オンラインPK'] },
+      { id: 'fishing-game', name: '钓鱼游戏', description: '纯前端休闲垂钓小游戏（Fishing Game / 在线钓鱼 / 釣りゲーム）在线玩工具：高清 Canvas 分层渲染湖面波纹、水下光束、水草鱼群与木栈道钓手，基于固定步长纯函数状态机与可注入随机源实现蓄力抛竿落点、8 种稀有度鱼群游动与咬钩概率、过早/过晚提竿判定、鱼线拉力条对抗（狂暴状态防断线）、限时模式（60/90/120 秒）与三档难度计分结算、渔获清单与鱼种图鉴，支持鼠标/触屏长按与空格操控、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/fishing-game', icon: Fish, keywords: ['fishing game', 'play fishing game', 'fishing game online', 'play fishing online', 'fishing simulator game', 'online fishing', '钓鱼游戏', '在线钓鱼', '钓鱼模拟', '休闲钓鱼', '网页钓鱼游戏', '釣りゲーム', 'フィッシングゲーム', 'オンライン釣り', '釣りシミュレーター'] },
     ],
   },
 ]
