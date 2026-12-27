@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 432 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 433 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 432 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 433 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '432 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '433 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 432 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 433 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など432の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など433の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 432 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 433 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1315,6 +1315,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "basketball-shooting": {
     "name": "Basketball Shooting Game",
     "description": "Play basketball shooting online in your browser. Features high-DPI canvas rendering of an indoor hardwood court, glass backboard with target square, layered front/back rim with animated swaying net, spinning basketball, and parabolic arc preview. Powered by a sub-stepped fixed-timestep physics engine with gravity, backboard & rim rebounds, top-to-bottom hoop crossing detection (swish, bank shot, rim-in), 2PT/3PT spots, +1 swish bonus, and streak multipliers up to ×3. Includes Arcade 60s, Blitz 30s, and 3-Point 60s modes, arc guide levels, mouse/touch slingshot drag & keyboard controls, synthesized Web Audio SFX toggle, in-memory session best, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
+  },
+  "archery-game": {
+    "name": "Archery Game",
+    "description": "Play classic target archery online in your browser. Features high-DPI canvas rendering of an outdoor range, 10-ring concentric target face with inner X-ring, animated windsock, flexing recurve bow draw animation, landed arrow markers, and a side-view flight arc diagram. Powered by a fixed-timestep physics engine with parabolic gravity drop, per-arrow crosswind drift, breath sway, and S–D rank scoring. Includes Short 30m (6 arrows), Standard 50m (10 arrows), and Long 70m (12 arrows) modes, wind/sway/guide toggles, mouse/touch aim-and-draw plus keyboard fine-tuning, synthesized Web Audio SFX, in-memory session best, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -3045,6 +3049,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "basketball-shooting": {
     "name": "バスケットボール・シュート",
     "description": "ブラウザ完結で遊べるバスケットボール・シュートゲーム（Basketball Shooting）。高精細 Canvas で室内木製コート・ガラスバックボードとターゲット枠・前後2層リングと揺れるネット・回転ボール・放物線ガイドを描画。サブステップ固定刻み物理エンジンで重力・バックボード／リング跳ね返り・上からのリング通過判定（スウィッシュ／バンク／通常イン）・2点／3点スポット切替・スウィッシュ+1点・連続成功最大×3倍スコアを実装。クラシック60秒／ブリッツ30秒／3ポイント60秒の3モード、ガイド切替、マウス／タッチ引っ張り操作＆キーボード対応、合成効果音切替、ページ内ベスト記録、日英中3言語 UI に対応。通信・送信・localStorage 保存なし。"
+  },
+  "archery-game": {
+    "name": "アーチェリーゲーム",
+    "description": "ブラウザ完結で遊べる本格アーチェリーゲーム（Archery Game / 弓矢ゲーム）。高精細 Canvas で屋外射場・10リング同心標的とXリング・風速に揺れる吹き流し・しなるリカーブボウのドロー演出・刺さった矢マーカー・側面弾道ミニ図を描画。固定刻み物理エンジンで重力落下・一射ごとの横風ドリフト・呼吸ブレ・S〜Dランク採点を実装。短距離30m（6本）／標準50m（10本）／遠距離70m（12本）の3モード、横風／ブレ／着弾ガイド切替、マウス／タッチ照準＆キーボード微調整、合成効果音切替、ページ内ベスト記録、日英中3言語 UI に対応。通信・送信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",
