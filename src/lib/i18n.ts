@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 434 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 435 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 434 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 435 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '434 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '435 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 434 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 435 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など434の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など435の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 434 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 435 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1323,6 +1323,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "flying-bird-game": {
     "name": "Flying Bird Game",
     "description": "Play Flying Bird online right in your browser. Features high-DPI canvas rendering of sunny skies, parallax clouds, rolling hills, beveled pipes, and an animated flapping bird. Powered by a pure fixed-timestep physics state machine with gravity, flap impulse, seeded pipe gap generation, circle-vs-pipe/ground/ceiling collision detection, scoring, and Bronze/Silver/Gold/Platinum medals. Includes Easy/Normal/Hard modes, mouse/touch tap and Space/Arrow Up/W controls, P pause, R restart, synthesized Web Audio SFX toggle, in-memory session best scores, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
+  },
+  "word-guess-game": {
+    "name": "Word Guess Game",
+    "description": "Play a classic 5-letter English word guess game right in your browser. You get 6 tries with built-in answer and valid guess validation, strict two-pass duplicate letter scoring (green/yellow/gray), 5×6 animated flip tiles, color-coded on-screen keyboard, physical keyboard support, invalid word shake feedback, deterministic Daily Word and Random modes, optional Hard Mode and High Contrast palette, shareable emoji grid copy, in-memory session statistics with guess distribution, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -3061,6 +3065,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "flying-bird-game": {
     "name": "空を飛ぶ鳥ゲーム",
     "description": "ブラウザ完結で遊べる空を飛ぶ鳥ゲーム（Flying Bird Game / 鳥ゲーム）。高精細 Canvas で青空と流れる雲・丘陵・立体パイプ・羽ばたく鳥を描画。純関数の固定刻み物理エンジンで重力・羽ばたき推力・パイプすき間生成・円とパイプ／地面／天井の衝突判定・スコア＆銅／銀／金／プラチナメダルを実装。イージー／スタンダード／ハードの3難易度、クリック／タップ／Space操作、P一時停止、Rリスタート、合成効果音切替、ページ内メモリ記録、日英中3言語 UI に対応。通信・送信・localStorage 保存なし。"
+  },
+  "word-guess-game": {
+    "name": "単語当てゲーム（5文字）",
+    "description": "ブラウザ完結で遊べる5文字の英単語当てゲーム（Word Guess Game）。6回以内に正解の単語を推理します。内蔵辞書による正解候補・入力語チェック、重複文字の厳密な2パス判定（緑・黄・灰）、5×6のフリップアニメーション、色付き画面キーボード、物理キーボード対応、無効単語のシェイク通知、毎日変わる「今日の一語」とランダムモード、ハードモード＆高コントラスト配色切替、結果絵文字グリッドのコピー、ページ内メモリ戦績＆手数分布、日英中3言語 UI に対応。通信・送信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",

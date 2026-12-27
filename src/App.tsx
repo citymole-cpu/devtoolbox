@@ -280,6 +280,7 @@ const TableTennis = lazy(() => import('./pages/misc/TableTennis'))
 const BasketballShooting = lazy(() => import('./pages/misc/BasketballShooting'))
 const ArcheryGame = lazy(() => import('./pages/misc/ArcheryGame'))
 const FlyingBirdGame = lazy(() => import('./pages/misc/FlyingBirdGame'))
+const WordGuessGame = lazy(() => import('./pages/misc/WordGuessGame'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -743,6 +744,7 @@ export default function App() {
         <Route path="/misc/basketball-shooting" element={<BasketballShooting />} />
         <Route path="/misc/archery-game" element={<ArcheryGame />} />
         <Route path="/misc/flying-bird-game" element={<FlyingBirdGame />} />
+        <Route path="/misc/word-guess-game" element={<WordGuessGame />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
