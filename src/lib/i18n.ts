@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 438 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 439 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 438 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 439 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '438 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '439 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 438 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 439 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など438の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など439の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 438 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 439 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1339,6 +1339,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "racing-game": {
     "name": "Racing Game",
     "description": "Play a pseudo-3D highway car racing game online right in your browser. Features high-DPI canvas rendering of curving perspective roads, dynamic horizon themes, roadside scenery, 4 traffic vehicle types (sedan/SUV/sports/truck), and a live speedometer dial. Powered by a pure fixed-timestep state machine with injectable RNG for steering, acceleration/braking, curve centrifugal drift, nitro boost, fair 3-lane traffic spawning, crash shields, overtake and near-miss combo scoring (up to 10x), and progressive difficulty. Includes Classic (3 shields), Sudden Death, and 90s Time Attack modes across 3 difficulty levels, Arrow/WASD + multi-touch pedal controls, pause/restart, synthesized Web Audio SFX toggle, in-memory session stats, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
+  },
+  "virtual-piano": {
+    "name": "Virtual Piano",
+    "description": "Play a free virtual piano online right in your browser with zero downloads. Switch between 25 keys (2 octaves) and 37 keys (3 octaves) with octave shifting, synthesized in real time via Web Audio API across 5 tones (Grand Piano, Electric Piano, Organ, Music Box, Warm Synth). Supports multi-touch, mouse glissando drag, and PC keyboard playing (Z–M lower octave, Q–I upper octave), sustain pedal toggle/Space hold, in-memory recording and multi-speed playback, 4 built-in public-domain melodies (Twinkle Twinkle Little Star, Ode to Joy, Frère Jacques, C Major Scale), practice metronome, note/key/solfege labels, and English/Chinese/Japanese UI. Zero network requests, uploads, or localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -3093,6 +3097,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "racing-game": {
     "name": "レースゲーム",
     "description": "ブラウザ完結で遊べる疑似3Dハイウェイ・カーレースゲーム（Racing Game / レースゲーム）。高精細 Canvas で立体カーブ道路・変化する空テーマ・沿道の木々や街灯・4種類の一般車両（セダン/SUV/スポーツ/トラック）・スピードメーターを描画。純関数の固定刻みステートマシン＆注入可能な乱数で加減速とステアリング・カーブ遠心力・ニトロ加速・詰み防止3車線トラフィック生成・衝突とシールド判定・追い越し＆ニアミス連続コンボ（最大10×）・難易度上昇を実装。クラシック／サバイバル／タイムアタック90秒の3モードと3難易度、矢印/WASD＆マルチタッチ操作、一時停止/リスタート、合成効果音切替、ページ内メモリ戦績、日英中3言語 UI に対応。通信・送信・localStorage 保存なし。"
+  },
+  "virtual-piano": {
+    "name": "バーチャルピアノ",
+    "description": "ブラウザでそのまま弾ける無料オンラインピアノ（Virtual Piano / バーチャルピアノ）。25鍵（2オクターブ）／37鍵（3オクターブ）切替＆オクターブ移動に対応し、Web Audio API で5種類の音色（グランドピアノ／エレピ／オルガン／オルゴール／ソフトシンセ）をリアルタイム合成。マルチタッチ・マウスドラッグ・PCキーボード演奏（Z–M 低音域 / Q–I 高音域）、サステインペダル（Space長押し可）、ページ内メモリ録音＆倍速再生、4曲のパブリックドメイン内蔵曲（きらきら星／よろこびの歌／フレール・ジャック／ハ長調スケール）、練習メトロノーム、音名／キー／階名ラベル切替、日英中3言語 UI に対応。通信・送信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",

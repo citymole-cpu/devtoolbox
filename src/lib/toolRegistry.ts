@@ -93,6 +93,7 @@ import {
   Square,
   Divide,
   Music,
+  Piano,
   Disc3,
   Users,
   UserPlus,
@@ -661,6 +662,7 @@ export const categories: CategoryInfo[] = [
       { id: 'penalty-kick-game', name: '点球大战游戏', description: '纯前端点球大战足球小游戏（Penalty Kick Game / Penalty Shootout / PKゲーム）在线玩工具：高清 Canvas 渲染夜间球场与灯光看台、立体球门与动态波纹球网、飞身扑救守门员动画、旋转足球飞行缩放与拖尾轨迹，支持鼠标/触屏拖动瞄准与长按蓄力松开射门、键盘微调与力度控制，基于固定步长纯函数物理与可注入随机源实现三档难度守门员 AI、进球/扑出/中柱/射偏精准判定、官方 5 轮点球大战（含提前决胜与突然死亡）、完整攻防模式与纯粹射手模式、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/penalty-kick-game', icon: Goal, keywords: ['penalty kick game', 'penalty shootout game', 'soccer penalty game', 'football penalty game', 'penalty kick online', 'play penalty kick', 'penalty shootout', '点球大战', '足球点球', '点球游戏', '在线点球大战', '网页点球游戏', '足球点球大战', 'PKゲーム', 'サッカーPKゲーム', 'PK戦ゲーム', 'オンラインPK'] },
       { id: 'fishing-game', name: '钓鱼游戏', description: '纯前端休闲垂钓小游戏（Fishing Game / 在线钓鱼 / 釣りゲーム）在线玩工具：高清 Canvas 分层渲染湖面波纹、水下光束、水草鱼群与木栈道钓手，基于固定步长纯函数状态机与可注入随机源实现蓄力抛竿落点、8 种稀有度鱼群游动与咬钩概率、过早/过晚提竿判定、鱼线拉力条对抗（狂暴状态防断线）、限时模式（60/90/120 秒）与三档难度计分结算、渔获清单与鱼种图鉴，支持鼠标/触屏长按与空格操控、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/fishing-game', icon: Fish, keywords: ['fishing game', 'play fishing game', 'fishing game online', 'play fishing online', 'fishing simulator game', 'online fishing', '钓鱼游戏', '在线钓鱼', '钓鱼模拟', '休闲钓鱼', '网页钓鱼游戏', '釣りゲーム', 'フィッシングゲーム', 'オンライン釣り', '釣りシミュレーター'] },
       { id: 'racing-game', name: '赛车游戏', description: '纯前端伪 3D 公路赛车游戏（Racing Game / 在线赛车 / レースゲーム）在线玩工具：高清 Canvas 渲染动态透视弯道、多重天际线主题、路边景物与四种交通车辆（轿车/SUV/跑车/货车）及仪表盘速度表，基于固定步长纯函数状态机与可注入随机源实现加速/刹车/转向与离心偏移、氮气加速、防封路三车道交通车生成、碰撞与护盾判定、超车与擦车险过连击计分（最高 10×）及难度递增，支持经典（3 护盾）/极限（1 命）/限时 90 秒三种模式与三档难度、方向键/WASD 与多点触控按钮、暂停/重开、合成 Web Audio 音效开关、本页内存战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/racing-game', icon: Car, keywords: ['racing game', 'play racing game', 'play racing game online', 'car racing game', 'racing game online', 'highway racing game', '赛车游戏', '在线赛车', '赛车小游戏', '公路赛车', '网页赛车游戏', '躲避赛车', 'レースゲーム', 'カーレースゲーム', 'オンラインレースゲーム', '車レース'] },
+      { id: 'virtual-piano', name: '在线钢琴', description: '纯前端在线钢琴模拟器（Virtual Piano / バーチャルピアノ）：支持 25 键（2 八度）与 37 键（3 八度）切换及八度移调，采用 Web Audio API 实时合成五种音色（三角钢琴/电钢琴/风琴/八音盒/柔和合成器），支持鼠标滑奏、多点触控与电脑键盘弹奏（Z–M 低音组、Q–I 高音组），内置延音踏板、演奏录制与多倍速回放、四首公版旋律示例（小星星/欢乐颂/两只老虎/C 大调音阶）、辅助节拍器、音名/键位/唱名标签切换与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/virtual-piano', icon: Piano, keywords: ['virtual piano', 'virtual piano online', 'play piano online', 'online piano keyboard', 'piano simulator', 'online piano', 'free online piano', 'web piano', '在线钢琴', '钢琴模拟器', '网上弹钢琴', '网页钢琴', '电子钢琴', '钢琴键盘', 'バーチャルピアノ', 'オンライン ピアノ', 'オンラインピアノ', 'ピアノシミュレーター', '無料ピアノ', 'ウェブピアノ'] },
     ],
   },
 ]
