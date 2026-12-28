@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 446 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 447 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 446 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 447 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '446 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '447 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 446 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 447 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など446の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など447の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 446 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 447 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1371,6 +1371,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "virtual-xylophone": {
     "name": "Virtual Xylophone",
     "description": "Play a rainbow virtual xylophone online with real-time Web Audio synthesis. Features 4 layouts (8/15 diatonic bars and 13/25 chromatic bars), 4 mallet tones (Rosewood, Marimba, Glockenspiel, Rainbow Toy), note/solfège/number/shortcut labels, mouse & touch glissando sliding, computer keyboard mapping, volume/mute controls, 5 public-domain melodies (Twinkle Twinkle Little Star, Frère Jacques, Ode to Joy, London Bridge, C Major Scale) with tempo/loop playback and interactive follow-along mode, plus full English/Chinese/Japanese UI. Zero external audio, zero uploads, and zero persistence (no localStorage)."
+  },
+  "virtual-ukulele": {
+    "name": "Virtual Ukulele",
+    "description": "Play a free virtual ukulele online right in your browser with zero downloads. Features a 4-string fretboard with High-G tuning (G4–C4–E4–A4) and Low-G toggle, 12/15 fret toggle, capo (0–7), and note/solfège/fret labels. Powered by real-time Web Audio Karplus-Strong nylon-string synthesis across 4 tones (Classic Soprano, Warm Concert, Bright Tenor, Soft Nylon). Includes 17 common public-domain chord shapes with diagrams (C/G/F/D/A/E/Bb/Am/Dm/Em/Bm/C7/G7/A7/D7/E7/Fmaj7), custom fretting, pointer drag strum pad, down/up strum & arpeggio, PC keyboard controls (1–4 strings, Q–U/A–L chords, Space strum), volume/mute/stop controls, and English/Chinese/Japanese UI. Zero external audio, zero network requests, and zero localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -3157,6 +3161,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "virtual-xylophone": {
     "name": "バーチャル木琴",
     "description": "Web Audio API によるリアルタイム合成のレインボー木琴シミュレーター（オンライン木琴）。4種類の音板レイアウト（8/15鍵自然音・13/25鍵半音付き）、4種類の音色（ローズウッド木琴／マリンバ／鉄琴／レインボートイ）、音名・階名・数字譜・キー表示切替、マウス＆タッチのグリッサンド奏法、キーボード演奏、音量・ミュート、5曲のパブリックドメイン曲（きらきら星／フレール・ジャック／よろこびの歌／ロンドン橋／ハ長調音階）の速度変更・ループ試聴とガイド演奏に対応。外部音声・通信・保存なし（localStorage 不使用）。"
+  },
+  "virtual-ukulele": {
+    "name": "バーチャルウクレレ",
+    "description": "ブラウザでそのまま弾ける無料オンラインウクレレ（Virtual Ukulele / オンラインウクレレ）。4弦指板は標準 High G チューニング（G4–C4–E4–A4）と Low G 切替、12/15フレット切替、カポ（0〜7）、音名・階名・フレット表示に対応。Web Audio API の Karplus-Strong 物理モデルで4種類のナイロン弦音色（ソプラノ／コンサート／テナー／メロウナイロン）をリアルタイム合成。17種類の基本コード＆コード図（C/G/F/D/A/E/Bb/Am/Dm/Em/Bm/C7/G7/A7/D7/E7/Fmaj7）、自由押弦、ドラッグストロークパッド、ダウン/アップ/アルペジオ、キーボード演奏（1–4弦・Q–U/A–Lコード・Spaceストローク）、音量/ミュート/消音、日英中3言語UIに対応。外部音源・通信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",
