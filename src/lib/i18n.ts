@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 442 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 443 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 442 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 443 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '442 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '443 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 442 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 443 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など442の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など443の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 442 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 443 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1355,6 +1355,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "virtual-guitar": {
     "name": "Virtual Guitar",
     "description": "Play a free virtual guitar online right in your browser with zero downloads. Features a standard 6-string fretboard (E2–A2–D3–G3–B3–E4) with 12/15 fret toggle, capo (0–7), and note/solfege/fret labels. Powered by real-time Web Audio Karplus-Strong plucked-string synthesis across 4 tones (Acoustic Steel, Classical Nylon, Clean Electric, Warm Jazz). Includes 16 common public-domain chord shapes with diagrams (C/G/D/A/E/F/Am/Dm/Em/Fmaj7/G7/D7/E7/A7/C7/B7), custom fretting, pointer drag strum pad, down/up strum & arpeggio, PC keyboard controls (1–6 strings, Q–Y/A–L chords, Space strum), volume/mute/stop controls, and English/Chinese/Japanese UI. Zero external audio, network requests, or localStorage persistence."
+  },
+  "online-tuner": {
+    "name": "Online Tuner",
+    "description": "Tune your instrument right in your browser with this free online tuner. Uses local autocorrelation pitch detection (audio is analyzed strictly in browser memory — never uploaded, recorded, or saved). Features a semicircular pitch gauge, real-time frequency and cents readout, recent deviation trail, and 8 presets (Chromatic, Guitar Standard/Drop D/Half-Step Down, Ukulele, Violin, 4-String Bass, Cello). Includes A4 calibration (415–466 Hz), tolerance selector (±2/±5/±10¢), string lock, Web Audio synthesized reference tones with continuous drone, trilingual fallback guidance when mic access is unavailable, and English/Chinese/Japanese UI. Zero localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -3125,6 +3129,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "virtual-guitar": {
     "name": "バーチャルギター",
     "description": "ブラウザでそのまま弾ける無料オンラインギター（Virtual Guitar / バーチャルギター）。標準6弦チューニング（E2–A2–D3–G3–B3–E4）の指板（12/15フレット切替・カポ0〜7・音名/階名/フレット表示）を搭載し、Web Audio API の Karplus-Strong 物理モデルで4種類の音色（アコースティック／クラシックナイロン／クリーンエレキ／ウォームジャズ）をリアルタイム合成。16種類の基本コード＆コード図（C/G/D/A/E/F/Am/Dm/Em/Fmaj7/G7/D7/E7/A7/C7/B7）、自由押弦、ドラッグストロークパッド、ダウン/アップ/アルペジオ、キーボード演奏（1–6 弦・Q–Y/A–L コード・Space ストローク）、音量/ミュート/消音、日英中3言語UIに対応。外部音源・通信・localStorage 保存なし。"
+  },
+  "online-tuner": {
+    "name": "オンラインチューナー",
+    "description": "ブラウザで使える無料の楽器チューナー（Online Tuner / オンラインチューナー）。自己相関法によるリアルタイムマイク音高検出に対応（音声はブラウザメモリ上のみで解析され、外部送信・録音・保存なし）。半円ゲージ針、周波数・セント偏差表示、直近の偏差グラフ、8種類のプリセット（クロマチック／ギター標準・Drop D・半音下げ／ウクレレ／バイオリン／4弦ベース／チェロ）、A4 基準ピッチ調整（415〜466 Hz）、許容誤差切替（±2/±5/±10¢）、弦ロック、Web Audio 合成基準音・持続音再生、マイク非対応・拒否時の3言語フォールバック案内に対応。日英中3言語UI・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",

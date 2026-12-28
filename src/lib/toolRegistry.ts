@@ -120,6 +120,7 @@ import {
   Goal,
   Fish,
   HelpCircle,
+  Mic,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -668,6 +669,7 @@ export const categories: CategoryInfo[] = [
       { id: 'trivia-quiz-game', name: '知识问答游戏', description: '纯前端知识问答游戏（Trivia Quiz Game / クイズゲーム）在线玩工具：内置 80 道原创常识题库（历史/地理/科学/生活四类各 20 题，每题含准确解析），支持分类筛选、题数（5/10/15/20）与每题限时（10/15/20/30 秒）配置、题目去重与选项乱序、SVG 倒计时环、固定步长计时状态机、基础分+速度加成+连对奖励计分公式、五五开（排除 2 个错误项）与跳过道具、答对/答错/超时即时反馈与解析、S–D 结算评级、分类正确率统计、逐题回顾与错题筛选，支持键盘快捷键（1–4 / A–D / F / S / Enter）与中英日三语界面（题库与解析当前为简体中文，英/日界面已如实说明）；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/trivia-quiz-game', icon: HelpCircle, keywords: ['trivia quiz', 'trivia quiz game', 'quiz game', 'quiz game online', 'general knowledge quiz', 'online trivia', 'trivia game', 'knowledge quiz', '知识问答', '知识问答游戏', '答题游戏', '在线答题', '百科问答', '趣味问答', '闯关答题', 'クイズゲーム', '雑学クイズ', '一般常識クイズ', 'オンラインクイズ', '知識クイズ'] },
       { id: 'jigsaw-puzzle-game', name: '拼图游戏', description: '纯前端在线拼图游戏（Jigsaw Puzzle Game / ジグソーパズル）：内置 5 幅程序矢量绘制原创图案（日落雪山/星空灯塔/几何构成/秋日枫林/珊瑚海湾），支持简单（3×3/9 块）、中等（4×4/16 块）、困难（5×5/25 块）、专家（6×6/36 块）四档难度，经典互补凹凸卡口切块与完全错排打乱，高清 Canvas 鼠标/触屏拖拽拼合、吸附高亮预览、原图半透明叠层与旁侧参考图开关、提示一块与打乱余块、用时/步数/星级与得分明细结算、合成音效开关、本页内存最佳战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/jigsaw-puzzle-game', icon: Puzzle, keywords: ['jigsaw puzzle', 'jigsaw puzzle online', 'play jigsaw puzzle', 'play jigsaw puzzle online', 'puzzle game', 'online jigsaw puzzle', 'jigsaw game', 'free jigsaw puzzle', '拼图游戏', '在线拼图', '拼图小游戏', '拼图', '网页拼图', '免费拼图游戏', 'ジグソーパズル', 'オンラインジグソーパズル', 'パズルゲーム', '無料ジグソーパズル', '絵合わせパズル'] },
       { id: 'virtual-guitar', name: '在线吉他', description: '纯前端在线吉他模拟器（Virtual Guitar / バーチャルギター）：标准六弦指板（E2–A2–D3–G3–B3–E4），支持 12/15 品切换、变调夹（Capo 0–7）、音名/唱名/品格标注，基于 Web Audio API Karplus-Strong 拨弦物理建模实时合成四种音色（原声钢弦/尼龙古典/清音电吉他/暖音爵士），内置 16 个公版常用和弦指型与指法图（C/G/D/A/E/F/Am/Dm/Em/Fmaj7/G7/D7/E7/A7/C7/B7），支持单弦拨响、自定义按弦、划动扫弦区与下扫/上扫/分解和弦、电脑键盘操控（1–6 拨弦、Q–Y/A–L 切和弦、Space 扫弦）、音量/静音/止音及中英日三语界面；零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/virtual-guitar', icon: Guitar, keywords: ['virtual guitar', 'online guitar', 'play guitar online', 'guitar simulator', 'web guitar', 'guitar chords online', 'free online guitar', 'acoustic guitar online', '在线吉他', '吉他模拟器', '在线弹吉他', '网页吉他', '吉他和弦', '电子吉他', 'バーチャルギター', 'オンラインギター', 'ギターシミュレーター', '無料ギター', 'ウェブギター'] },
+      { id: 'online-tuner', name: '在线调音器', description: '纯前端在线乐器调音器（Online Tuner / オンラインチューナー）：基于自相关算法的麦克风实时音高检测（音频仅在浏览器本地分析，不上传不录音不保存），提供半圆表盘指针、频率与音分偏差（cents）实时读数及近期偏差轨迹，内置十二平均律、吉他标准/Drop D/降半音、尤克里里、小提琴、四弦贝斯与大提琴共 8 套预设，支持 A4 基准校准（415–466 Hz）、容差切换（±2/±5/±10¢）、单弦锁定、Web Audio 合成参考音播放与持续长音（拒绝麦克风权限时自动提供三语降级提示），完整中英日三语界面且零持久化（不写入 localStorage）', path: '/misc/online-tuner', icon: Mic, keywords: ['online tuner', 'guitar tuner', 'ukulele tuner', 'violin tuner', 'chromatic tuner', 'instrument tuner', 'bass tuner', 'cello tuner', 'pitch detector', '在线调音器', '吉他调音器', '尤克里里调音器', '小提琴调音器', '贝斯调音器', '乐器调音器', 'チューナー', 'ギターチューナー', 'ウクレレチューナー', 'バイオリンチューナー', 'オンラインチューナー'] },
     ],
   },
 ]

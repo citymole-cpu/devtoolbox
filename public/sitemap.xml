@@ -1246,6 +1246,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/online-tuner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/overtime-pay-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
