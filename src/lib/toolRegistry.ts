@@ -121,6 +121,7 @@ import {
   Fish,
   HelpCircle,
   Mic,
+  Speech,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -670,6 +671,7 @@ export const categories: CategoryInfo[] = [
       { id: 'jigsaw-puzzle-game', name: '拼图游戏', description: '纯前端在线拼图游戏（Jigsaw Puzzle Game / ジグソーパズル）：内置 5 幅程序矢量绘制原创图案（日落雪山/星空灯塔/几何构成/秋日枫林/珊瑚海湾），支持简单（3×3/9 块）、中等（4×4/16 块）、困难（5×5/25 块）、专家（6×6/36 块）四档难度，经典互补凹凸卡口切块与完全错排打乱，高清 Canvas 鼠标/触屏拖拽拼合、吸附高亮预览、原图半透明叠层与旁侧参考图开关、提示一块与打乱余块、用时/步数/星级与得分明细结算、合成音效开关、本页内存最佳战绩与中英日三语界面；零网络请求、零上传零持久化（不写入 localStorage）', path: '/misc/jigsaw-puzzle-game', icon: Puzzle, keywords: ['jigsaw puzzle', 'jigsaw puzzle online', 'play jigsaw puzzle', 'play jigsaw puzzle online', 'puzzle game', 'online jigsaw puzzle', 'jigsaw game', 'free jigsaw puzzle', '拼图游戏', '在线拼图', '拼图小游戏', '拼图', '网页拼图', '免费拼图游戏', 'ジグソーパズル', 'オンラインジグソーパズル', 'パズルゲーム', '無料ジグソーパズル', '絵合わせパズル'] },
       { id: 'virtual-guitar', name: '在线吉他', description: '纯前端在线吉他模拟器（Virtual Guitar / バーチャルギター）：标准六弦指板（E2–A2–D3–G3–B3–E4），支持 12/15 品切换、变调夹（Capo 0–7）、音名/唱名/品格标注，基于 Web Audio API Karplus-Strong 拨弦物理建模实时合成四种音色（原声钢弦/尼龙古典/清音电吉他/暖音爵士），内置 16 个公版常用和弦指型与指法图（C/G/D/A/E/F/Am/Dm/Em/Fmaj7/G7/D7/E7/A7/C7/B7），支持单弦拨响、自定义按弦、划动扫弦区与下扫/上扫/分解和弦、电脑键盘操控（1–6 拨弦、Q–Y/A–L 切和弦、Space 扫弦）、音量/静音/止音及中英日三语界面；零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/virtual-guitar', icon: Guitar, keywords: ['virtual guitar', 'online guitar', 'play guitar online', 'guitar simulator', 'web guitar', 'guitar chords online', 'free online guitar', 'acoustic guitar online', '在线吉他', '吉他模拟器', '在线弹吉他', '网页吉他', '吉他和弦', '电子吉他', 'バーチャルギター', 'オンラインギター', 'ギターシミュレーター', '無料ギター', 'ウェブギター'] },
       { id: 'online-tuner', name: '在线调音器', description: '纯前端在线乐器调音器（Online Tuner / オンラインチューナー）：基于自相关算法的麦克风实时音高检测（音频仅在浏览器本地分析，不上传不录音不保存），提供半圆表盘指针、频率与音分偏差（cents）实时读数及近期偏差轨迹，内置十二平均律、吉他标准/Drop D/降半音、尤克里里、小提琴、四弦贝斯与大提琴共 8 套预设，支持 A4 基准校准（415–466 Hz）、容差切换（±2/±5/±10¢）、单弦锁定、Web Audio 合成参考音播放与持续长音（拒绝麦克风权限时自动提供三语降级提示），完整中英日三语界面且零持久化（不写入 localStorage）', path: '/misc/online-tuner', icon: Mic, keywords: ['online tuner', 'guitar tuner', 'ukulele tuner', 'violin tuner', 'chromatic tuner', 'instrument tuner', 'bass tuner', 'cello tuner', 'pitch detector', '在线调音器', '吉他调音器', '尤克里里调音器', '小提琴调音器', '贝斯调音器', '乐器调音器', 'チューナー', 'ギターチューナー', 'ウクレレチューナー', 'バイオリンチューナー', 'オンラインチューナー'] },
+      { id: 'speech-to-text', name: '语音转文字', description: '在线语音转文字（Speech to Text / 音声文字起こし）：调用浏览器原生语音识别接口实时听写并转写为文字（识别由浏览器服务完成，并非纯本地离线识别；除浏览器识别外零自有网络请求），支持中文（简/繁）、英语（美/英）与日语切换、连续识别与实时临时结果展示、final/interim 分离去重与标点段落整理、字词数/时长统计、时间轴逐条编辑与删除，一键复制或导出 TXT/SRT 字幕文件，浏览器不支持时提供三语降级提示，完整中英日三语界面且零持久化（不写入 localStorage）', path: '/misc/speech-to-text', icon: Speech, keywords: ['speech to text', 'voice to text', 'speech recognition online', 'dictation online', 'voice typing', 'live transcription', 'speech transcript', 'srt transcript', '语音转文字', '语音输入', '语音识别', '在线听写', '实时转写', '音声入力', '音声文字起こし', '音声認識', 'オンライン文字起こし', 'ディクテーション'] },
     ],
   },
 ]
