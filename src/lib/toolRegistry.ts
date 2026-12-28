@@ -123,6 +123,7 @@ import {
   Mic,
   Speech,
   Drum,
+  AudioLines,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -674,6 +675,7 @@ export const categories: CategoryInfo[] = [
       { id: 'online-tuner', name: '在线调音器', description: '纯前端在线乐器调音器（Online Tuner / オンラインチューナー）：基于自相关算法的麦克风实时音高检测（音频仅在浏览器本地分析，不上传不录音不保存），提供半圆表盘指针、频率与音分偏差（cents）实时读数及近期偏差轨迹，内置十二平均律、吉他标准/Drop D/降半音、尤克里里、小提琴、四弦贝斯与大提琴共 8 套预设，支持 A4 基准校准（415–466 Hz）、容差切换（±2/±5/±10¢）、单弦锁定、Web Audio 合成参考音播放与持续长音（拒绝麦克风权限时自动提供三语降级提示），完整中英日三语界面且零持久化（不写入 localStorage）', path: '/misc/online-tuner', icon: Mic, keywords: ['online tuner', 'guitar tuner', 'ukulele tuner', 'violin tuner', 'chromatic tuner', 'instrument tuner', 'bass tuner', 'cello tuner', 'pitch detector', '在线调音器', '吉他调音器', '尤克里里调音器', '小提琴调音器', '贝斯调音器', '乐器调音器', 'チューナー', 'ギターチューナー', 'ウクレレチューナー', 'バイオリンチューナー', 'オンラインチューナー'] },
       { id: 'speech-to-text', name: '语音转文字', description: '在线语音转文字（Speech to Text / 音声文字起こし）：调用浏览器原生语音识别接口实时听写并转写为文字（识别由浏览器服务完成，并非纯本地离线识别；除浏览器识别外零自有网络请求），支持中文（简/繁）、英语（美/英）与日语切换、连续识别与实时临时结果展示、final/interim 分离去重与标点段落整理、字词数/时长统计、时间轴逐条编辑与删除，一键复制或导出 TXT/SRT 字幕文件，浏览器不支持时提供三语降级提示，完整中英日三语界面且零持久化（不写入 localStorage）', path: '/misc/speech-to-text', icon: Speech, keywords: ['speech to text', 'voice to text', 'speech recognition online', 'dictation online', 'voice typing', 'live transcription', 'speech transcript', 'srt transcript', '语音转文字', '语音输入', '语音识别', '在线听写', '实时转写', '音声入力', '音声文字起こし', '音声認識', 'オンライン文字起こし', 'ディクテーション'] },
       { id: 'drum-machine', name: '在线鼓机', description: '纯前端在线鼓机与 16 步进音序器（Drum Machine / Beat Maker / ドラムマシン）：基于 Web Audio API 实时合成 8 轨鼓声（底鼓/军鼓/拍手/闭镲/开镲/鼓边/低桶鼓/高桶鼓），内置 6 套通用预设节奏型（经典摇滚/放克律动/电子四拍/碎拍电子/慢速摇摆/波萨律动），支持 40–240 BPM 防漂移锚定调度、0–100% 摇摆（Swing）偏移、重音画笔与 Shift/右键三态力度、分轨音量/静音/独奏、键盘 1–8 实时敲击鼓垫及完整中英日三语界面；零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/drum-machine', icon: Drum, keywords: ['drum machine', 'online drum machine', 'beat maker', 'drum sequencer', 'online beat maker', 'step sequencer', 'drum pads online', 'free drum machine', '在线鼓机', '鼓机', '节奏制作', '在线打鼓', '步进音序器', '电子鼓机', 'ドラムマシン', 'ビートメーカー', 'オンラインドラムマシン', 'リズムマシン', 'ステップシーケンサー'] },
+      { id: 'virtual-xylophone', name: '在线木琴', description: '纯前端彩虹在线木琴模拟器（Virtual Xylophone / バーチャル木琴）：基于 Web Audio API 实时合成四种琴槌音色（红木木琴/马林巴琴/铝片钟琴/彩虹童琴），支持 8/15 键自然音与 13/25 键半音布局切换、音名/唱名/简谱/键位标注、鼠标与触屏滑动刮奏、电脑键盘多音齐奏、音量/静音/止音，内置五首公版旋律（小星星/两只老虎/欢乐颂/伦敦桥/C 大调音阶）支持调速循环试听与逐步跟弹高亮提示，完整中英日三语界面；零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/virtual-xylophone', icon: AudioLines, keywords: ['virtual xylophone', 'online xylophone', 'play xylophone online', 'xylophone simulator', 'rainbow xylophone', 'free online xylophone', 'web xylophone', '在线木琴', '木琴模拟器', '在线敲木琴', '彩虹木琴', '网页木琴', '电子木琴', 'バーチャル木琴', 'オンライン木琴', '木琴シミュレーター', '無料木琴', 'シロフォン'] },
     ],
   },
 ]
