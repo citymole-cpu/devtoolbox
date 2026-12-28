@@ -290,6 +290,7 @@ const JigsawPuzzleGame = lazy(() => import('./pages/misc/JigsawPuzzleGame'))
 const VirtualGuitar = lazy(() => import('./pages/misc/VirtualGuitar'))
 const OnlineTuner = lazy(() => import('./pages/misc/OnlineTuner'))
 const SpeechToText = lazy(() => import('./pages/misc/SpeechToText'))
+const DrumMachine = lazy(() => import('./pages/misc/DrumMachine'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -763,6 +764,7 @@ export default function App() {
         <Route path="/misc/virtual-guitar" element={<VirtualGuitar />} />
         <Route path="/misc/online-tuner" element={<OnlineTuner />} />
         <Route path="/misc/speech-to-text" element={<SpeechToText />} />
+        <Route path="/misc/drum-machine" element={<DrumMachine />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
