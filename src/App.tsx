@@ -299,6 +299,7 @@ const VirtualHarmonica = lazy(() => import('./pages/misc/VirtualHarmonica'))
 const VirtualKalimba = lazy(() => import('./pages/misc/VirtualKalimba'))
 const ScaleFinder = lazy(() => import('./pages/misc/ScaleFinder'))
 const CircleOfFifths = lazy(() => import('./pages/misc/CircleOfFifths'))
+const IntervalTrainer = lazy(() => import('./pages/misc/IntervalTrainer'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -781,6 +782,7 @@ export default function App() {
         <Route path="/misc/virtual-kalimba" element={<VirtualKalimba />} />
         <Route path="/misc/scale-finder" element={<ScaleFinder />} />
         <Route path="/misc/circle-of-fifths" element={<CircleOfFifths />} />
+        <Route path="/misc/interval-trainer" element={<IntervalTrainer />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />

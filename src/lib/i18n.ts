@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 453 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 454 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 453 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 454 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '453 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '454 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 453 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 454 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など453の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など454の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 453 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 454 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1399,6 +1399,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "circle-of-fifths": {
     "name": "Circle of Fifths",
     "description": "Free interactive Circle of Fifths and Circle of Fourths explorer. Click the dual-ring SVG wheel to inspect major and relative minor keys, highlight neighboring IV/V harmonic families, toggle enharmonic spellings (B/Cb, F#/Gb, C#/Db), and view treble & bass clef key signatures, sharp/flat order, scale notes with solfège and frequencies, diatonic triads & seventh chords, harmonic functions, common chord progressions, a 2-octave interactive piano keyboard, and a complete 15-key signature reference chart. Features real-time Web Audio auditioning (Soft Piano, Pluck, Warm Pad) and English/Chinese/Japanese UI with zero external audio, zero network requests, and zero localStorage persistence."
+  },
+  "interval-trainer": {
+    "name": "Interval Trainer",
+    "description": "Free client-side music interval calculator and ear training tool. Pick any two notes via selectors or the interactive 3-octave piano keyboard (C3–C6) to compute interval names, semitones, degree, quality (P/M/m/A/d), simple vs. compound classification, inversions (complementary to 9th / 12 semitones), equal-temperament & just frequency ratios, and cents. Includes a complete P1–P15 interval reference chart with ear-character notes, real-time Web Audio playback (melodic/reverse/harmonic/combined in Soft Piano, Pluck, or Warm Pad), and an in-memory ear training quiz (difficulty presets, custom pool, direction modes, fixed root, score/streak tracking, keyboard shortcuts, and recent history) with English/Chinese/Japanese UI. Zero external audio, zero network requests, and zero localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -3213,6 +3217,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "circle-of-fifths": {
     "name": "五度圏（調号表）",
     "description": "ブラウザだけで使える無料のインタラクティブ五度圏・四度圏ツール（Circle of Fifths）。長調・平行短調の二重リング SVG をクリックして調を切り替え、平行調や隣接する IV／V 和音群をハイライト表示。異名同音調（B／C♭、F♯／G♭、C♯／D♭ など）の切替、ト音・ヘ音譜表の調号表示、シャープ／フラットの順番、同主調・属調・下属調ジャンプ、音階構成音と階名・周波数、ダイアトニック三和音／四和音と機能和声、定番コード進行、2オクターブ鍵盤ハイライト、15調号早見表を搭載。Web Audio によるリアルタイム試聴（ソフトピアノ／プラック弦／ウォームパッド）と日英中3言語UIに対応。外部音源・通信・localStorage 保存なし。"
+  },
+  "interval-trainer": {
+    "name": "音程検索と聴音トレーニング",
+    "description": "ブラウザだけで使える無料の音程計算・聴音トレーニングツール（Interval Trainer）。2音の選択または3オクターブ鍵盤（C3–C6）のクリックから音程名、半音数、度数、音程の質（完全／長／短／増／減）、単音程・複音程、転回音程（合計9度／12半音）、平均律・純正律周波数比、セント値を即座に表示。完全1度〜完全15度の音程早見表と響きの解説、Web Audio によるリアルタイム試聴（順次／逆順／同時／組み合わせ、3音色対応）、メモリ内完結の聴音クイズ（難易度プリセット、カスタム出題、方向切替、C4固定ルート、スコア・連続正解記録、ショートカット、直近10問履歴）と日英中3言語UIに対応。外部音源・通信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",
