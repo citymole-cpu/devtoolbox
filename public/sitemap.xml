@@ -926,6 +926,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/ear-training/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/education-fund-planner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

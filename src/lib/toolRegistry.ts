@@ -94,6 +94,7 @@ import {
   Divide,
   Music,
   Piano,
+  Ear,
   Guitar,
   Disc3,
   Users,
@@ -685,6 +686,7 @@ export const categories: CategoryInfo[] = [
       { id: 'circle-of-fifths', name: '五度圈（调号表）', description: '纯前端交互式五度圈与四度圈查询工具（Circle of Fifths / Key Signatures / 五度圏）：大小调双环 SVG 环形图支持点击切换调性并高亮关系大小调与相邻 IV/V 和弦群，完整支持升降号侧与等音调（B/C♭、F♯/G♭、C♯/D♭ 等），展示高音/低音谱表 SVG 调号、升降号顺序、同主音/关系/属/下属快速跳转、音阶构成音与唱名频率、调内顺阶三/七和弦与主下属属功能、常用和弦进行及 2 八度交互式钢琴键位高亮，内置 Web Audio 实时合成音阶/和弦/进行试听（柔和钢琴/拨弦/温暖合成）与完整 15 调号速查表及中英日三语界面；零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/circle-of-fifths', icon: CircleDot, keywords: ['circle of fifths', 'circle of fourths', 'key signatures', 'key signature chart', 'relative minor', 'parallel minor', 'music theory', 'diatonic chords', 'chord progressions', '五度圈', '四度圈', '调号表', '关系大小调', '同主音大小调', '调内和弦', '乐理工具', '升降号顺序', '五度圏', '四度圏', '調号', '調号表', '平行調', '同主音調', 'ダイアトニックコード'] },
       { id: 'interval-trainer', name: '音程查询与训练', description: '纯前端音程查询与听音辨音程训练工具（Interval Trainer / Music Intervals / 音程表）：支持双音选择与 3 八度交互式钢琴键位（C3–C6）点选，实时计算音程名称、半音数、度数、性质（纯/大/小/增/减）、单/复合音程、转位音程（互补至 9 度/12 半音）、十二平均律与纯律频率比及音分，内置小二度至纯十五度完整音程对照表与听感说明，提供 Web Audio 实时合成先后/反向/同时/组合试听（柔和钢琴/拨弦/温暖合成）与多难度听辨练习模式（自定义音程池、方向选择、固定根音、计分与连对数、快捷键及最近 10 题记录，仅内存），完整中英日三语界面；零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/interval-trainer', icon: AudioLines, keywords: ['interval trainer', 'music intervals', 'interval chart', 'ear training intervals', 'perfect fifth', 'major third', 'interval calculator', 'interval inversion', '音程表', '音程练习', '音程查询', '听音训练', '大三度', '纯五度', '纯四度', '音程转位', '复合音程', '音程', '音程一覧', '聴音トレーニング', '純五度', '長三度', 'インターバルトレーナー'] },
       { id: 'song-transposer', name: '歌曲移调（和弦移调）', description: '纯前端歌曲移调与变调夹换算工具（Song Transposer / Chord Transposer / 移調・コード移調）：将带和弦的歌词或简谱文本整体移调任意半音（-11 至 +11）并支持自动识别调性与目标调切换，同时兼容行上和弦行（自动保留歌词与空格对齐）与行内方括号 [C] 两种记法，支持升降号拼写（自动/升号/降号）与 ♯/♭ 符号切换，内置变调夹（Capo 0–11）实音调与指型调双向换算表（标注开放和弦友好调性并可一键应用）、和弦映射表、一键复制结果以及 Web Audio API 实时合成试听原主和弦与移调后主和弦（柔和钢琴/拨弦/温暖合成），完整中英日三语界面；内置示例均为公版曲目，零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/song-transposer', icon: ArrowUpDown, keywords: ['song transposer', 'chord transposer', 'transpose song', 'transpose chords', 'key transposer', 'capo chart', 'capo calculator', 'chord sheet transposer', '移调工具', '和弦移调', '歌曲移调', '变调夹', '变调夹换算', '吉他变调夹', '移調', 'コード移調', 'キー変更', 'カポ換算', 'カポタスト'] },
+      { id: 'ear-training', name: '练耳测试', description: '纯前端练耳与听音辨音训练工具（Ear Training / Pitch Test / 聴音トレーニング）：支持单音辨音名、双音辨音程、三和弦辨性质（大三/小三/减三/增三）三种模式与简单/中等/困难三档难度（动态控制音域与选项集），基于十二平均律（支持 A4=415/432/440/442 Hz 基准音）与 Web Audio API 实时合成钢琴音色，支持上行/下行/和声音程及分解/齐奏和弦播放、升降号拼写切换、参考音 A4 试听、得分/连对/最佳连对/正确率统计与最近 20 题内存历史回放，内置 2 八度交互式钢琴键盘辅助辨音（作答后自动高亮实际音符），支持快捷键（R 重听 / 1–9 作答 / Enter 下一题）与完整中英日三语界面；零外部音频、零网络请求、零持久化（不写入 localStorage）', path: '/misc/ear-training', icon: Ear, keywords: ['ear training', 'pitch test', 'perfect pitch test', 'interval ear training', 'chord ear training', 'music ear training', 'pitch recognition', '练耳', '练耳测试', '听音测试', '音感测试', '辨音训练', '视唱练耳', '听音辨音程', '听音辨和弦', '視唱練耳', '聴音', '聴音トレーニング', '絶対音感テスト', '音感トレーニング', 'イヤートレーニング'] },
     ],
   },
 ]

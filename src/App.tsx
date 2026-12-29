@@ -301,6 +301,7 @@ const ScaleFinder = lazy(() => import('./pages/misc/ScaleFinder'))
 const CircleOfFifths = lazy(() => import('./pages/misc/CircleOfFifths'))
 const IntervalTrainer = lazy(() => import('./pages/misc/IntervalTrainer'))
 const SongTransposer = lazy(() => import('./pages/misc/SongTransposer'))
+const EarTraining = lazy(() => import('./pages/misc/EarTraining'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -785,6 +786,7 @@ export default function App() {
         <Route path="/misc/circle-of-fifths" element={<CircleOfFifths />} />
         <Route path="/misc/interval-trainer" element={<IntervalTrainer />} />
         <Route path="/misc/song-transposer" element={<SongTransposer />} />
+        <Route path="/misc/ear-training" element={<EarTraining />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
