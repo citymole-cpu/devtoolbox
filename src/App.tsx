@@ -294,6 +294,7 @@ const DrumMachine = lazy(() => import('./pages/misc/DrumMachine'))
 const VirtualXylophone = lazy(() => import('./pages/misc/VirtualXylophone'))
 const VirtualUkulele = lazy(() => import('./pages/misc/VirtualUkulele'))
 const ChordFinder = lazy(() => import('./pages/misc/ChordFinder'))
+const TapTempo = lazy(() => import('./pages/misc/TapTempo'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -771,6 +772,7 @@ export default function App() {
         <Route path="/misc/virtual-xylophone" element={<VirtualXylophone />} />
         <Route path="/misc/virtual-ukulele" element={<VirtualUkulele />} />
         <Route path="/misc/chord-finder" element={<ChordFinder />} />
+        <Route path="/misc/tap-tempo" element={<TapTempo />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
