@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 456 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 457 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 456 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 457 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '456 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '457 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 456 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 457 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など456の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など457の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 456 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 457 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1411,6 +1411,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "ear-training": {
     "name": "Ear Training",
     "description": "Free client-side ear training and pitch recognition quiz. Practice single-note pitch naming, two-note intervals (ascending, descending, harmonic), and triad qualities (major, minor, diminished, augmented) across three difficulty tiers with adaptive ranges and option sets. Powered by 12-TET tuning (configurable A4: 415/432/440/442 Hz) and real-time Web Audio synthesized piano sound. Includes score, streak, best streak, accuracy tracking, 20-item in-memory history with replay, an interactive 2-octave piano helper keyboard (highlights answer notes after submitting), keyboard shortcuts (R replay, 1–9 answer, Enter next), and English/Chinese/Japanese UI. Zero external audio, zero uploads, and zero localStorage persistence."
+  },
+  "chord-progression-generator": {
+    "name": "Chord Progression Generator",
+    "description": "Free client-side chord progression generator with real-time Web Audio playback. Pick any major or natural minor key with automatic, sharp, or flat spelling and Unicode ♯/♭ glyphs. Includes 24 classic templates (Pop I–V–vi–IV, vi–IV–I–V, Royal Road IV–V–iii–vi, 8-bar Canon, Jazz ii–V–I, 12-Bar Blues, Mixolydian rock, lo-fi descending, and classical cadences), triad/7th voicing toggles, 4/8-bar random progression generator, clickable diatonic chord palette, bidirectional Roman numeral ↔ chord name converter, and one-click copy. Audition single chords or looped progressions (Soft Piano, Warm Pluck, Warm Pad; smooth voice leading or close root; block or arpeggio; BPM control & Space shortcut) with English/Chinese/Japanese UI, zero external audio, and zero localStorage persistence."
   },
   "age-calculator": {
     "name": "Age Calculator",
@@ -3237,6 +3241,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "ear-training": {
     "name": "聴音トレーニング（イヤートレーニング）",
     "description": "ブラウザだけで使える無料の聴音・音感トレーニングクイズ（Ear Training）。単音の音名当て、2音の音程（上行／下行／同時）、三和音の種類（長・短・減・増）の3モードと初級・中級・上級の3難易度に対応。平均律（A4=415/432/440/442 Hz 切替可）と Web Audio リアルタイム合成ピアノ音色を採用し、スコア・連続正解・最高記録・正答率、メモリ内20件の履歴と再再生、2オクターブのピアノ鍵盤ヘルパー（回答後に正解音をハイライト）、ショートカット（R 再再生／1–9 回答／Enter 次へ）、日英中3言語UIを搭載。外部音源・通信・localStorage 保存なし。"
+  },
+  "chord-progression-generator": {
+    "name": "コード進行ジェネレーター",
+    "description": "ブラウザだけで使える無料のコード進行ジェネレーター（Chord Progression Generator）。任意の長調・自然短調と臨時記号表記（自動／シャープ／フラット・♯／♭記号）に対応し、24種類の定番テンプレート（I–V–vi–IV、vi–IV–I–V、王道進行 IV–V–iii–vi、カノン進行、ジャズ ii–V–I、12小節ブルース、ロック進行、ローファイ下降、古典終止など）を収録。三和音／四和音切替、4／8小節ランダム生成、ダイアトニックコード試聴・追加、ローマ数字度数⇄コード名相互変換、ワンクリックコピー機能を搭載。Web Audio リアルタイム合成による単音・連続・ループ再生（3音色・スムーズ連結／密集形・ブロック／アルペジオ・BPM調整・Space ショートカット）と日英中3言語UIに対応。外部音源・通信・localStorage 保存なし。"
   },
   "age-calculator": {
     "name": "年齢計算機",
