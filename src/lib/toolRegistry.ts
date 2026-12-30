@@ -14,6 +14,7 @@ import {
   Shuffle,
   Maximize2,
   Camera,
+  Gamepad2,
   Layers,
   Feather,
   Printer,
@@ -698,6 +699,7 @@ export const categories: CategoryInfo[] = [
       { id: 'microphone-test', name: '麦克风测试', description: '纯前端在线麦克风测试工具（Microphone Test / Mic Test Online / マイクテスト）：基于浏览器 getUserMedia 与 Web Audio API 实时检测麦克风是否可用，提供实时波形示波器、RMS/峰值/峰值保持 dBFS 电平表、静音/正常/过载状态分级与过载计数、采样率/声道/输入延迟/处理状态诊断及设备标签自动脱敏展示，支持切换输入设备与回声消除/降噪/自动增益选项、最长 10 秒仅内存短时回放试听（停止或刷新立即释放），并内置权限拒绝/无设备/非 HTTPS 友好三语提示；零上传、零持久化（不写入 localStorage）', path: '/misc/microphone-test', icon: Mic, keywords: ['microphone test', 'mic test', 'test microphone online', 'check microphone', 'online mic test', 'microphone checker', 'mic level test', 'mic test playback', '麦克风测试', '话筒测试', '在线麦克风测试', '麦克风检测', '麦测试', '录音测试', '麦克风电平', 'マイクテスト', 'マイク確認', 'マイクチェック', 'オンラインマイクテスト'] },
       { id: 'webcam-test', name: '摄像头测试', description: '纯前端在线摄像头测试工具（Webcam Test / Camera Test Online / ウェブカメラテスト）：基于浏览器 getUserMedia 实时预览摄像头画面，显示实际分辨率、宽高比与像素数、实测帧率/帧间隔/抖动及 Rec.709 画面亮度五级判定，支持切换摄像头设备（标签与 ID 自动脱敏）、期望分辨率预设（自动/480p/720p/1080p/4K）、镜像翻转、九宫格辅助线与仅用户主动点击下载的本地 PNG 截图预览；内置权限拒绝/无设备/非 HTTPS/被占用三语友好提示，停止或刷新立即释放轨道；零上传、零持久化（不写入 localStorage）', path: '/misc/webcam-test', icon: Camera, keywords: ['webcam test', 'camera test', 'test webcam online', 'check camera', 'online camera test', 'webcam resolution test', 'webcam fps test', '摄像头测试', '摄像头检测', '在线摄像头测试', '电脑摄像头测试', '网页摄像头检测', 'ウェブカメラテスト', 'カメラ確認', 'カメラテスト', 'オンラインカメラテスト'] },
       { id: 'speaker-test', name: '扬声器与耳机测试', description: '纯前端在线扬声器与耳机测试工具（Speaker & Headphone Test / スピーカー・ヘッドホンテスト）：基于 Web Audio API 实时合成测试音，支持左声道/右声道/双声道单独与自动轮询（L→R→双声道）、20Hz–20kHz 对数扫频（含起止频率、时长、升降方向与实时曲线）、7 频段依次试听、14 个常用频点与对数连续调频、主音量与静音控制、双声道平衡调节及大音量听力安全提醒，提供正弦波/三角波切换与页内自检清单，完整中英日三语界面与不支持提示；零外部音频、零上传、零持久化（不写入 localStorage）', path: '/misc/speaker-test', icon: Volume2, keywords: ['speaker test', 'headphone test', 'left right speaker test', 'audio test online', 'stereo test', 'sound test', 'frequency sweep test', 'bass test', 'treble test', '扬声器测试', '耳机测试', '左右声道测试', '音响测试', '扫频测试', '低音测试', '高音测试', '立体声测试', 'スピーカーテスト', 'ヘッドホンテスト', 'イヤホンテスト', '左右チャンネルテスト', 'ステレオテスト', 'スイープテスト'] },
+      { id: 'gamepad-test', name: '手柄测试', description: '纯前端在线手柄测试工具（Gamepad Test / Controller Test / ゲームパッドテスト）：基于浏览器 Gamepad API 实时读取手柄连接状态、设备标识与映射类型，提供全部按键状态网格高亮与本次已测标记、双摇杆径向死区过滤与极坐标位置图（X/Y/幅度/角度/漂移排查）、左右扳机模拟量行程进度条、原始轴数值列表与多手柄插槽切换，支持可选短震测试与不支持/未唤醒友好三语提示；零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/gamepad-test', icon: Gamepad2, keywords: ['gamepad test', 'controller test', 'online gamepad test', 'joystick test', 'usb controller test', 'bluetooth controller test', 'analog stick test', 'stick drift test', 'trigger test', 'gamepad tester', 'controller button test', '手柄测试', '游戏手柄测试', '在线手柄测试', '摇杆测试', '摇杆漂移测试', '手柄按键测试', '扳机测试', 'ゲームパッドテスト', 'コントローラーテスト', 'ジョイスティックテスト', 'ゲームパッド確認', 'スティックドリフトテスト'] },
     ],
   },
 ]
