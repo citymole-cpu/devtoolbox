@@ -305,6 +305,7 @@ const EarTraining = lazy(() => import('./pages/misc/EarTraining'))
 const ChordProgressionGenerator = lazy(() => import('./pages/misc/ChordProgressionGenerator'))
 const GuitarFretboardTrainer = lazy(() => import('./pages/misc/GuitarFretboardTrainer'))
 const NoteFrequencyCalculator = lazy(() => import('./pages/misc/NoteFrequencyCalculator'))
+const VirtualBass = lazy(() => import('./pages/misc/VirtualBass'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -793,6 +794,7 @@ export default function App() {
         <Route path="/misc/chord-progression-generator" element={<ChordProgressionGenerator />} />
         <Route path="/misc/guitar-fretboard-trainer" element={<GuitarFretboardTrainer />} />
         <Route path="/misc/note-frequency-calculator" element={<NoteFrequencyCalculator />} />
+        <Route path="/misc/virtual-bass" element={<VirtualBass />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
