@@ -311,6 +311,7 @@ const OnlineVoiceRecorder = lazy(() => import('./pages/misc/OnlineVoiceRecorder'
 const VirtualViolin = lazy(() => import('./pages/misc/VirtualViolin'))
 const MicrophoneTest = lazy(() => import('./pages/misc/MicrophoneTest'))
 const WebcamTest = lazy(() => import('./pages/misc/WebcamTest'))
+const SpeakerTest = lazy(() => import('./pages/misc/SpeakerTest'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -805,6 +806,7 @@ export default function App() {
         <Route path="/misc/virtual-violin" element={<VirtualViolin />} />
         <Route path="/misc/microphone-test" element={<MicrophoneTest />} />
         <Route path="/misc/webcam-test" element={<WebcamTest />} />
+        <Route path="/misc/speaker-test" element={<SpeakerTest />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
