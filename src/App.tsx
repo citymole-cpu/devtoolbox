@@ -294,6 +294,7 @@ const DrumMachine = lazy(() => import('./pages/misc/DrumMachine'))
 const VirtualXylophone = lazy(() => import('./pages/misc/VirtualXylophone'))
 const VirtualUkulele = lazy(() => import('./pages/misc/VirtualUkulele'))
 const ChordFinder = lazy(() => import('./pages/misc/ChordFinder'))
+const ChordIdentifier = lazy(() => import('./pages/misc/ChordIdentifier'))
 const TapTempo = lazy(() => import('./pages/misc/TapTempo'))
 const VirtualHarmonica = lazy(() => import('./pages/misc/VirtualHarmonica'))
 const VirtualKalimba = lazy(() => import('./pages/misc/VirtualKalimba'))
@@ -785,6 +786,7 @@ export default function App() {
         <Route path="/misc/virtual-xylophone" element={<VirtualXylophone />} />
         <Route path="/misc/virtual-ukulele" element={<VirtualUkulele />} />
         <Route path="/misc/chord-finder" element={<ChordFinder />} />
+        <Route path="/misc/chord-identifier" element={<ChordIdentifier />} />
         <Route path="/misc/tap-tempo" element={<TapTempo />} />
         <Route path="/misc/virtual-harmonica" element={<VirtualHarmonica />} />
         <Route path="/misc/virtual-kalimba" element={<VirtualKalimba />} />
