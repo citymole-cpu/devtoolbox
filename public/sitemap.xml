@@ -1271,6 +1271,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/note-frequency-calculator/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/one-rep-max-calculator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
