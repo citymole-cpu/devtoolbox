@@ -324,6 +324,7 @@ const MousePollingRateTest = lazy(() => import('./pages/misc/MousePollingRateTes
 const ScrollWheelTest = lazy(() => import('./pages/misc/ScrollWheelTest'))
 const KeyboardGhostingTest = lazy(() => import('./pages/misc/KeyboardGhostingTest'))
 const MouseDpiTest = lazy(() => import('./pages/misc/MouseDpiTest'))
+const MonitorTest = lazy(() => import('./pages/misc/MonitorTest'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -831,6 +832,7 @@ export default function App() {
         <Route path="/misc/scroll-wheel-test" element={<ScrollWheelTest />} />
         <Route path="/misc/keyboard-ghosting-test" element={<KeyboardGhostingTest />} />
         <Route path="/misc/mouse-dpi-test" element={<MouseDpiTest />} />
+        <Route path="/misc/monitor-test" element={<MonitorTest />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
