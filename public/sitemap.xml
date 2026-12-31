@@ -1641,6 +1641,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/spacebar-counter/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/speaker-test/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

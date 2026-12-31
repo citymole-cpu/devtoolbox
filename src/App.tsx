@@ -316,6 +316,7 @@ const GamepadTest = lazy(() => import('./pages/misc/GamepadTest'))
 const DeadPixelTest = lazy(() => import('./pages/misc/DeadPixelTest'))
 const RefreshRateTest = lazy(() => import('./pages/misc/RefreshRateTest'))
 const TouchScreenTest = lazy(() => import('./pages/misc/TouchScreenTest'))
+const SpacebarCounter = lazy(() => import('./pages/misc/SpacebarCounter'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -815,6 +816,7 @@ export default function App() {
         <Route path="/misc/dead-pixel-test" element={<DeadPixelTest />} />
         <Route path="/misc/refresh-rate-test" element={<RefreshRateTest />} />
         <Route path="/misc/touch-screen-test" element={<TouchScreenTest />} />
+        <Route path="/misc/spacebar-counter" element={<SpacebarCounter />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
