@@ -3,26 +3,35 @@ import { ToolPage } from '../../components/ToolPage'
 import { useI18n } from '../../components/I18nProvider'
 import type { Language } from '../../lib/i18n'
 import {
+  DEFAULT_PAN_DURATION_SEC,
+  DEFAULT_PAN_FREQUENCY_HZ,
+  DEFAULT_PHASE_FREQUENCY_HZ,
   DEFAULT_SWEEP_DURATION_SEC,
   DEFAULT_TEST_FREQUENCY_HZ,
   DEFAULT_VOLUME,
   FREQUENCY_BANDS,
   FREQUENCY_PRESETS,
   MAX_FREQUENCY_HZ,
+  MAX_PAN_DURATION_SEC,
   MAX_SWEEP_DURATION_SEC,
   MIN_FREQUENCY_HZ,
+  MIN_PAN_DURATION_SEC,
   MIN_SWEEP_DURATION_SEC,
   SAFE_VOLUME_WARNING_THRESHOLD,
   type FrequencyBandKey,
+  type PanSweepDirection,
+  type PhasePolarity,
   type StereoChannel,
   type SweepDirection,
   type TestToneStep,
   type ToneWaveform,
   buildLogSweepPoints,
   calculateChannelGains,
+  calculateStereoPanGains,
   clampBalance,
   clampFrequency,
   clampGain,
+  clampPanDuration,
   clampSweepDuration,
   formatFrequency,
   frequencyToSlider,
@@ -30,6 +39,8 @@ import {
   generateBandCheckSequence,
   generateChannelSequence,
   getFrequencyBand,
+  getPanPositionAtProgress,
+  getRightPhaseMultiplier,
   getSweepFrequencyAtTime,
   isWebAudioSupported,
   normalizeSweepConfig,
@@ -38,6 +49,7 @@ import {
 import {
   Activity,
   AlertTriangle,
+  ArrowLeftRight,
   CheckCircle2,
   Headphones,
   HelpCircle,
@@ -50,15 +62,16 @@ import {
   VolumeX,
 } from 'lucide-react'
 
-type PlaybackMode = 'idle' | 'tone' | 'channel-seq' | 'band-seq' | 'sweep'
+type PlaybackMode = 'idle' | 'tone' | 'channel-seq' | 'band-seq' | 'sweep' | 'pan-sweep' | 'phase'
 
-type CheckItemKey = 'left' | 'right' | 'stereo' | 'bass' | 'treble' | 'clean'
+type CheckItemKey = 'left' | 'right' | 'stereo' | 'phase' | 'pan' | 'bass' | 'treble' | 'clean'
 
 interface AudioRig {
   ctx: AudioContext
   osc: OscillatorNode
   leftGain: GainNode
   rightGain: GainNode
+  rightPhaseGain: GainNode
   merger: ChannelMergerNode
 }
 
@@ -75,6 +88,30 @@ interface LocaleText {
   statusPlayingChannelSeq: string
   statusPlayingBandSeq: string
   statusPlayingSweep: string
+  statusPlayingPanSweep: string
+  statusPlayingPhase: string
+  headphoneSectionTitle: string
+  headphoneSectionDesc: string
+  phaseTitle: string
+  phaseDesc: string
+  phaseInBtn: string
+  phaseOutBtn: string
+  phaseInBadge: string
+  phaseOutBadge: string
+  phaseTip: string
+  panSweepTitle: string
+  panSweepDesc: string
+  panDurationLabel: string
+  panDirectionLabel: string
+  panDirPingPong: string
+  panDirLtr: string
+  panDirRtl: string
+  panStartBtn: string
+  panStopBtn: string
+  panPositionLabel: string
+  panLeftShort: string
+  panCenterShort: string
+  panRightShort: string
   leftChannel: string
   rightChannel: string
   bothChannels: string
@@ -148,6 +185,30 @@ const LOCALES: Record<Language, LocaleText> = {
     statusPlayingChannelSeq: '声道轮询中',
     statusPlayingBandSeq: '频段轮询中',
     statusPlayingSweep: '对数扫频中',
+    statusPlayingPanSweep: '声像平移中',
+    statusPlayingPhase: '相位极性测试中',
+    headphoneSectionTitle: '耳机声像平移与相位极性检测',
+    headphoneSectionDesc: '专为耳机/入耳式耳塞设计的进阶检查：确认左右单元相位是否一致、声像平移是否顺滑居中。',
+    phaseTitle: '相位极性测试（同相 / 反相）',
+    phaseDesc: '切换右声道 180° 反相。正常耳机在“同相”下声音紧实集中于头中，“反相”下会变空洞发散。',
+    phaseInBtn: '播放同相 In-Phase',
+    phaseOutBtn: '播放反相 Out-of-Phase',
+    phaseInBadge: '同相 0°',
+    phaseOutBadge: '反相 180°',
+    phaseTip: '提示：切换时保持音量适中。若“反相”听起来反而更居中，可能存在线材/单元反接。',
+    panSweepTitle: '左右声像平移测试（L ↔ R）',
+    panSweepDesc: '采用等功率平移曲线让测试音在左、中、右之间平滑移动，检查有无偏音或断点。',
+    panDurationLabel: '平移时长',
+    panDirectionLabel: '移动方向',
+    panDirPingPong: 'L → R → L 往返',
+    panDirLtr: '左 → 右',
+    panDirRtl: '右 → 左',
+    panStartBtn: '开始平移',
+    panStopBtn: '停止平移',
+    panPositionLabel: '当前声像位置',
+    panLeftShort: '左 L',
+    panCenterShort: '中 C',
+    panRightShort: '右 R',
     leftChannel: '左声道 L',
     rightChannel: '右声道 R',
     bothChannels: '双声道 L+R',
@@ -201,6 +262,8 @@ const LOCALES: Record<Language, LocaleText> = {
       left: '左声道 L 清晰发声',
       right: '右声道 R 清晰发声',
       stereo: '双声道居中、无明显偏音',
+      phase: '同相声像集中，反相明显发散',
+      pan: 'L ↔ R 平移过程顺滑、音量均匀',
       bass: '低频（40–120 Hz）饱满无破音',
       treble: '高频（8–16 kHz）细腻不刺耳',
       clean: '全频段扫频无共振/咔哒杂音',
@@ -253,6 +316,33 @@ const LOCALES: Record<Language, LocaleText> = {
     statusPlayingChannelSeq: 'Channel Sequence',
     statusPlayingBandSeq: 'Band Check',
     statusPlayingSweep: 'Log Sweep',
+    statusPlayingPanSweep: 'Pan Sweep',
+    statusPlayingPhase: 'Phase Test',
+    headphoneSectionTitle: 'Headphone Soundstage & Phase Check',
+    headphoneSectionDesc:
+      'Advanced checks for headphones and earphones: verify driver polarity consistency and smooth stereo centering.',
+    phaseTitle: 'Phase / Polarity Test (In-Phase vs Out-of-Phase)',
+    phaseDesc:
+      'Inverts the right channel by 180°. In-phase audio should focus tightly in the center of your head; out-of-phase sounds wide and hollow.',
+    phaseInBtn: 'Play In-Phase',
+    phaseOutBtn: 'Play Out-of-Phase',
+    phaseInBadge: 'In-Phase 0°',
+    phaseOutBadge: 'Out-of-Phase 180°',
+    phaseTip: 'Tip: Keep volume moderate. If out-of-phase sounds more centered, wiring or a driver may be reversed.',
+    panSweepTitle: 'Stereo Pan Sweep (L ↔ R)',
+    panSweepDesc:
+      'Uses an equal-power panning curve to glide a test tone smoothly across left, center, and right to expose imbalance or dropouts.',
+    panDurationLabel: 'Pan Duration',
+    panDirectionLabel: 'Pan Direction',
+    panDirPingPong: 'L → R → L Loop',
+    panDirLtr: 'Left → Right',
+    panDirRtl: 'Right → Left',
+    panStartBtn: 'Start Pan Sweep',
+    panStopBtn: 'Stop Pan Sweep',
+    panPositionLabel: 'Current Pan Position',
+    panLeftShort: 'L',
+    panCenterShort: 'C',
+    panRightShort: 'R',
     leftChannel: 'Left L',
     rightChannel: 'Right R',
     bothChannels: 'Stereo L+R',
@@ -308,6 +398,8 @@ const LOCALES: Record<Language, LocaleText> = {
       left: 'Left channel (L) is clear',
       right: 'Right channel (R) is clear',
       stereo: 'Stereo image is centered',
+      phase: 'In-phase is focused; out-of-phase sounds wide/hollow',
+      pan: 'L ↔ R pan sweep moves smoothly with even loudness',
       bass: 'Bass (40–120 Hz) is clean without distortion',
       treble: 'Treble (8–16 kHz) is clear and smooth',
       clean: 'Sweep has no rattling or buzzing',
@@ -360,6 +452,33 @@ const LOCALES: Record<Language, LocaleText> = {
     statusPlayingChannelSeq: 'チャンネル順次再生',
     statusPlayingBandSeq: '帯域チェック中',
     statusPlayingSweep: '対数スイープ中',
+    statusPlayingPanSweep: 'パンスイープ中',
+    statusPlayingPhase: '位相テスト中',
+    headphoneSectionTitle: 'ヘッドホン定位・位相チェック',
+    headphoneSectionDesc:
+      'ヘッドホン／イヤホン向けの追加診断：左右ドライバーの位相一致や、定位移動の滑らかさを確認できます。',
+    phaseTitle: '位相・極性テスト（同相 / 逆相）',
+    phaseDesc:
+      '右チャンネルを 180° 反転させて再生します。正常なら同相は頭の中央に締まって聞こえ、逆相は広がって中抜けに聞こえます。',
+    phaseInBtn: '同相を再生 In-Phase',
+    phaseOutBtn: '逆相を再生 Out-of-Phase',
+    phaseInBadge: '同相 0°',
+    phaseOutBadge: '逆相 180°',
+    phaseTip: 'ヒント：適度な音量でお試しください。逆相の方が中央に聞こえる場合は配線やユニットの極性反転が疑われます。',
+    panSweepTitle: '左右パンスイープ（L ↔ R）',
+    panSweepDesc:
+      '等パワーパン曲線でテスト音を左・中央・右へ滑らかに移動し、偏りや音量ムラ・途切れを確認します。',
+    panDurationLabel: '移動時間',
+    panDirectionLabel: '移動方向',
+    panDirPingPong: 'L → R → L 往復',
+    panDirLtr: '左 → 右',
+    panDirRtl: '右 → 左',
+    panStartBtn: 'パンスイープ開始',
+    panStopBtn: 'パンスイープ停止',
+    panPositionLabel: '現在の定位',
+    panLeftShort: '左 L',
+    panCenterShort: '中央 C',
+    panRightShort: '右 R',
     leftChannel: '左 L',
     rightChannel: '右 R',
     bothChannels: 'ステレオ L+R',
@@ -413,6 +532,8 @@ const LOCALES: Record<Language, LocaleText> = {
       left: '左チャンネル (L) が正常に鳴る',
       right: '右チャンネル (R) が正常に鳴る',
       stereo: '中央定位が自然で偏りがない',
+      phase: '同相は中央に集中し、逆相は広がって聞こえる',
+      pan: 'L ↔ R のパン移動が滑らかで音量が均一',
       bass: '低音 (40–120 Hz) に音割れがない',
       treble: '高音 (8–16 kHz) がクリアに聞こえる',
       clean: 'スイープ時にビビり・ノイズがない',
@@ -454,6 +575,8 @@ const DEFAULT_CHECKLIST: Record<CheckItemKey, boolean> = {
   left: false,
   right: false,
   stereo: false,
+  phase: false,
+  pan: false,
   bass: false,
   treble: false,
   clean: false,
@@ -482,6 +605,12 @@ export default function SpeakerTest() {
   const [sweepDirection, setSweepDirection] = useState<SweepDirection>('up')
   const [sweepProgress, setSweepProgress] = useState<number>(0)
 
+  const [phasePolarity, setPhasePolarity] = useState<PhasePolarity>('in-phase')
+  const [panDurationSec, setPanDurationSec] = useState<number>(DEFAULT_PAN_DURATION_SEC)
+  const [panDirection, setPanDirection] = useState<PanSweepDirection>('ping-pong')
+  const [panPosition, setPanPosition] = useState<number>(0)
+  const [panProgress, setPanProgress] = useState<number>(0)
+
   const [sequenceIndex, setSequenceIndex] = useState<number>(0)
   const [sequenceTotal, setSequenceTotal] = useState<number>(0)
 
@@ -492,10 +621,18 @@ export default function SpeakerTest() {
   const timersRef = useRef<number[]>([])
   const rafRef = useRef<number | null>(null)
   const sweepMetaRef = useRef<{ startedAtMs: number; config: ReturnType<typeof normalizeSweepConfig> } | null>(null)
+  const panMetaRef = useRef<{ startedAtMs: number; durationSec: number; direction: PanSweepDirection } | null>(null)
+  const volumeRef = useRef<number>(volume)
+  const mutedRef = useRef<boolean>(muted)
+  volumeRef.current = volume
+  mutedRef.current = muted
 
   const gains = useMemo(
-    () => calculateChannelGains(selectedChannel, volume, { muted, balance }),
-    [selectedChannel, volume, muted, balance]
+    () =>
+      mode === 'pan-sweep'
+        ? calculateStereoPanGains(panPosition, volume, { muted })
+        : calculateChannelGains(selectedChannel, volume, { muted, balance }),
+    [mode, panPosition, selectedChannel, volume, muted, balance]
   )
 
   const sweepConfig = useMemo(
@@ -528,13 +665,14 @@ export default function SpeakerTest() {
       rafRef.current = null
     }
     sweepMetaRef.current = null
+    panMetaRef.current = null
   }, [])
 
   const stopAudioRig = useCallback((immediate = false) => {
     const rig = rigRef.current
     rigRef.current = null
     if (!rig) return
-    const { ctx, osc, leftGain, rightGain, merger } = rig
+    const { ctx, osc, leftGain, rightGain, rightPhaseGain, merger } = rig
     try {
       const now = ctx.currentTime
       leftGain.gain.cancelScheduledValues(now)
@@ -548,6 +686,7 @@ export default function SpeakerTest() {
         osc.disconnect()
         leftGain.disconnect()
         rightGain.disconnect()
+        rightPhaseGain.disconnect()
         merger.disconnect()
       } else {
         leftGain.gain.setTargetAtTime(0, now, 0.015)
@@ -558,6 +697,7 @@ export default function SpeakerTest() {
             osc.disconnect()
             leftGain.disconnect()
             rightGain.disconnect()
+            rightPhaseGain.disconnect()
             merger.disconnect()
           } catch {
             // Safe cleanup
@@ -574,6 +714,8 @@ export default function SpeakerTest() {
     stopAudioRig(false)
     setMode('idle')
     setSweepProgress(0)
+    setPanProgress(0)
+    setPanPosition(0)
     setSequenceIndex(0)
     setSequenceTotal(0)
     setDisplayFreqHz(frequencyHz)
@@ -606,6 +748,7 @@ export default function SpeakerTest() {
       targetVolume?: number
       targetMuted?: boolean
       targetBalance?: number
+      targetPhase?: PhasePolarity
     }): AudioRig | null => {
       const ctx = getOrCreateContext()
       if (!ctx) return null
@@ -623,6 +766,7 @@ export default function SpeakerTest() {
 
       const leftGain = ctx.createGain()
       const rightGain = ctx.createGain()
+      const rightPhaseGain = ctx.createGain()
       const merger = ctx.createChannelMerger(2)
 
       const now = ctx.currentTime
@@ -630,16 +774,18 @@ export default function SpeakerTest() {
       rightGain.gain.setValueAtTime(0, now)
       leftGain.gain.setTargetAtTime(g.left, now, RAMP_TC_SEC)
       rightGain.gain.setTargetAtTime(g.right, now, RAMP_TC_SEC)
+      rightPhaseGain.gain.setValueAtTime(getRightPhaseMultiplier(params.targetPhase ?? 'in-phase', params.channel), now)
 
       osc.connect(leftGain)
       osc.connect(rightGain)
+      rightGain.connect(rightPhaseGain)
       leftGain.connect(merger, 0, 0)
-      rightGain.connect(merger, 0, 1)
+      rightPhaseGain.connect(merger, 0, 1)
       merger.connect(ctx.destination)
 
       osc.start(now)
 
-      const rig: AudioRig = { ctx, osc, leftGain, rightGain, merger }
+      const rig: AudioRig = { ctx, osc, leftGain, rightGain, rightPhaseGain, merger }
       rigRef.current = rig
       return rig
     },
@@ -648,12 +794,21 @@ export default function SpeakerTest() {
 
   // Live update gain when volume / mute / balance / channel changes during active playback
   useEffect(() => {
+    if (mode === 'pan-sweep') return
     const rig = rigRef.current
     if (!rig || rig.ctx.state === 'closed') return
     const now = rig.ctx.currentTime
     rig.leftGain.gain.setTargetAtTime(gains.left, now, RAMP_TC_SEC)
     rig.rightGain.gain.setTargetAtTime(gains.right, now, RAMP_TC_SEC)
-  }, [gains.left, gains.right])
+  }, [mode, gains.left, gains.right])
+
+  // Live update right channel polarity during phase test
+  useEffect(() => {
+    const rig = rigRef.current
+    if (!rig || rig.ctx.state === 'closed') return
+    const mult = mode === 'phase' ? getRightPhaseMultiplier(phasePolarity, 'both') : 1
+    rig.rightPhaseGain.gain.setTargetAtTime(mult, rig.ctx.currentTime, 0.01)
+  }, [mode, phasePolarity])
 
   // Live update oscillator waveform
   useEffect(() => {
@@ -844,6 +999,101 @@ export default function SpeakerTest() {
     stopAudioRig,
   ])
 
+  const handlePlayPhaseTest = useCallback(
+    (nextPolarity: PhasePolarity) => {
+      if (mode === 'phase' && phasePolarity === nextPolarity) {
+        stopAll()
+        return
+      }
+      setPhasePolarity(nextPolarity)
+      if (mode === 'phase' && rigRef.current && rigRef.current.ctx.state !== 'closed') {
+        const mult = getRightPhaseMultiplier(nextPolarity, 'both')
+        rigRef.current.rightPhaseGain.gain.setTargetAtTime(mult, rigRef.current.ctx.currentTime, 0.01)
+        return
+      }
+      clearScheduled()
+      setSelectedChannel('both')
+      setDisplayFreqHz(DEFAULT_PHASE_FREQUENCY_HZ)
+      setSweepProgress(0)
+      setPanProgress(0)
+      setPanPosition(0)
+      setSequenceIndex(0)
+      setSequenceTotal(0)
+      setMode('phase')
+      startRig({
+        channel: 'both',
+        freqHz: DEFAULT_PHASE_FREQUENCY_HZ,
+        waveform,
+        targetBalance: 0,
+        targetPhase: nextPolarity,
+      })
+    },
+    [mode, phasePolarity, stopAll, clearScheduled, startRig, waveform]
+  )
+
+  const handleTogglePanSweep = useCallback(() => {
+    if (mode === 'pan-sweep') {
+      stopAll()
+      return
+    }
+    clearScheduled()
+    const safeDuration = clampPanDuration(panDurationSec, DEFAULT_PAN_DURATION_SEC)
+    const initialPan = getPanPositionAtProgress(0, panDirection)
+    setSelectedChannel('both')
+    setDisplayFreqHz(DEFAULT_PAN_FREQUENCY_HZ)
+    setSweepProgress(0)
+    setSequenceIndex(0)
+    setSequenceTotal(0)
+    setPanPosition(initialPan)
+    setPanProgress(0)
+
+    const rig = startRig({
+      channel: 'both',
+      freqHz: DEFAULT_PAN_FREQUENCY_HZ,
+      waveform,
+      targetBalance: 0,
+      targetPhase: 'in-phase',
+    })
+    if (!rig) return
+
+    const initGains = calculateStereoPanGains(initialPan, volumeRef.current, { muted: mutedRef.current })
+    const startNow = rig.ctx.currentTime
+    rig.leftGain.gain.setValueAtTime(initGains.left, startNow)
+    rig.rightGain.gain.setValueAtTime(initGains.right, startNow)
+
+    setMode('pan-sweep')
+    panMetaRef.current = {
+      startedAtMs: performance.now(),
+      durationSec: safeDuration,
+      direction: panDirection,
+    }
+
+    const tick = () => {
+      const meta = panMetaRef.current
+      const activeRig = rigRef.current
+      if (!meta || !activeRig || activeRig.ctx.state === 'closed') return
+      const elapsedSec = (performance.now() - meta.startedAtMs) / 1000
+      const ratio = Math.min(1, Math.max(0, elapsedSec / meta.durationSec))
+      const pan = getPanPositionAtProgress(ratio, meta.direction)
+      const g = calculateStereoPanGains(pan, volumeRef.current, { muted: mutedRef.current })
+      const now = activeRig.ctx.currentTime
+      activeRig.leftGain.gain.setTargetAtTime(g.left, now, 0.015)
+      activeRig.rightGain.gain.setTargetAtTime(g.right, now, 0.015)
+      setPanProgress(ratio)
+      setPanPosition(pan)
+      if (ratio >= 1) {
+        panMetaRef.current = null
+        stopAudioRig(false)
+        setMode('idle')
+        setPanPosition(0)
+        setPanProgress(0)
+        return
+      }
+      rafRef.current = window.requestAnimationFrame(tick)
+    }
+    rafRef.current = window.requestAnimationFrame(tick)
+  }, [mode, stopAll, clearScheduled, panDurationSec, panDirection, startRig, waveform, stopAudioRig])
+
   const sliderPos = useMemo(() => frequencyToSlider(frequencyHz), [frequencyHz])
   const outputDbValue = useMemo(() => {
     const peak = Math.max(gains.left, gains.right)
@@ -860,6 +1110,10 @@ export default function SpeakerTest() {
         return t.statusPlayingBandSeq
       case 'sweep':
         return t.statusPlayingSweep
+      case 'pan-sweep':
+        return t.statusPlayingPanSweep
+      case 'phase':
+        return t.statusPlayingPhase
       default:
         return t.statusIdle
     }
@@ -888,7 +1142,7 @@ export default function SpeakerTest() {
     return { w, h, padX, padY, innerW, innerH, path, dotX, dotY }
   }, [sweepCurvePoints, sweepProgress, mode, displayFreqHz, sweepConfig.startHz])
 
-  const checklistKeys: CheckItemKey[] = ['left', 'right', 'stereo', 'bass', 'treble', 'clean']
+  const checklistKeys: CheckItemKey[] = ['left', 'right', 'stereo', 'phase', 'pan', 'bass', 'treble', 'clean']
 
   return (
     <ToolPage>
@@ -1258,6 +1512,160 @@ export default function SpeakerTest() {
               )}
               {t.playAutoSequence}
             </button>
+          </div>
+        </section>
+
+        {/* Headphone Soundstage & Phase Check Card */}
+        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 shadow-sm">
+          <div className="mb-4">
+            <h2 className="text-base font-semibold flex items-center gap-2">
+              <Headphones className="w-4 h-4 text-brand-500" />
+              {t.headphoneSectionTitle}
+            </h2>
+            <p className="text-sm text-gray-500 dark:text-gray-400 mt-0.5">{t.headphoneSectionDesc}</p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            {/* Phase / Polarity Test */}
+            <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50/60 dark:bg-gray-950/40 p-4 flex flex-col gap-3">
+              <div className="flex items-start justify-between gap-2">
+                <div>
+                  <h3 className="text-sm font-semibold">{t.phaseTitle}</h3>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5 leading-relaxed">{t.phaseDesc}</p>
+                </div>
+                <span
+                  className={`flex-shrink-0 rounded-full px-2 py-0.5 text-[11px] font-mono font-medium ${
+                    mode === 'phase' && phasePolarity === 'out-of-phase'
+                      ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                      : 'bg-brand-100 text-brand-700 dark:bg-brand-950/60 dark:text-brand-300'
+                  }`}
+                >
+                  {phasePolarity === 'out-of-phase' ? t.phaseOutBadge : t.phaseInBadge}
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button
+                  type="button"
+                  disabled={!supported}
+                  onClick={() => handlePlayPhaseTest('in-phase')}
+                  className={`inline-flex items-center justify-center gap-2 rounded-xl border px-3 py-2.5 text-sm font-medium transition-all disabled:opacity-40 ${
+                    mode === 'phase' && phasePolarity === 'in-phase'
+                      ? 'border-brand-600 bg-brand-600 text-white shadow-sm'
+                      : 'border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 hover:border-brand-400'
+                  }`}
+                >
+                  {mode === 'phase' && phasePolarity === 'in-phase' ? (
+                    <Square className="w-3.5 h-3.5 fill-current" />
+                  ) : (
+                    <Play className="w-3.5 h-3.5" />
+                  )}
+                  {t.phaseInBtn}
+                </button>
+                <button
+                  type="button"
+                  disabled={!supported}
+                  onClick={() => handlePlayPhaseTest('out-of-phase')}
+                  className={`inline-flex items-center justify-center gap-2 rounded-xl border px-3 py-2.5 text-sm font-medium transition-all disabled:opacity-40 ${
+                    mode === 'phase' && phasePolarity === 'out-of-phase'
+                      ? 'border-amber-600 bg-amber-600 text-white shadow-sm'
+                      : 'border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 hover:border-amber-400'
+                  }`}
+                >
+                  {mode === 'phase' && phasePolarity === 'out-of-phase' ? (
+                    <Square className="w-3.5 h-3.5 fill-current" />
+                  ) : (
+                    <Play className="w-3.5 h-3.5" />
+                  )}
+                  {t.phaseOutBtn}
+                </button>
+              </div>
+
+              <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">{t.phaseTip}</p>
+            </div>
+
+            {/* Stereo Pan Sweep */}
+            <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50/60 dark:bg-gray-950/40 p-4 flex flex-col gap-3">
+              <div className="flex items-start justify-between gap-2">
+                <div>
+                  <h3 className="text-sm font-semibold flex items-center gap-1.5">
+                    <ArrowLeftRight className="w-4 h-4 text-brand-500" />
+                    {t.panSweepTitle}
+                  </h3>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5 leading-relaxed">{t.panSweepDesc}</p>
+                </div>
+                <button
+                  type="button"
+                  disabled={!supported}
+                  onClick={handleTogglePanSweep}
+                  className={`flex-shrink-0 inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-medium text-white transition-colors disabled:opacity-40 ${
+                    mode === 'pan-sweep' ? 'bg-red-600 hover:bg-red-700' : 'bg-brand-600 hover:bg-brand-700'
+                  }`}
+                >
+                  {mode === 'pan-sweep' ? <Square className="w-3 h-3 fill-current" /> : <Play className="w-3 h-3" />}
+                  {mode === 'pan-sweep' ? t.panStopBtn : t.panStartBtn}
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <label className="flex flex-col gap-1 text-xs font-medium text-gray-600 dark:text-gray-400">
+                  {t.panDurationLabel} ({panDurationSec} {t.secondsUnit})
+                  <input
+                    type="range"
+                    min={MIN_PAN_DURATION_SEC}
+                    max={MAX_PAN_DURATION_SEC}
+                    step={1}
+                    value={panDurationSec}
+                    onChange={e => setPanDurationSec(clampPanDuration(e.target.value, DEFAULT_PAN_DURATION_SEC))}
+                    className="mt-1 w-full accent-brand-600"
+                  />
+                </label>
+                <label className="flex flex-col gap-1 text-xs font-medium text-gray-600 dark:text-gray-400">
+                  {t.panDirectionLabel}
+                  <select
+                    value={panDirection}
+                    onChange={e =>
+                      setPanDirection(
+                        e.target.value === 'left-to-right' || e.target.value === 'right-to-left'
+                          ? e.target.value
+                          : 'ping-pong'
+                      )
+                    }
+                    className="rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 px-2.5 py-1 text-xs font-medium text-gray-900 dark:text-gray-100"
+                  >
+                    <option value="ping-pong">{t.panDirPingPong}</option>
+                    <option value="left-to-right">{t.panDirLtr}</option>
+                    <option value="right-to-left">{t.panDirRtl}</option>
+                  </select>
+                </label>
+              </div>
+
+              {/* Live Pan Indicator Bar */}
+              <div className="pt-1">
+                <div className="flex items-center justify-between text-[11px] font-mono text-gray-500 dark:text-gray-400 mb-1.5">
+                  <span>{t.panLeftShort}</span>
+                  <span>
+                    {t.panPositionLabel}:{' '}
+                    {panPosition === 0
+                      ? t.panCenterShort
+                      : panPosition < 0
+                        ? `L ${Math.round(Math.abs(panPosition) * 100)}%`
+                        : `R ${Math.round(panPosition * 100)}%`}
+                    {mode === 'pan-sweep' ? ` (${Math.round(panProgress * 100)}%)` : ''}
+                  </span>
+                  <span>{t.panRightShort}</span>
+                </div>
+                <div className="relative h-3 rounded-full bg-gray-200 dark:bg-gray-800 overflow-hidden">
+                  <div className="absolute inset-y-0 left-1/2 w-px bg-gray-400/60 dark:bg-gray-600" />
+                  <div
+                    className={`absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-3.5 h-3.5 rounded-full border-2 border-white dark:border-gray-900 transition-all duration-75 ${
+                      mode === 'pan-sweep' ? 'bg-emerald-500' : 'bg-brand-600'
+                    }`}
+                    style={{ left: `${((panPosition + 1) / 2) * 100}%` }}
+                  />
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 

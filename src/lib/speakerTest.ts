@@ -9,6 +9,10 @@ export type ToneWaveform = 'sine' | 'triangle'
 
 export type SweepDirection = 'up' | 'down'
 
+export type PhasePolarity = 'in-phase' | 'out-of-phase'
+
+export type PanSweepDirection = 'left-to-right' | 'right-to-left' | 'ping-pong'
+
 export type FrequencyBandKey =
   | 'sub-bass'
   | 'bass'
@@ -88,6 +92,20 @@ export const DEFAULT_SWEEP_DURATION_SEC = 10
 export const MIN_BALANCE = -1
 export const MAX_BALANCE = 1
 
+export const MIN_PAN_DURATION_SEC = 2
+export const MAX_PAN_DURATION_SEC = 20
+export const DEFAULT_PAN_DURATION_SEC = 6
+export const DEFAULT_PHASE_FREQUENCY_HZ = 440
+export const DEFAULT_PAN_FREQUENCY_HZ = 440
+
+export interface PanSweepPoint {
+  progress: number
+  timeSec: number
+  pan: number
+  leftGain: number
+  rightGain: number
+}
+
 export const FREQUENCY_BANDS: ReadonlyArray<FrequencyBandInfo> = [
   { key: 'sub-bass', minHz: 20, maxHz: 60, centerHz: 40 },
   { key: 'bass', minHz: 60, maxHz: 250, centerHz: 120 },
@@ -153,6 +171,139 @@ export function clampSweepDuration(value: unknown, fallback: number = DEFAULT_SW
       ? Math.min(MAX_SWEEP_DURATION_SEC, Math.max(MIN_SWEEP_DURATION_SEC, fallback))
       : DEFAULT_SWEEP_DURATION_SEC
   return clampNumber(value, MIN_SWEEP_DURATION_SEC, MAX_SWEEP_DURATION_SEC, safeFallback)
+}
+
+export function clampPanDuration(value: unknown, fallback: number = DEFAULT_PAN_DURATION_SEC): number {
+  const safeFallback =
+    typeof fallback === 'number' && Number.isFinite(fallback)
+      ? Math.min(MAX_PAN_DURATION_SEC, Math.max(MIN_PAN_DURATION_SEC, fallback))
+      : DEFAULT_PAN_DURATION_SEC
+  return clampNumber(value, MIN_PAN_DURATION_SEC, MAX_PAN_DURATION_SEC, safeFallback)
+}
+
+export function normalizePhasePolarity(value: unknown): PhasePolarity {
+  return value === 'out-of-phase' ? 'out-of-phase' : 'in-phase'
+}
+
+export function normalizePanSweepDirection(value: unknown): PanSweepDirection {
+  if (value === 'left-to-right' || value === 'right-to-left' || value === 'ping-pong') {
+    return value
+  }
+  return 'ping-pong'
+}
+
+/**
+ * Returns the right-channel polarity multiplier for headphone phase/polarity testing.
+ * Only inverts (-1) when explicitly set to 'out-of-phase' on stereo ('both') output.
+ */
+export function getRightPhaseMultiplier(phase: unknown, channel: StereoChannel = 'both'): 1 | -1 {
+  if (channel !== 'both') return 1
+  return normalizePhasePolarity(phase) === 'out-of-phase' ? -1 : 1
+}
+
+/**
+ * Returns normalized stereo pan position (-1 left .. 0 center .. +1 right)
+ * at progress (0..1) for a pan sweep direction.
+ */
+export function getPanPositionAtProgress(progress: unknown, direction: unknown = 'ping-pong'): number {
+  const t = clampNumber(progress, 0, 1, 0)
+  const dir = normalizePanSweepDirection(direction)
+  let rawPan: number
+  if (dir === 'left-to-right') {
+    rawPan = -1 + 2 * t
+  } else if (dir === 'right-to-left') {
+    rawPan = 1 - 2 * t
+  } else {
+    rawPan = t <= 0.5 ? -1 + 4 * t : 3 - 4 * t
+  }
+  return roundTo(clampBalance(rawPan, 0), 6)
+}
+
+/**
+ * Equal-power stereo panning gains for smooth headphone L ↔ R sweeps.
+ * Strictly isolates L at -1 and R at +1 while keeping perceived loudness steady at center.
+ */
+export function calculateStereoPanGains(
+  panInput: unknown,
+  volume: unknown,
+  options?: { muted?: boolean }
+): {
+  left: number
+  right: number
+  pan: number
+  isMuted: boolean
+  isHighVolumeWarning: boolean
+} {
+  const isMuted = Boolean(options?.muted)
+  const master = clampGain(volume, DEFAULT_VOLUME)
+  const pan = clampBalance(panInput, 0)
+  const isHighVolumeWarning = !isMuted && master >= SAFE_VOLUME_WARNING_THRESHOLD
+  const effectiveMaster = isMuted ? 0 : master
+
+  if (pan === -1) {
+    return {
+      left: roundTo(effectiveMaster, 6),
+      right: 0,
+      pan: -1,
+      isMuted,
+      isHighVolumeWarning,
+    }
+  }
+  if (pan === 1) {
+    return {
+      left: 0,
+      right: roundTo(effectiveMaster, 6),
+      pan: 1,
+      isMuted,
+      isHighVolumeWarning,
+    }
+  }
+
+  const theta = ((pan + 1) / 2) * (Math.PI / 2)
+  const left = effectiveMaster * Math.cos(theta)
+  const right = effectiveMaster * Math.sin(theta)
+  return {
+    left: roundTo(left, 6),
+    right: roundTo(right, 6),
+    pan: roundTo(pan, 6),
+    isMuted,
+    isHighVolumeWarning,
+  }
+}
+
+/**
+ * Generates evenly spaced stereo pan sweep points for UI plotting or diagnostics.
+ */
+export function buildPanSweepPoints(
+  options?: {
+    durationSec?: unknown
+    direction?: unknown
+    volume?: unknown
+    muted?: boolean
+  },
+  steps: number = 40
+): PanSweepPoint[] {
+  const durationSec = clampPanDuration(options?.durationSec, DEFAULT_PAN_DURATION_SEC)
+  const direction = normalizePanSweepDirection(options?.direction)
+  const safeSteps = Math.max(2, Math.min(500, Math.round(clampNumber(steps, 2, 500, 40))))
+  const points: PanSweepPoint[] = []
+
+  for (let i = 0; i <= safeSteps; i += 1) {
+    const progress = i / safeSteps
+    const pan = getPanPositionAtProgress(progress, direction)
+    const g = calculateStereoPanGains(pan, options?.volume ?? DEFAULT_VOLUME, {
+      muted: options?.muted,
+    })
+    points.push({
+      progress: roundTo(progress, 6),
+      timeSec: roundTo(progress * durationSec, 3),
+      pan,
+      leftGain: g.left,
+      rightGain: g.right,
+    })
+  }
+
+  return points
 }
 
 /**

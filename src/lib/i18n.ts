@@ -1446,7 +1446,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "speaker-test": {
     "name": "Speaker & Headphone Test",
-    "description": "Free client-side online speaker and headphone test synthesized in real time via the Web Audio API. Test left, right, and stereo channels individually or in an auto L → R → Both sequence, run a customizable 20 Hz–20 kHz logarithmic frequency sweep with live curve visualization, play a 7-band spectrum check, or audition 14 preset frequencies and a continuous log slider. Includes master volume, mute, stereo balance, sine/triangle waveforms, high-volume hearing safety warnings, an in-memory checklist, and friendly trilingual UI with unsupported-browser notices. Zero external audio, zero uploads, and zero localStorage persistence."
+    "description": "Free client-side online speaker and headphone test synthesized in real time via the Web Audio API. Test left, right, and stereo channels individually or in an auto L → R → Both sequence, check headphone polarity with in-phase / out-of-phase (180° inverted right) playback, run an equal-power L ↔ R stereo pan sweep, perform a customizable 20 Hz–20 kHz logarithmic frequency sweep with live curve visualization, play a 7-band spectrum check, or audition 14 preset frequencies and a continuous log slider. Includes master volume, mute, stereo balance, sine/triangle waveforms, high-volume hearing safety warnings, an in-memory checklist, and friendly trilingual UI with unsupported-browser notices. Zero external audio, zero uploads, and zero localStorage persistence."
   },
   "gamepad-test": {
     "name": "Gamepad Test",
@@ -3356,7 +3356,7 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   },
   "speaker-test": {
     "name": "スピーカー・ヘッドホンテスト",
-    "description": "Web Audio API でテスト音をリアルタイム合成する無料のオンラインスピーカー／ヘッドホンテスト。左・右・ステレオの個別再生と自動シーケンス（L→R→両方）、20Hz〜20kHz の対数スイープ（開始／終了周波数・時間・方向・ライブ曲線表示）、7帯域チェック再生、14個のプリセット周波数と連続対数スライダーに対応。マスター音量・ミュート・左右バランス・波形切替（サイン波／三角波）・大音量警告・メモリ内チェックリスト、日英中3言語UIおよび非対応ブラウザ案内付き。外部音源・送信・localStorage 保存なし。"
+    "description": "Web Audio API でテスト音をリアルタイム合成する無料のオンラインスピーカー／ヘッドホンテスト。左・右・ステレオの個別再生と自動シーケンス（L→R→両方）、同相／逆相（右 180° 反転）の位相・極性テスト、等パワー L↔R パンスイープ、20Hz〜20kHz の対数スイープ（開始／終了周波数・時間・方向・ライブ曲線表示）、7帯域チェック再生、14個のプリセット周波数と連続対数スライダーに対応。マスター音量・ミュート・左右バランス・波形切替（サイン波／三角波）・大音量警告・メモリ内チェックリスト、日英中3言語UIおよび非対応ブラウザ案内付き。外部音源・送信・localStorage 保存なし。"
   },
   "gamepad-test": {
     "name": "ゲームパッドテスト",
