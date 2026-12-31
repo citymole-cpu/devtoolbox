@@ -320,6 +320,7 @@ const SpacebarCounter = lazy(() => import('./pages/misc/SpacebarCounter'))
 const DoubleClickTest = lazy(() => import('./pages/misc/DoubleClickTest'))
 const BatteryTest = lazy(() => import('./pages/misc/BatteryTest'))
 const AimTrainer = lazy(() => import('./pages/misc/AimTrainer'))
+const MousePollingRateTest = lazy(() => import('./pages/misc/MousePollingRateTest'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -823,6 +824,7 @@ export default function App() {
         <Route path="/misc/double-click-test" element={<DoubleClickTest />} />
         <Route path="/misc/battery-test" element={<BatteryTest />} />
         <Route path="/misc/aim-trainer" element={<AimTrainer />} />
+        <Route path="/misc/mouse-polling-rate-test" element={<MousePollingRateTest />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
