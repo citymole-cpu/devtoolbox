@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 475 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 476 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 475 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 476 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '475 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '476 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 475 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 476 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など475の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など476の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 475 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 476 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1483,6 +1483,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "mouse-polling-rate-test": {
     "name": "Mouse Polling Rate Test",
     "description": "Free client-side online mouse polling rate (Hz) checker for mouse, stylus, and touch. Move across the large test area to view live smoothed and instantaneous Hz, average/median/peak Hz, event count, and a live interval or rate trend chart. Breaks down interval distributions, P95 latency, jitter (std dev), stability score, and nearest standard tier (125/250/500/1000/2000/4000/8000 Hz, clearly marked as estimates due to browser event coalescing). Includes optional getCoalescedEvents() toggle, start/pause, reset, and one-click report copy. Trilingual UI (ZH/EN/JA), zero uploads, zero external assets, and zero localStorage persistence."
+  },
+  "scroll-wheel-test": {
+    "name": "Scroll Wheel Test",
+    "description": "Free client-side online mouse scroll wheel test tool. Scroll inside the scroll-locked test zone to detect live direction (up/down/left/right), normalize deltaMode (pixel/line/page) values to pixels, count up/down/left/right events, estimate cumulative wheel notches (clearly marked as delta-based estimates), visualize recent activity, inspect the event log, and flag suspected reverse jumps (possible encoder skips). Adjust the reverse jump window (50–500 ms) and pixels-per-notch calibration with live recalculation, plus one-click report copy and reset. Trilingual UI (ZH/EN/JA), zero uploads, zero external assets, and zero localStorage persistence."
   },
   "virtual-violin": {
     "name": "Virtual Violin",
@@ -3385,6 +3389,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "mouse-polling-rate-test": {
     "name": "マウスポーリングレートテスト",
     "description": "ブラウザ上でマウス・スタイラス・タッチ操作のポーリングレート（Hz）を計測できる無料オンラインツール。大きなテストエリア内でポインターを動かすと、現在のレート（平滑／直近）・平均・中央値・ピーク Hz、イベント総数、間隔／レート推移グラフをリアルタイム表示。間隔分布、P95 遅延、ジッター（標準偏差）、安定性スコア、標準帯域（125/250/500/1000/2000/4000/8000 Hz）の推定判定（ブラウザのイベント統合による推定値であることを明記）に対応。getCoalescedEvents() 切替、開始／一時停止、リセット、レポートコピー搭載。中英日 3 言語 UI、外部送信・外部素材・localStorage 保存なし。"
+  },
+  "scroll-wheel-test": {
+    "name": "スクロールホイールテスト",
+    "description": "ブラウザ上でマウスホイールのスクロール方向とホイール飛びを検査できる無料オンラインツール。ページスクロールを固定したテストエリア内でホイールを回すと、上下左右の方向判定、deltaMode（ピクセル／行／ページ）のピクセル換算、上／下／左／右の回数、累計推定ノッチ数（delta 値ベースの推定であることを明記）、直近イベント推移グラフ・明細表、逆方向ジャンプ疑い（エンコーダー飛びの可能性）の検知結果をリアルタイム表示。逆方向判定幅（50〜500 ms）と 1 ノッチ換算ピクセル数を即時再計算可能で、レポートコピーとリセットにも対応。中英日 3 言語 UI、外部送信・外部素材・localStorage 保存なし。"
   },
   "virtual-violin": {
     "name": "バーチャルバイオリン（オンラインバイオリン）",
