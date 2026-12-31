@@ -128,6 +128,7 @@ import {
   Drum,
   AudioLines,
   ListMusic,
+  BatteryCharging,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -706,6 +707,7 @@ export const categories: CategoryInfo[] = [
       { id: 'touch-screen-test', name: '触摸屏测试', description: '纯前端在线触摸屏与多点触控测试工具（Touch Screen Test / Multi-Touch Test / タッチパネルテスト）：基于 Pointer Events（兼容 Touch Events 回退）实时绘制每个触点的位置、压感、接触半径与滑动轨迹，统计当前触点数、历史最大同时触点数与累计触控次数，支持轨迹去重与限长、网格参考线、保留松开轨迹、坐标标注、一键清除与全屏测试（Esc 退出）；鼠标可模拟单点拖动，无触摸设备时提供中英日三语友好提示；零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/touch-screen-test', icon: Hand, keywords: ['touch screen test', 'touchscreen test', 'multi touch test', 'touch test online', 'touchscreen tester', 'digitizer test', 'dead zone touch test', 'touch screen check', '触摸屏测试', '多点触控测试', '触控测试', '屏幕触控检测', '触摸失灵检测', '断触测试', '在线触摸屏测试', 'タッチパネルテスト', 'マルチタッチテスト', 'タッチスクリーンテスト', '画面タッチ確認', 'タッチ反応テスト'] },
       { id: 'spacebar-counter', name: '空格键计数器', description: '纯前端在线空格键计数器（Spacebar Counter / Spacebar Clicker / スペースキーカウンター）：实时统计空格键按下次数与每秒速率（CPS），支持计时挑战（5/10/30/60 秒）与自由计数双模式、防长按重复触发（自动忽略 event.repeat 并显示忽略次数）、峰值 1 秒 CPS 与敲击间隔统计、节奏分布图与一键复制成绩；移动端提供大按钮触控模拟，完整中英日三语界面，零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/spacebar-counter', icon: Keyboard, keywords: ['spacebar counter', 'spacebar clicker', 'spacebar test', 'spacebar speed test', 'space key counter', 'spacebar cps', 'spacebar clicks per second', 'spacebar tap test', '空格键计数器', '空格计数', '空格测试', '空格点击器', '空格键测试', '空格键测速', 'スペースキーカウンター', 'スペースキーテスト', 'スペースキー連打', 'スペース連打テスト', 'スペーススピードテスト'] },
       { id: 'double-click-test', name: '鼠标双击测试', description: '纯前端在线鼠标双击故障检测与点击间隔分析工具（Double Click Test / ダブルクリックテスト）：支持左键/右键/中键及全部按键独立计时，实时记录每次点击间隔与相对条形图，统计最短/平均/最长/最近间隔及疑似双击故障次数（明确标注为基于阈值的估算），判定阈值支持 10–500 ms 滑块/数值/预设调节并实时重算，含一键复制报告与重置；测试区屏蔽右键菜单、中键滚屏与文本选中，完整中英日三语界面，零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/double-click-test', icon: MousePointerClick, keywords: ['double click test', 'mouse double click test', 'double click checker', 'mouse test double click', 'mouse chatter test', 'double click fault test', 'double click detector', '双击测试', '鼠标双击测试', '双击故障检测', '鼠标连击检测', '鼠标微动双击', '点击间隔测试', 'ダブルクリックテスト', 'マウスダブルクリック', 'チャタリングテスト', 'チャタリングチェック', 'クリック間隔計測'] },
+      { id: 'battery-test', name: '电池状态测试', description: '纯前端在线电池状态测试工具（Battery Test / Battery Status / バッテリーテスト）：通过标准 Battery Status API（navigator.getBattery）实时读取设备电量百分比、电源充放电状态、预计充满/耗尽时间与电量等级，自动监听电量与充放电切换事件并记录本次会话变化日志，支持一键刷新与复制报告；针对不支持该 API 的浏览器提供明确中英日三语提示，零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/battery-test', icon: BatteryCharging, keywords: ['battery test', 'battery status', 'battery level test', 'check battery online', 'laptop battery test', 'charging status', 'battery checker', 'battery percentage', '电池测试', '电量检测', '电池状态', '笔记本电池测试', '充电状态检测', '在线测电量', 'バッテリーテスト', 'バッテリー状態', 'バッテリー残量', '充電状態確認'] },
     ],
   },
 ]

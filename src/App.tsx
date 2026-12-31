@@ -318,6 +318,7 @@ const RefreshRateTest = lazy(() => import('./pages/misc/RefreshRateTest'))
 const TouchScreenTest = lazy(() => import('./pages/misc/TouchScreenTest'))
 const SpacebarCounter = lazy(() => import('./pages/misc/SpacebarCounter'))
 const DoubleClickTest = lazy(() => import('./pages/misc/DoubleClickTest'))
+const BatteryTest = lazy(() => import('./pages/misc/BatteryTest'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -819,6 +820,7 @@ export default function App() {
         <Route path="/misc/touch-screen-test" element={<TouchScreenTest />} />
         <Route path="/misc/spacebar-counter" element={<SpacebarCounter />} />
         <Route path="/misc/double-click-test" element={<DoubleClickTest />} />
+        <Route path="/misc/battery-test" element={<BatteryTest />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
