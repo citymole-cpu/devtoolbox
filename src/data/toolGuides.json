@@ -1,0 +1,539 @@
+{
+  "json-formatter": {
+    "relatedToolIds": [
+      "json-tree",
+      "json-minify-escape",
+      "json-diff",
+      "json-path",
+      "json-to-typescript",
+      "json-schema"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "在顶部工具栏选择缩进方式（2 空格、4 空格或 Tab），如需统一键顺序可勾选「排序键名」。",
+          "将待处理的 JSON 文本粘贴到左侧「输入」编辑器（也可点击「示例」按钮载入样例）。",
+          "输入停止约 0.3 秒后会自动执行格式化并显示在右侧「输出」区；也可手动点击「格式化」、「压缩」或「校验」按钮。",
+          "如语法有误，顶部会显示具体的 JSON 解析错误位置或原因；无误后点击输出区右上角复制按钮即可取走结果，或用「分享链接」保存当前状态。"
+        ],
+        "faqs": [
+          {
+            "q": "我粘贴的 JSON 数据会上传到服务器吗？",
+            "a": "不会。格式化、压缩、排序键名与语法校验全部在浏览器本地调用原生 JSON.parse / JSON.stringify 完成，内容不会离开你的设备。如需使用「分享链接」，请留意链接参数会包含当前输入内容，不要分享敏感配置。"
+          },
+          {
+            "q": "为什么会提示 JSON 解析错误？常见格式要求有哪些？",
+            "a": "标准 JSON 要求所有键名和字符串必须使用英文双引号，不允许单引号、注释（// 或 /* */）、末尾多余逗号，也不能直接包含未转义的换行符或 undefined/NaN。"
+          },
+          {
+            "q": "「排序键名」和「压缩」有什么区别？",
+            "a": "「排序键名」会在格式化时按字典序递归排列所有对象的键，方便做结构对比；「压缩」则会移除所有多余空白和换行，输出单行紧凑字符串（注意当前压缩按钮会保留原键顺序）。"
+          },
+          {
+            "q": "点击「校验」按钮后会发生什么？",
+            "a": "校验模式只检查输入是否为合法 JSON：通过时会在输出区显示「✅ JSON 格式正确」，失败时在顶部红框显示具体解析报错信息。"
+          }
+        ],
+        "example": {
+          "title": "压缩 JSON 格式化为 2 空格缩进",
+          "description": "将下面这行输入粘贴到左侧编辑器，即可看到带缩进的输出：",
+          "input": "{\"name\":\"DevToolBox\",\"version\":\"1.0\",\"features\":[\"JSON\",\"Base64\"],\"active\":true}",
+          "output": "{\n  \"name\": \"DevToolBox\",\n  \"version\": \"1.0\",\n  \"features\": [\n    \"JSON\",\n    \"Base64\"\n  ],\n  \"active\": true\n}"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Choose an indentation style (2 spaces, 4 spaces, or Tab) in the toolbar, and optionally enable Sort Keys to order object keys recursively.",
+          "Paste your raw JSON string into the left input editor, or click the sample button to load a quick example.",
+          "Formatting runs automatically about 300 ms after you stop typing. You can also trigger Format, Minify, or Validate manually from the toolbar.",
+          "If there is a syntax error, an error banner explains the parser message. Once valid, copy the result from the output pane or share the state with the Share Link button."
+        ],
+        "faqs": [
+          {
+            "q": "Is my JSON uploaded to a server?",
+            "a": "No. Parsing, formatting, key sorting, and minification run entirely inside your browser using native JSON.parse and JSON.stringify. Note that creating a share link embeds the current input in the URL, so avoid sharing secrets."
+          },
+          {
+            "q": "Why am I seeing a JSON parse error?",
+            "a": "Strict JSON requires double quotes for all keys and strings, and forbids single quotes, comments, trailing commas, unescaped newlines, and JavaScript values like undefined or NaN."
+          },
+          {
+            "q": "What is the difference between Sort Keys and Minify?",
+            "a": "Sort Keys recursively orders object keys alphabetically when formatting, which helps before diffing. Minify removes all whitespace and line breaks into a single compact line."
+          },
+          {
+            "q": "What does the Validate button do?",
+            "a": "It checks whether the input is valid JSON without reformatting. If valid, it displays a confirmation message in the output pane; otherwise it shows the exact parse error banner."
+          }
+        ],
+        "example": {
+          "title": "Pretty-print minified JSON with 2-space indent",
+          "description": "Paste this single-line JSON into the input pane to verify the formatted result:",
+          "input": "{\"name\":\"DevToolBox\",\"version\":\"1.0\",\"features\":[\"JSON\",\"Base64\"],\"active\":true}",
+          "output": "{\n  \"name\": \"DevToolBox\",\n  \"version\": \"1.0\",\n  \"features\": [\n    \"JSON\",\n    \"Base64\"\n  ],\n  \"active\": true\n}"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "ツールバーでインデント幅（2 スペース・4 スペース・Tab）を選択し、必要に応じてキー名ソートを有効にします。",
+          "整形したい JSON テキストを左側の入力エディタに貼り付けます（サンプルボタンで例を読み込むこともできます）。",
+          "入力停止から約 0.3 秒後に自動整形されます。ツールバーの整形・圧縮・検証ボタンで手動実行も可能です。",
+          "構文エラーがあれば上部に解析エラーが表示されます。正常な場合は出力欄のコピーボタンで結果を取得でき、共有リンクボタンで状態URLも生成できます。"
+        ],
+        "faqs": [
+          {
+            "q": "入力した JSON データはサーバーに送信されますか？",
+            "a": "いいえ。整形・圧縮・キー並び替え・構文検証はすべてブラウザ内の JSON.parse / JSON.stringify で完結します。なお共有リンクを使うと入力内容が URL に含まれるため、機密データの共有にはご注意ください。"
+          },
+          {
+            "q": "JSON 解析エラーが出る主な原因は何ですか？",
+            "a": "標準 JSON ではキーと文字列にダブルクォートが必須です。シングルクォート、コメント（// や /* */）、末尾の余分なカンマ、未エスケープの改行、undefined / NaN があるとエラーになります。"
+          },
+          {
+            "q": "「キー名ソート」と「圧縮」の違いは何ですか？",
+            "a": "キー名ソートは整形時にオブジェクトのキーを再帰的に辞書順へ並べ替えます（差分比較に便利です）。圧縮は余分な空白や改行を削除して 1 行にまとめます。"
+          },
+          {
+            "q": "「検証」ボタンは何を行いますか？",
+            "a": "入力が有効な JSON かどうかだけを判定します。正しければ出力欄に確認メッセージを表示し、誤りがあれば上部に解析エラーを表示します。"
+          }
+        ],
+        "example": {
+          "title": "1 行 JSON を 2 スペースインデントに整形",
+          "description": "以下の入力をエディタに貼り付けて、出力結果を確認できます：",
+          "input": "{\"name\":\"DevToolBox\",\"version\":\"1.0\",\"features\":[\"JSON\",\"Base64\"],\"active\":true}",
+          "output": "{\n  \"name\": \"DevToolBox\",\n  \"version\": \"1.0\",\n  \"features\": [\n    \"JSON\",\n    \"Base64\"\n  ],\n  \"active\": true\n}"
+        }
+      }
+    }
+  },
+  "base64": {
+    "relatedToolIds": [
+      "base32-base58",
+      "url-encode",
+      "unicode",
+      "html-entities",
+      "image-base64",
+      "jwt"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "在顶部选择操作方向：「编码」（文本 → Base64）或「解码」（Base64 → 文本）。",
+          "如果结果需要放在 URL 参数、Cookie 或 JWT 段中，勾选「URL 安全模式」。",
+          "在输入区粘贴内容（或点击「加载示例」体验中文与 Emoji 的 UTF-8 编解码），停止输入约 0.3 秒后自动输出转换结果。",
+          "需要反向验证时，点击中间交换按钮即可互换输入与输出并自动切换编解码方向。"
+        ],
+        "faqs": [
+          {
+            "q": "输入文本会被上传吗？",
+            "a": "不会。编码与解码完全在浏览器本地通过 TextEncoder / TextDecoder 和 btoa / atob 执行，不经过任何后端接口。注意使用「分享链接」时输入内容会写入链接中。"
+          },
+          {
+            "q": "支持中文、日文和 Emoji 吗？会乱码吗？",
+            "a": "支持。本工具先用 UTF-8（TextEncoder）把文本转成字节再进行 Base64 编码，解码时再用 TextDecoder 还原为 UTF-8，避免原生 btoa 直接处理中文时报错或乱码。"
+          },
+          {
+            "q": "「URL 安全模式」做了哪些变换？",
+            "a": "编码时会将标准 Base64 中的 + 替换为 -、/ 替换为 _，并去除末尾补位用的 =；解码时勾选该选项会自动把 - 和 _ 还原并补齐 = 长度后再解码。"
+          },
+          {
+            "q": "Base64 可以用来加密密码或敏感信息吗？",
+            "a": "不可以。Base64 只是无密钥的可逆编码格式，任何人都能直接还原原文，不能提供任何加密或保密保护。"
+          }
+        ],
+        "example": {
+          "title": "UTF-8 文本与标准 Base64 互转",
+          "description": "在「编码」模式下输入以下文本（也可在「解码」模式下反向粘贴验证）：",
+          "input": "Hello DevToolBox!",
+          "output": "SGVsbG8gRGV2VG9vbEJveCE="
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Select Encode (text to Base64) or Decode (Base64 to text) using the segmented toggle at the top.",
+          "Enable URL-safe mode if your Base64 string is used in URLs, query parameters, cookies, or JWT segments.",
+          "Paste your text or Base64 string (or click Load Sample to test UTF-8 Chinese text and emoji). Conversion runs automatically about 300 ms after typing.",
+          "Use the swap button between the two editors to reverse direction and feed the output back as the new input."
+        ],
+        "faqs": [
+          {
+            "q": "Is my data sent to a remote server?",
+            "a": "No. Encoding and decoding run locally in your browser using TextEncoder, TextDecoder, btoa, and atob. Only avoid putting secrets in a generated share link because the URL carries the state."
+          },
+          {
+            "q": "Does it handle UTF-8 characters like CJK text and emoji?",
+            "a": "Yes. Text is encoded to UTF-8 bytes before calling btoa and decoded back with TextDecoder, preventing the Latin-1 errors common with plain browser btoa/atob."
+          },
+          {
+            "q": "What does URL-safe mode change?",
+            "a": "When encoding, + becomes -, / becomes _, and trailing = padding is removed. When decoding with URL-safe mode enabled, those characters are restored and padding is added back automatically."
+          },
+          {
+            "q": "Is Base64 a form of encryption?",
+            "a": "No. Base64 is strictly a reversible binary-to-text encoding without any key. Anyone can decode it immediately, so never rely on it to protect passwords or secrets."
+          }
+        ],
+        "example": {
+          "title": "Encode ASCII text to standard Base64",
+          "description": "Paste this text in Encode mode, or paste the output in Decode mode to verify:",
+          "input": "Hello DevToolBox!",
+          "output": "SGVsbG8gRGV2VG9vbEJveCE="
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "上部の切替ボタンで「エンコード」（テキスト → Base64）または「デコード」（Base64 → テキスト）を選択します。",
+          "URL パラメータや JWT などで使う文字列の場合は「URL セーフモード」をオンにします。",
+          "入力欄に内容を貼り付ける（またはサンプル読込ボタンを使う）と、約 0.3 秒後に自動変換されます。",
+          "中央の入れ替えボタンを押すと、出力結果を入力欄へ移しつつ変換方向も自動で反転できます。"
+        ],
+        "faqs": [
+          {
+            "q": "入力した文字列はサーバーに送信されますか？",
+            "a": "いいえ。TextEncoder / TextDecoder と btoa / atob を使い、ブラウザ内のみで処理されます。ただし共有リンクを生成すると入力内容が URL に含まれるためご注意ください。"
+          },
+          {
+            "q": "日本語や絵文字（UTF-8）に対応していますか？",
+            "a": "対応しています。UTF-8 バイト列に変換してから Base64 処理を行うため、通常の btoa で起きやすい文字化けやエラーを回避できます。"
+          },
+          {
+            "q": "「URL セーフモード」では何が変わりますか？",
+            "a": "エンコード時は + を - に、/ を _ に置換し、末尾の = パディングを除去します。デコード時はそれらを元に戻してパディングを自動補完してから復元します。"
+          },
+          {
+            "q": "Base64 は暗号化として使えますか？",
+            "a": "使えません。Base64 は鍵を必要としない可逆エンコードであり、誰でも元の文字列に戻せます。パスワードなどの機密情報保護には使わないでください。"
+          }
+        ],
+        "example": {
+          "title": "テキストを標準 Base64 へエンコード",
+          "description": "エンコードモードで以下を入力（または出力をデコードモードで貼り付け）して確認できます：",
+          "input": "Hello DevToolBox!",
+          "output": "SGVsbG8gRGV2VG9vbEJveCE="
+        }
+      }
+    }
+  },
+  "timestamp": {
+    "relatedToolIds": [
+      "timezone-converter",
+      "discord-timestamp-generator",
+      "date-calculator",
+      "world-clock",
+      "time-unit-converter"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "页面顶部实时显示当前本地时间、10 位秒级和 13 位毫秒级 Unix 时间戳，可随时点击复制或暂停/继续时钟。",
+          "「时间戳 → 日期时间」：输入整数时间戳（支持 10 位秒、13 位毫秒或负数时间戳），单位默认「自动识别」（≥12 位按毫秒，否则按秒），也可手动切换。",
+          "结果卡片同时给出本地时间、UTC 时间（含 RFC 字符串）、ISO 8601 与相对时间，每项均支持一键复制。",
+          "「日期时间 → 时间戳」：使用日期时间选择器并选择「本地时区」或「UTC」，即时换算出 10 位秒级、13 位毫秒级时间戳与 ISO 8601 预览。"
+        ],
+        "faqs": [
+          {
+            "q": "10 位和 13 位 Unix 时间戳有什么区别？",
+            "a": "Unix 时间戳记录自 1970-01-01 00:00:00 UTC 以来经过的时间。10 位通常精确到秒（s），13 位精确到毫秒（ms，常见于 JavaScript Date.now() 和 Java）。"
+          },
+          {
+            "q": "为什么自动识别偶尔会把早期毫秒时间戳看成秒？",
+            "a": "自动模式按数字位数判断（去掉负号后 ≥12 位视为毫秒，否则视为秒）。如果输入的是 1970 年代初期等位数较短的毫秒时间戳，请手动将下拉框切换为「毫秒 (ms)」。"
+          },
+          {
+            "q": "支持 1970 年以前的负数时间戳吗？",
+            "a": "支持。只要在 JavaScript Date 有效范围内（绝对值不超过 ±8.64e15 毫秒），负数时间戳也能准确换算。"
+          },
+          {
+            "q": "换算结果会受到我的设备时区影响吗？",
+            "a": "本地时间卡片和相对时间依据你的浏览器本地时区与系统时钟计算；UTC 时间与 ISO 8601（末尾为 Z）则始终采用 UTC 标准时间，方便跨时区对齐日志。全部计算在浏览器本地完成，不会上传。"
+          }
+        ],
+        "example": {
+          "title": "10 位秒级时间戳转 UTC / ISO 8601",
+          "description": "将 1700000000 粘贴到「时间戳 → 日期时间」输入框（自动识别为秒）：",
+          "input": "1700000000",
+          "output": "2023-11-14T22:13:20.000Z"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "The live banner at the top shows the current local time alongside 10-digit (seconds) and 13-digit (milliseconds) Unix timestamps, with copy and pause/resume controls.",
+          "In Timestamp → Date & Time, enter an integer timestamp. Auto mode treats 12+ digits as milliseconds and fewer digits as seconds, or pick s/ms explicitly.",
+          "Inspect and copy the four output cards: Local Time, UTC Time (with RFC string), ISO 8601, and Relative Time.",
+          "In Date & Time → Timestamp, pick a date/time and choose Local or UTC timezone to compute 10-digit seconds, 13-digit milliseconds, and an ISO 8601 preview."
+        ],
+        "faqs": [
+          {
+            "q": "What is the difference between 10-digit and 13-digit timestamps?",
+            "a": "Unix timestamps measure time elapsed since 1970-01-01 00:00:00 UTC. 10-digit values are in seconds (common in APIs and Unix shells), while 13-digit values are in milliseconds (such as JavaScript Date.now())."
+          },
+          {
+            "q": "When should I switch from Auto to explicit Seconds or Milliseconds?",
+            "a": "Auto detection checks digit length (12 or more digits = ms, fewer = s). For very small millisecond values near 1970 or very distant future second values, select the unit manually."
+          },
+          {
+            "q": "Are negative timestamps before 1970 supported?",
+            "a": "Yes. Any integer within JavaScript's valid Date range (±8.64e15 milliseconds) is supported, including negative values for dates before 1970-01-01 UTC."
+          },
+          {
+            "q": "Does timezone affect the converted output?",
+            "a": "The Local Time card uses your browser's timezone, whereas UTC Time and ISO 8601 (ending in Z) always use UTC for consistent cross-region debugging. All conversions run locally with zero uploads."
+          }
+        ],
+        "example": {
+          "title": "Convert a 10-digit Unix timestamp to ISO 8601",
+          "description": "Paste 1700000000 into the Timestamp → Date & Time field (detected as seconds):",
+          "input": "1700000000",
+          "output": "2023-11-14T22:13:20.000Z"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "上部のリアルタイム表示で現在時刻と 10 桁（秒）・13 桁（ミリ秒）の Unix タイムスタンプを確認でき、コピーや一時停止も可能です。",
+          "「タイムスタンプ → 日時」では整数のタイムスタンプを入力します。自動判定は 12 桁以上をミリ秒、それ未満を秒として扱います（手動切替も可）。",
+          "ローカル時刻・UTC 時刻（RFC 文字列付き）・ISO 8601・相対時間の 4 種類のカードをワンクリックでコピーできます。",
+          "「日時 → タイムスタンプ」では日時を選択し、ローカルまたは UTC タイムゾーンを切り替えて秒（10桁）・ミリ秒（13桁）・ISO 8601 を即時計算します。"
+        ],
+        "faqs": [
+          {
+            "q": "10 桁と 13 桁のタイムスタンプの違いは何ですか？",
+            "a": "Unix タイムスタンプは 1970-01-01 00:00:00 UTC からの経過時間です。10 桁は秒単位、13 桁はミリ秒単位（JavaScript の Date.now() など）を表します。"
+          },
+          {
+            "q": "自動判定ではなく手動で単位を選ぶべき場合は？",
+            "a": "自動判定は桁数（符号を除き 12 桁以上はミリ秒）で切り替えます。1970 年前後の短いミリ秒値などを扱う場合は、ドロップダウンで秒またはミリ秒を明示的に選んでください。"
+          },
+          {
+            "q": "1970 年以前の負のタイムスタンプは変換できますか？",
+            "a": "はい。JavaScript の Date 有効範囲内（±8.64e15 ミリ秒）であれば負の整数も変換できます。"
+          },
+          {
+            "q": "変換結果はタイムゾーンの影響を受けますか？",
+            "a": "ローカル時刻はブラウザのタイムゾーンで表示され、UTC 時刻と ISO 8601（末尾 Z）は常に UTC 基準で表示されます。処理はすべてブラウザ内で完結し、外部送信は行いません。"
+          }
+        ],
+        "example": {
+          "title": "10 桁の秒タイムスタンプを ISO 8601 に変換",
+          "description": "1700000000 を入力欄に貼り付けると、秒単位として自動判定され次の値になります：",
+          "input": "1700000000",
+          "output": "2023-11-14T22:13:20.000Z"
+        }
+      }
+    }
+  },
+  "uuid": {
+    "relatedToolIds": [
+      "uuid-generator",
+      "nanoid-ulid-generator",
+      "password-generator",
+      "random-generator",
+      "sha"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "在顶部选项中选择输出格式：「标准（含连字符）」或「无连字符」（32 位十六进制）。",
+          "选择字母大小写：「小写」或「大写」。",
+          "点击「生成 UUID」立即得到 1 个随机 UUID v4；如需多个，在批量区域填入 1–100 之间的数量后点击「批量生成」。",
+          "点击结果旁的复制按钮即可复制单个 UUID 或整批换行分隔的 UUID 列表，顶部会显示本次会话已生成总数。"
+        ],
+        "faqs": [
+          {
+            "q": "生成的 UUID 安全随机吗？会不会重复？",
+            "a": "本工具直接调用浏览器密码学安全随机数 API crypto.randomUUID() 生成标准 UUID v4，包含 122 位随机比特，在常规业务规模下碰撞概率极低。"
+          },
+          {
+            "q": "生成过程会联网或上传数据吗？",
+            "a": "不会。所有 UUID 均在你的浏览器本地即时生成，不向任何服务器发送请求，也不保存历史记录。"
+          },
+          {
+            "q": "标准格式和无连字符格式各适合什么场景？",
+            "a": "标准 36 字符格式（8-4-4-4-12）兼容性最好，适合数据库主键、API 请求追踪 ID 与日志；无连字符的 32 字符格式更紧凑，常用于紧凑型文件名、URL 路径或仅允许字母数字的系统。"
+          },
+          {
+            "q": "这个页面能生成 UUID v1 吗？",
+            "a": "本页面专注生成随机 UUID v4，一次最多批量生成 100 个。如果你需要基于时间的 UUID v1，可以点击下方相关工具中的「UUID 生成器（v1 / v4）」。"
+          }
+        ],
+        "example": {
+          "title": "UUID v4 格式对照（示例值）",
+          "description": "以下为标准格式与无连字符大写格式的对照样例，实际使用时请点击上方按钮随机生成：",
+          "input": "550e8400-e29b-41d4-a716-446655440000",
+          "output": "550E8400E29B41D4A716446655440000"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Pick the output format at the top: Standard (with hyphens, 36 chars) or No hyphens (32 hex chars).",
+          "Choose letter casing: Lowercase or Uppercase.",
+          "Click Generate UUID for a single random UUID v4, or enter a count from 1 to 100 in the batch section and click Batch Generate.",
+          "Use the copy button next to the single result or the top-right corner of the batch box to copy the generated IDs."
+        ],
+        "faqs": [
+          {
+            "q": "Are the generated UUIDs cryptographically random?",
+            "a": "Yes. Each value is generated directly via the browser's CSPRNG method crypto.randomUUID(), producing RFC 4122 UUID v4 identifiers with 122 bits of randomness."
+          },
+          {
+            "q": "Are generated UUIDs sent to or logged on a server?",
+            "a": "No. Everything runs 100% locally in your browser with no network requests or server-side logging."
+          },
+          {
+            "q": "When should I use hyphenated vs. no-hyphen format?",
+            "a": "The standard 36-character 8-4-4-4-12 format works across most databases, logs, and APIs. The 32-character no-hyphen format is handy for compact keys, filenames, or fields restricted to alphanumeric characters."
+          },
+          {
+            "q": "Can I generate UUID v1 here?",
+            "a": "This page focuses on random UUID v4 (up to 100 per batch). If you need time-based UUID v1, use the linked UUID Generator (v1 / v4) below."
+          }
+        ],
+        "example": {
+          "title": "UUID format comparison (illustrative)",
+          "description": "Standard lowercase format vs. uppercase format without hyphens (click Generate for fresh random v4 values):",
+          "input": "550e8400-e29b-41d4-a716-446655440000",
+          "output": "550E8400E29B41D4A716446655440000"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "上部オプションで出力形式（ハイフンあり標準 36 文字／ハイフンなし 32 文字）を選択します。",
+          "アルファベットの大文字・小文字を選択します。",
+          "「UUID 生成」ボタンでランダムな UUID v4 を 1 件生成できます。複数必要な場合は数量（1〜100）を指定して一括生成を実行します。",
+          "結果横のコピーボタンで単体または複数行の UUID をワンクリックでコピーできます。"
+        ],
+        "faqs": [
+          {
+            "q": "生成される UUID は暗号学的に安全ですか？",
+            "a": "はい。ブラウザ標準の CSPRNG である crypto.randomUUID() を使用し、122 ビットのランダム性を持つ UUID v4 を生成します。"
+          },
+          {
+            "q": "生成した UUID は外部サーバーに送信されますか？",
+            "a": "いいえ。すべてブラウザ内ローカルで即時生成され、外部送信や履歴保存は一切行いません。"
+          },
+          {
+            "q": "ハイフンありとハイフンなしはどう使い分けますか？",
+            "a": "標準の 36 文字形式（8-4-4-4-12）は DB の主キーや API ログで広く使われます。ハイフンなしの 32 文字形式は、英数字のみ許可される識別子やコンパクトなファイル名に便利です。"
+          },
+          {
+            "q": "UUID v1 も生成できますか？",
+            "a": "このページは UUID v4 専用（一括最大 100 件）です。時刻ベースの UUID v1 が必要な場合は、下の関連ツールから「UUID 生成器（v1 / v4）」をご利用ください。"
+          }
+        ],
+        "example": {
+          "title": "UUID 形式の比較（表示例）",
+          "description": "標準小文字形式とハイフンなし大文字形式の例です（実際の値は上のボタンでランダム生成してください）：",
+          "input": "550e8400-e29b-41d4-a716-446655440000",
+          "output": "550E8400E29B41D4A716446655440000"
+        }
+      }
+    }
+  },
+  "jwt": {
+    "relatedToolIds": [
+      "jwt-generator",
+      "base64",
+      "timestamp",
+      "json-formatter",
+      "hmac"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "先阅读页面顶部的安全提示：切勿粘贴生产环境真实 Token 或密钥；可以先点击「加载假示例（有效/已过期/未生效 nbf）」体验效果。",
+          "在文本框中粘贴以英文点号 . 分隔的三段 JWT（Header.Payload.Signature），右上角会实时显示当前段数。",
+          "解析成功后，查看顶部的时间状态卡片（有效 / 已过期 / 未生效 / 无时间声明），以及下方拆分好的 Header、Payload 与 Signature 卡片。",
+          "在「标准声明解析（RFC 7519）」表格中核对 iss / sub / aud / exp / nbf / iat / jti 等字段，时间戳会自动转换为可读日期时间，各段均支持一键复制。"
+        ],
+        "faqs": [
+          {
+            "q": "我的 JWT Token 会上传到服务器吗？",
+            "a": "不会。所有 Base64URL 解码与时间状态计算都在你的浏览器本地执行，不会发出任何网络请求。尽管如此，作为安全习惯，仍不建议把生产环境的真实凭证粘贴到任意网页。"
+          },
+          {
+            "q": "这个工具会验证 JWT 签名是否有效吗？",
+            "a": "不会。本工具仅解码 Header 与 Payload 并展示时间状态，界面上会明确标注「未验证签名」。验证签名必须使用对应的密钥或公钥在受信任的服务端或工具中完成。"
+          },
+          {
+            "q": "为什么粘贴后报错「段数不对」或某段解析失败？",
+            "a": "标准 JWS 格式的 JWT 必须恰好包含由英文点号 . 分隔的三段（Header.Payload.Signature），且前两段需为合法的 Base64URL 编码 JSON 对象；报错提示会指出是整体结构、Header 段还是 Payload 段出错。"
+          },
+          {
+            "q": "如果 Token 的 Signature 为空（例如 alg: \"none\"）会怎样？",
+            "a": "工具仍会正常解码 Header 与 Payload 以便排查，并在 Signature 区域明确提示「当前 Signature 段为空」且不会验证签名。"
+          }
+        ],
+        "example": {
+          "title": "纯演示用假 JWT（仅用于本地解码练习，无真实签名）",
+          "description": "粘贴下面这串假示例 JWT，可查看解析后的 Header 与 Payload（含 iat/exp 时间戳）：",
+          "input": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZW1vLXVzZXItMDEiLCJuYW1lIjoiRGV2VG9vbEJveCBEZW1vIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjE3MDAwMDM2MDB9.demo-signature-not-verified",
+          "output": "{\n  \"sub\": \"demo-user-01\",\n  \"name\": \"DevToolBox Demo\",\n  \"iat\": 1700000000,\n  \"exp\": 1700003600\n}"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Review the security notice first: never paste real production tokens or secrets. You can safely test using the built-in fake sample buttons (Valid, Expired, or Not Yet Valid).",
+          "Paste a dot-separated three-segment JWT (Header.Payload.Signature) into the input box; the live segment count updates automatically.",
+          "Inspect the time status summary card (Valid, Expired, Not Yet Valid, or No Time Claims) along with the color-coded Header, Payload, and Signature panels.",
+          "Review standard RFC 7519 claims (iss, sub, aud, exp, nbf, iat, jti) in the table where Unix timestamps are automatically converted to readable dates, and copy any segment with one click."
+        ],
+        "faqs": [
+          {
+            "q": "Is my JWT uploaded to a server?",
+            "a": "No. Base64URL decoding and expiration checks run 100% locally in your browser without any network upload. Still, avoid pasting real production credentials into any web page as a security best practice."
+          },
+          {
+            "q": "Does this decoder verify the JWT signature?",
+            "a": "No. It decodes the Header and Payload and compares time claims against your local device clock, explicitly displaying a 'Signature Not Verified' badge. Signature verification requires the secret or public key."
+          },
+          {
+            "q": "Why does my token show a decode error?",
+            "a": "A standard JWS JWT must contain exactly three dot-separated segments, and both Header and Payload must be valid Base64URL-encoded JSON objects. The error banner indicates whether the issue is in overall structure, Header, or Payload."
+          },
+          {
+            "q": "What happens if the signature segment is empty?",
+            "a": "The decoder still parses Header and Payload for inspection and clearly warns in the Signature panel that the segment is empty (for example, an unsigned alg: \"none\" token)."
+          }
+        ],
+        "example": {
+          "title": "Fake demo JWT for local decoding practice",
+          "description": "Paste this non-production demo token to inspect its decoded Payload (unsigned dummy signature):",
+          "input": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZW1vLXVzZXItMDEiLCJuYW1lIjoiRGV2VG9vbEJveCBEZW1vIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjE3MDAwMDM2MDB9.demo-signature-not-verified",
+          "output": "{\n  \"sub\": \"demo-user-01\",\n  \"name\": \"DevToolBox Demo\",\n  \"iat\": 1700000000,\n  \"exp\": 1700003600\n}"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "まず上部のセキュリティ注意を確認し、本番トークンや秘密鍵は貼り付けないでください。テストには内蔵のダミー例ボタン（有効／期限切れ／未発効 nbf）を利用できます。",
+          "ドット（.）区切りの 3 セグメント JWT（Header.Payload.Signature）を入力欄に貼り付けると、現在のセグメント数が表示されます。",
+          "上部の時刻ステータスカード（有効・期限切れ・未発効・時刻クレームなし）と、分割表示された Header / Payload / Signature パネルを確認します。",
+          "RFC 7519 標準クレーム表で iss / sub / aud / exp / nbf / iat / jti を確認できます。タイムスタンプは自動で可読日時に変換され、各セクションはワンクリックでコピーできます。"
+        ],
+        "faqs": [
+          {
+            "q": "貼り付けた JWT はサーバーに送信されますか？",
+            "a": "いいえ。Base64URL デコードと時刻判定はすべてブラウザ内でローカル実行され、外部送信されません。ただしセキュリティ上、本番の認証トークンは貼り付けないことを推奨します。"
+          },
+          {
+            "q": "このツールは JWT の署名を検証しますか？",
+            "a": "検証しません。Header と Payload のデコードおよび端末時計に基づく時刻チェックのみを行い、「署名未検証」バッジを表示します。署名検証には秘密鍵または公開鍵が必要です。"
+          },
+          {
+            "q": "解析エラーが表示される原因は何ですか？",
+            "a": "標準的な JWT（JWS）はドット区切りでちょうど 3 セグメント必要であり、Header と Payload は有効な Base64URL エンコード済み JSON オブジェクトである必要があります。エラー表示が該当セグメントを案内します。"
+          },
+          {
+            "q": "Signature 部分が空（alg: \"none\" など）の場合はどうなりますか？",
+            "a": "デバッグ確認のため Header と Payload はそのまま表示され、Signature 欄に空である旨と署名未検証の注意書きが表示されます。"
+          }
+        ],
+        "example": {
+          "title": "ローカル確認用ダミー JWT（実署名なし）",
+          "description": "このテスト用トークンを貼り付けると、次の Payload がデコードされます：",
+          "input": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZW1vLXVzZXItMDEiLCJuYW1lIjoiRGV2VG9vbEJveCBEZW1vIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjE3MDAwMDM2MDB9.demo-signature-not-verified",
+          "output": "{\n  \"sub\": \"demo-user-01\",\n  \"name\": \"DevToolBox Demo\",\n  \"iat\": 1700000000,\n  \"exp\": 1700003600\n}"
+        }
+      }
+    }
+  }
+}

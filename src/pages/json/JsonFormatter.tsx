@@ -3,6 +3,7 @@ import { ToolPage } from '../../components/ToolPage';
 import { CodeEditor } from '../../components/CodeEditor';
 import { CopyButton } from '../../components/CopyButton';
 import { ShareLinkButton } from '../../components/ShareLinkButton';
+import { ToolGuide } from '../../components/ToolGuide';
 import { useShareableState } from '../../lib/shareableState';
 
 type IndentType = '2' | '4' | 'tab';
@@ -179,6 +180,7 @@ export default function JsonFormatter() {
           />
         </div>
       </div>
+      <ToolGuide toolId="json-formatter" />
     </ToolPage>
   );
 }

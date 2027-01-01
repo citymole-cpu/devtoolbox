@@ -750,10 +750,17 @@ export function getToolById(id: string): ToolInfo | undefined {
   return allTools.find(t => t.id === id)
 }
 
+function normalizeToolPath(path: string): string {
+  if (path.length > 1 && path.endsWith('/')) return path.replace(/\/+$/, '') || '/'
+  return path
+}
+
 export function getToolByPath(path: string): ToolInfo | undefined {
-  return allTools.find(t => t.path === path)
+  const normalized = normalizeToolPath(path)
+  return allTools.find(t => t.path === normalized)
 }
 
 export function getCategoryByToolPath(path: string): CategoryInfo | undefined {
-  return categories.find(c => c.tools.some(t => t.path === path))
+  const normalized = normalizeToolPath(path)
+  return categories.find(c => c.tools.some(t => t.path === normalized))
 }

@@ -14,6 +14,7 @@ import {
 import { ToolPage } from '../../components/ToolPage'
 import { CopyButton } from '../../components/CopyButton'
 import { useI18n } from '../../components/I18nProvider'
+import { ToolGuide } from '../../components/ToolGuide'
 import {
   JwtLanguage,
   JwtSegmentName,
@@ -615,6 +616,7 @@ export default function Jwt() {
           </div>
         )}
       </div>
+      <ToolGuide toolId="jwt" />
     </ToolPage>
   )
 }

@@ -2,6 +2,7 @@ import { useState, useCallback, useEffect } from 'react';
 import { ToolPage } from '../../components/ToolPage';
 import { DualEditor } from '../../components/DualEditor';
 import { ShareLinkButton } from '../../components/ShareLinkButton';
+import { ToolGuide } from '../../components/ToolGuide';
 import { useShareableState } from '../../lib/shareableState';
 
 type Direction = 'encode' | 'decode';
@@ -159,6 +160,7 @@ export default function Base64() {
         swappable={true}
         onSwap={handleSwap}
       />
+      <ToolGuide toolId="base64" />
     </ToolPage>
   );
 }

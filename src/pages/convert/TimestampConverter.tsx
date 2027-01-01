@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { ToolPage } from '../../components/ToolPage'
 import { CopyButton } from '../../components/CopyButton'
 import { useI18n } from '../../components/I18nProvider'
+import { ToolGuide } from '../../components/ToolGuide'
 import type { Language } from '../../lib/i18n'
 import { Clock, Pause, Play, RefreshCw } from 'lucide-react'
 
@@ -527,6 +528,7 @@ export default function TimestampConverter() {
           )}
         </div>
       </div>
+      <ToolGuide toolId="timestamp" />
     </ToolPage>
   )
 }

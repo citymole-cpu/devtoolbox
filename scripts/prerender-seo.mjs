@@ -25,6 +25,8 @@ import { dirname, join } from 'node:path'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const registry = readFileSync(join(root, 'src/lib/toolRegistry.ts'), 'utf8')
 const i18n = readFileSync(join(root, 'src/lib/i18n.ts'), 'utf8')
+const guidesPath = join(root, 'src/data/toolGuides.json')
+const guides = existsSync(guidesPath) ? JSON.parse(readFileSync(guidesPath, 'utf8')) : {}
 let shell = readFileSync(join(root, 'dist/index.html'), 'utf8')
 
 // Idempotent: strip any static content a previous run put inside #root.
@@ -63,8 +65,9 @@ for (const line of registry.split('\n')) {
 }
 const seen = new Set()
 const unique = tools.filter(t => !seen.has(t.path) && seen.add(t.path))
+const byId = new Map(unique.map(t => [t.id, t]))
 if (!unique.length) { console.error('prerender: no tools parsed — registry format changed?'); process.exit(1) }
-console.log(`prerender: ${unique.length} tools, ${unique.filter(t => t.en).length} with English metadata`)
+console.log(`prerender: ${unique.length} tools, ${unique.filter(t => t.en).length} with English metadata, ${Object.keys(guides).length} with rich guides`)
 
 const urlOf = t => `https://zapbits.xyz/tools${t.path}/`
 const titleOf = t => {
@@ -83,6 +86,51 @@ function related(t, n = 8) {
 }
 
 function toolBody(t) {
+  const guide = guides[t.id]
+  if (guide) {
+    const zh = guide.locales['zh-CN']
+    const enLocale = guide.locales['en-US']
+    const jaLocale = guide.locales['ja-JP']
+    const rel = guide.relatedToolIds.map(id => byId.get(id)).filter(Boolean)
+    return `<main>
+<h1>${esc(t.name)}${t.en && t.en.name !== t.name ? ` <span lang="en">(${esc(t.en.name)})</span>` : ''}</h1>
+<p>${esc(t.description)}。这是 DevToolBox「${esc(t.category)}」分类下的免费在线工具，在浏览器里打开即可使用，无需注册。</p>
+${t.en ? `<p lang="en">${esc(t.en.description)}. A free online tool from DevToolBox — no sign-up, runs in your browser.</p>` : ''}
+<section>
+<h2>使用说明</h2>
+<ol>${zh.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+</section>
+<section>
+<h2>示例：${esc(zh.example.title)}</h2>
+<p>${esc(zh.example.description)}</p>
+<h3>输入示例</h3>
+<pre><code>${esc(zh.example.input)}</code></pre>
+<h3>预期输出</h3>
+<pre><code>${esc(zh.example.output)}</code></pre>
+</section>
+<section>
+<h2>常见问题（FAQ）</h2>
+${zh.faqs.map(f => `<h3>${esc(f.q)}</h3>\n<p>${esc(f.a)}</p>`).join('\n')}
+</section>
+<section lang="en">
+<h2>How to Use</h2>
+<ol>${enLocale.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+<h2>Frequently Asked Questions</h2>
+${enLocale.faqs.map(f => `<h3>${esc(f.q)}</h3>\n<p>${esc(f.a)}</p>`).join('\n')}
+</section>
+<section lang="ja">
+<h2>使い方</h2>
+<ol>${jaLocale.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+<h2>よくある質問（FAQ）</h2>
+${jaLocale.faqs.map(f => `<h3>${esc(f.q)}</h3>\n<p>${esc(f.a)}</p>`).join('\n')}
+</section>
+<section>
+<h2>相关工具</h2>
+<ul>${rel.map(r => `<li><a href="${urlOf(r)}">${esc(r.name)}</a> — ${esc(r.description)}</li>`).join('\n')}</ul>
+</section>
+<p><a href="https://zapbits.xyz/tools/">DevToolBox 免费在线开发者工具箱（全部 ${unique.length} 个工具）</a></p>
+</main>`
+  }
   const rel = related(t)
   // Feature points split from the tool's own description (real, not invented).
   const points = t.description.split(/[，,；;、]/).map(s => s.trim()).filter(s => s.length >= 4)
@@ -153,6 +201,12 @@ ${cats.map(c => `<h2>${esc(c)}</h2>\n<ul>${unique.filter(t => t.category === c).
 
 // --- Assertions: fail the build rather than deploy a shell again ---
 const fail = msg => { console.error(`prerender ASSERT FAILED: ${msg}`); process.exit(1) }
+for (const [guideId, guide] of Object.entries(guides)) {
+  if (!byId.has(guideId)) fail(`toolGuides.json entry "${guideId}" does not exist in toolRegistry.ts`)
+  for (const relId of guide.relatedToolIds || []) {
+    if (!byId.has(relId)) fail(`toolGuides.json entry "${guideId}" has dead relatedToolId "${relId}"`)
+  }
+}
 const sitemap = readFileSync(join(root, 'dist/sitemap.xml'), 'utf8')
 const sitemapTools = [...sitemap.matchAll(/<loc>https:\/\/zapbits\.xyz\/tools(\/[^<]*\/)<\/loc>/g)].map(m => m[1]).filter(p => p !== '/')
 if (sitemapTools.length !== unique.length)

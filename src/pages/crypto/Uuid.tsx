@@ -2,6 +2,7 @@ import { useState, useCallback } from 'react';
 import { RefreshCw } from 'lucide-react';
 import { ToolPage } from '../../components/ToolPage';
 import { CopyButton } from '../../components/CopyButton';
+import { ToolGuide } from '../../components/ToolGuide';
 
 type UuidFormat = 'standard' | 'no-hyphens';
 type UuidCase = 'lowercase' | 'uppercase';
@@ -133,6 +134,7 @@ export default function Uuid() {
           )}
         </div>
       </div>
+      <ToolGuide toolId="uuid" />
     </ToolPage>
   );
 }
