@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 482 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 483 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 482 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 483 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '482 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '483 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 482 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 483 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など482の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など483の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 482 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 483 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1423,6 +1423,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "guitar-fretboard-trainer": {
     "name": "Guitar Fretboard Trainer",
     "description": "Free client-side interactive guitar fretboard note trainer (standard tuning E2–A2–D3–G3–B3–E4, frets 0–15 with nut and 3/5/7/9/12/15 inlay dots). Practice with two quiz modes (Identify Note from position, or Find Note on fretboard on any/specific string), custom fret range and string filters, natural or full chromatic pools, sharp/flat/both enharmonic spelling, Web Audio synthesized plucked pitch playback (configurable A4 reference and R/Enter shortcuts), a toggleable study view showing all notes, live streak/accuracy stats, and 20-item in-memory history replay. English/Chinese/Japanese UI, zero external audio, zero uploads, and zero localStorage persistence."
+  },
+  "gyroscope-test": {
+    "name": "Gyroscope Test",
+    "description": "Free client-side gyroscope and orientation sensor tester powered by DeviceOrientation and DeviceMotion APIs. Live-displays alpha (0–360°), beta (-180–180°), and gamma (-90–90°) angles, compass heading, linear and gravity-included acceleration, rotation rate, tilt direction, and still/moving classification with an SVG spirit level bubble, 3D attitude preview, and bounded-buffer acceleration trend sparkline. Includes mean/peak stats, start/pause/reset, and one-click plain-text report copy. Supports iOS Safari requestPermission() user-gesture authorization and clearly reports unsupported, insecure (non-HTTPS), and desktop no-sensor states. Trilingual UI (ZH/EN/JA), zero uploads, zero external assets, and zero localStorage persistence."
   },
   "note-frequency-calculator": {
     "name": "Note Frequency Calculator",
@@ -3353,6 +3357,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "guitar-fretboard-trainer": {
     "name": "ギター指板音名トレーニング",
     "description": "ブラウザだけで使える無料のギター指板音名トレーニングツール（Guitar Fretboard Trainer）。レギュラーチューニング E2–A2–D3–G3–B3–E4・0〜15フレットの視覚指板（ナット・3/5/7/9/12/15F ポジションマーク付き）を搭載。「位置から音名当て」「音名から位置当て（任意弦／指定弦）」の2モード、フレット範囲・弦フィルター、幹音／全12音切替、シャープ・フラット・併記表記（♯／♭）、Web Audio 合成ギター音再生（A4基準調整・R／Enter ショートカット）、全音名表示の学習切替、連続正解・正答率、メモリ内20件の履歴再生に対応。日英中3言語UI、外部音源・通信・localStorage 保存なし。"
+  },
+  "gyroscope-test": {
+    "name": "ジャイロスコープテスト（傾き・加速度センサー）",
+    "description": "DeviceOrientation / DeviceMotion API を用いた無料のオンラインジャイロスコープ・方向センサー確認ツール。alpha（0〜360°）・beta（-180〜180°）・gamma（-90〜90°）の姿勢角、コンパス方位、線形・重力込み加速度、角速度、傾き方向、静止／移動状態をリアルタイム表示し、SVG 水準器・3D 姿勢プレビュー・加速度トレンド波形を搭載。上限付きバッファの平均／ピーク統計、開始・一時停止・リセット・レポートコピーに対応。iOS Safari の requestPermission() ユーザー操作許可に対応し、未対応環境・非 HTTPS・PC センサー非搭載を明確に案内。中英日 3 言語 UI、外部素材・外部送信・localStorage 保存なし。"
   },
   "note-frequency-calculator": {
     "name": "音名・周波数計算機",
