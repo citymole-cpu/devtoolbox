@@ -134,6 +134,7 @@ import {
   Cpu,
   CircuitBoard,
   Bluetooth,
+  Usb,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -726,6 +727,7 @@ export const categories: CategoryInfo[] = [
       { id: 'cpu-benchmark', name: 'CPU 基准测试（CPU跑分）', description: '纯前端在线 CPU 基准测试工具（CPU Benchmark / Processor Benchmark / CPUベンチマーク）：通过整数与位运算、浮点数学、字符串与正则、数组排序与二分查找、JSON 序列化/解析 5 项确定性 JS 计算负载分块异步测试单核性能，支持 1/3/5 轮重复、JIT 预热、对数归一化与线性吞吐率双计分模式，输出各分项中位/最快/最慢耗时、变异系数（CV%）、加权总分与 S–D 参考等级，配备进度条、内存会话对比记录与一键复制报告；明确标注结果为本机浏览器 JS 单核相对估算（受设备负载与省电模式影响，非专业跑分），完整中英日三语界面，零上传、零外部依赖、零持久化（不写入 localStorage）', path: '/misc/cpu-benchmark', icon: Cpu, keywords: ['cpu benchmark', 'cpu benchmark online', 'cpu test online', 'cpu speed test', 'processor benchmark', 'single core js benchmark', 'browser cpu test', 'cpu score test', 'cpu基准测试', 'cpu跑分', 'cpu性能测试', '在线cpu测试', 'cpu单核测试', 'cpuベンチマーク', 'cpu速度テスト', 'cpu性能テスト', 'オンラインcpuテスト'] },
       { id: 'gpu-test', name: 'GPU 测试（WebGL 与图形负载）', description: '纯前端在线 GPU 与 WebGL 能力检测工具（GPU Test / WebGL Test / GPUテスト）：一键检测 WebGL 1/2 上下文、渲染器与厂商信息（经 WEBGL_debug_renderer_info 如可用，取不到时明确说明浏览器隐私限制）、软件渲染器提示、WebGPU API 探测、最大纹理/渲染缓冲/各向异性等关键上限参数、核心能力清单与 S–D 参考等级、扩展分类统计与搜索；附可选程序化着色器图形负载帧率估算（轻量/中等/重载、进度条、可停止、平均/中位/1% Low FPS、P95 帧时间、抖动与掉帧统计、仅内存对比记录）及一键复制报告；明确标注受显示器刷新率上限、驱动与省电模式影响，完整中英日三语界面，零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/gpu-test', icon: CircuitBoard, keywords: ['gpu test', 'gpu test online', 'webgl test', 'webgl2 test', 'graphics card test', 'gpu benchmark browser', 'gpu info', 'gpu capability test', 'shader test', 'gpu测试', '显卡测试', 'webgl测试', '在线显卡测试', 'gpu性能测试', 'webgl检测', 'gpuテスト', 'グラフィックボードテスト', 'webglテスト', 'gpu情報確認'] },
       { id: 'bluetooth-test', name: '蓝牙测试（Web Bluetooth）', description: '纯前端在线蓝牙与 Web Bluetooth 能力检测工具（Bluetooth Test / Web Bluetooth Test / Bluetoothテスト）：检测 navigator.bluetooth 可用性、安全上下文与 getAvailability() 适配器状态，点击按钮由用户手势触发 requestDevice 授权选择附近低功耗蓝牙（BLE）设备并只读展示设备名称、随机化 ID、GATT 连接状态、主要服务列表（支持 16/32/128 位 UUID 规范化与标准 SIG 名称分类）及可选特征只读元数据，支持按服务/名称前缀筛选、断开重连与一键复制报告；明确标注仅支持 Chromium 系浏览器与 HTTPS（iOS/Firefox 默认不支持），零写入、零上传、零持久化（不写入 localStorage），完整中英日三语界面', path: '/misc/bluetooth-test', icon: Bluetooth, keywords: ['bluetooth test', 'bluetooth test online', 'web bluetooth test', 'bluetooth checker', 'bluetooth device checker', 'gatt service viewer', 'ble test online', '蓝牙测试', '蓝牙检测', '网页蓝牙测试', '在线蓝牙测试', 'ble测试', 'gatt服务查看', 'Bluetoothテスト', 'ブルートゥーステスト', 'Web Bluetoothテスト', 'Bluetooth確認', 'BLEテスト'] },
+      { id: 'usb-test', name: 'USB 测试（WebUSB）', description: '纯前端在线 USB 与 WebUSB 能力检测工具（USB Test / WebUSB Test / USBテスト）：检测 navigator.usb 可用性与安全上下文（HTTPS），点击按钮由用户手势触发 requestDevice 授权选择设备并只读展示厂商 ID（VID）/产品 ID（PID）、设备名与制造商（空名自动兜底）、USB/设备版本、序列号隐私脱敏切换、设备类与配置/接口/端点描述符清单（含标准 USB-IF 类代码名称映射），支持按 VID/PID/类代码筛选、连接/断开事件日志与一键复制报告；明确标注仅 Chromium 系与 HTTPS 支持、严格只读不发送任何数据、零上传、零持久化（不写入 localStorage），完整中英日三语界面', path: '/misc/usb-test', icon: Usb, keywords: ['usb test', 'usb test online', 'webusb test', 'usb device checker', 'usb descriptor viewer', 'usb vid pid lookup', 'usb interface checker', 'USB测试', 'USB检测', '网页USB测试', '在线USB测试', 'USB设备查看', 'VID PID查询', 'USBテスト', 'USBデバイス確認', 'WebUSBテスト', 'USBチェック', 'VID PID確認'] },
     ],
   },
 ]

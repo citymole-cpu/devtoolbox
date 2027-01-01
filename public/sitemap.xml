@@ -1921,6 +1921,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zapbits.xyz/tools/misc/usb-test/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zapbits.xyz/tools/misc/used-car-value-estimator/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

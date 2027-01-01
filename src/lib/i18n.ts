@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 486 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 487 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 486 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 487 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '486 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '487 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 486 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 487 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など486の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など487の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 486 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 487 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1439,6 +1439,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "bluetooth-test": {
     "name": "Bluetooth Test",
     "description": "Free client-side online Bluetooth and Web Bluetooth capability checker. Detects navigator.bluetooth availability, secure context (HTTPS), and adapter status via getAvailability(). User-gesture triggered requestDevice lets you authorize a nearby BLE device and inspect read-only metadata (name, origin-randomized ID, GATT connection state), primary GATT services (16/32/128-bit UUID normalization with standard SIG names and categories), and optional read-only characteristic metadata, with service/name-prefix filters, disconnect/reconnect controls, and one-click report copy. Clearly explains Chromium + HTTPS requirements and iOS/Firefox limitations. Trilingual UI (ZH/EN/JA), zero writes, zero uploads, and zero localStorage persistence."
+  },
+  "usb-test": {
+    "name": "USB Test",
+    "description": "Free client-side online USB and WebUSB capability checker. Detects navigator.usb availability and secure context (HTTPS), and uses a user-gesture triggered requestDevice prompt to inspect read-only descriptor details of authorized USB devices: Vendor ID (VID), Product ID (PID), product and manufacturer names (with fallback labels), USB/device versions, masked serial number toggle, device class, and configuration/interface/endpoint lists mapped to standard USB-IF class names. Supports VID/PID/class filtering, connect/disconnect event log, and one-click report copy. Clearly explains Chromium + HTTPS requirements and OS-protected class limits. Strictly read-only, zero data sent to devices, zero uploads, zero localStorage persistence, and trilingual UI (ZH/EN/JA)."
   },
   "note-frequency-calculator": {
     "name": "Note Frequency Calculator",
@@ -3385,6 +3389,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "bluetooth-test": {
     "name": "Bluetooth テスト（Web Bluetooth）",
     "description": "無料のオンライン Bluetooth・Web Bluetooth 機能検出ツール。navigator.bluetooth の対応状況、セキュア環境（HTTPS）、getAvailability() によるアダプタ状態を確認できます。ボタン操作で requestDevice を起動し、ユーザーが許可した近くの BLE デバイスの名前・ランダム化 ID・GATT 接続状態・主要 GATT サービス（16/32/128 ビット UUID 正規化と標準 SIG 名分類）・読取専用キャラクタリスティック情報を確認可能。サービス／名前プレフィックス絞り込み、切断・再接続、レポートコピーに対応し、Chromium + HTTPS 必須および iOS/Firefox 非対応を明記。中英日 3 言語 UI、書込・送信・localStorage 保存なし。"
+  },
+  "usb-test": {
+    "name": "USB テスト（WebUSB）",
+    "description": "無料のオンライン USB・WebUSB 機能検出ツール。navigator.usb の対応状況とセキュア環境（HTTPS）を確認し、ボタン操作で requestDevice を起動してユーザーが許可した USB デバイスの読取専用記述子（VID/PID、製品名・メーカー名の代替表示、USB・デバイスバージョン、シリアル番号マスク切替、デバイスクラス、構成・インタフェース・エンドポイント一覧と USB-IF 標準クラス名）を表示できます。VID/PID/クラス絞り込み、接続・切断ログ、レポートコピーに対応し、Chromium + HTTPS 必須や OS 保護クラスの制限を明記。完全読取専用、デバイスへのデータ送信・アップロード・localStorage 保存なし、中英日 3 言語 UI。"
   },
   "note-frequency-calculator": {
     "name": "音名・周波数計算機",
