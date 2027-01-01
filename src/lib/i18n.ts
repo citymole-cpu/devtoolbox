@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 484 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 485 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 484 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 485 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '484 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '485 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 484 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 485 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など484の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など485の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 484 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 485 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1431,6 +1431,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "cpu-benchmark": {
     "name": "CPU Benchmark",
     "description": "Free client-side online CPU benchmark estimating single-core JavaScript performance across 5 deterministic workloads (integer & bitwise, floating-point math, string & regex, array sorting & binary search, and JSON stringify/parse). Runs asynchronously in chunks with live progress, 1/3/5-round repeats, optional JIT warmup, logarithmic and linear throughput scoring modes, median/best/worst/CV% statistics, weighted overall score, S–D reference tier, in-memory session comparison history, and one-click report copy. Clearly labeled as a local browser JS relative estimate affected by load and power-saving mode (not a professional hardware benchmark). Trilingual UI (ZH/EN/JA), zero uploads, zero external dependencies, and zero localStorage persistence."
+  },
+  "gpu-test": {
+    "name": "GPU Test",
+    "description": "Free client-side online GPU and WebGL capability checker. One-click inspection of WebGL 1/2 contexts, vendor and renderer info (via WEBGL_debug_renderer_info when available, clearly explaining browser privacy restrictions when masked), software renderer detection, WebGPU API probe, key hardware limits (max texture size, renderbuffer, anisotropy, texture units, WebGL2 limits), capability checklist with S–D reference tier, and categorized extension search. Includes an optional procedural shader render-load FPS test (light/medium/heavy presets, progress bar, stop button, avg/median/1% Low FPS, P95 frame time, jitter, drop ratio, in-memory session comparison) and one-click report copy. Clearly notes results are local browser estimates capped by refresh rate and affected by drivers and power-saving mode. Trilingual UI (ZH/EN/JA), zero uploads, zero external assets, and zero localStorage persistence."
   },
   "note-frequency-calculator": {
     "name": "Note Frequency Calculator",
@@ -3369,6 +3373,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "cpu-benchmark": {
     "name": "CPU ベンチマーク（速度テスト）",
     "description": "5 種類の決定論的 JavaScript 負荷（整数・ビット演算、浮動小数点演算、文字列・正規表現、配列ソート・二分探索、JSON シリアライズ/パース）でシングルスレッド相対性能を測定する無料オンライン CPU ベンチマークツール。チャンク分割の非同期実行と進捗表示、1/3/5 回ラウンド計測、JIT 予熱、対数正規化／線形スループット切替、中央値・最速・最遅・CV% 統計、加重総合スコア、S〜D 参考ランク、メモリ内比較履歴、レポートコピーに対応。負荷や省電力モードに影響されるブラウザ相対推定値（専門ベンチマークではない）であることを明記。中英日 3 言語 UI、外部送信・外部依存・localStorage 保存なし。"
+  },
+  "gpu-test": {
+    "name": "GPU テスト（WebGL・描画負荷）",
+    "description": "無料のオンライン GPU・WebGL 機能検出ツール。WebGL 1/2 コンテキスト、ベンダー／レンダラー情報（WEBGL_debug_renderer_info 対応時、非公開時はプライバシー制限を明示）、ソフトウェアレンダラー検出、WebGPU API 検出、最大テクスチャ・レンダーバッファ・異方性フィルタ等の主要上限値、S〜D 参考ランク付き機能チェックリスト、カテゴリ別拡張機能検索をワンクリックで確認。プロシージャルシェーダーによる任意の描画負荷 FPS テスト（軽量/標準/高負荷、進捗バー、停止ボタン、平均/中央値/1% Low FPS、P95 フレーム時間、ジッター、ドロップ率、メモリ内比較履歴）とレポートコピーを搭載。リフレッシュレート上限や省電力モードの影響を受けるブラウザ推定値であることを明記。中英日 3 言語 UI、外部送信・外部素材・localStorage 保存なし。"
   },
   "note-frequency-calculator": {
     "name": "音名・周波数計算機",

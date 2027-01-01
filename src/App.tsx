@@ -330,6 +330,7 @@ const PrinterTest = lazy(() => import('./pages/misc/PrinterTest'))
 const VibrationTest = lazy(() => import('./pages/misc/VibrationTest'))
 const GyroscopeTest = lazy(() => import('./pages/misc/GyroscopeTest'))
 const CpuBenchmark = lazy(() => import('./pages/misc/CpuBenchmark'))
+const GpuTest = lazy(() => import('./pages/misc/GpuTest'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -843,6 +844,7 @@ export default function App() {
         <Route path="/misc/vibration-test" element={<VibrationTest />} />
         <Route path="/misc/gyroscope-test" element={<GyroscopeTest />} />
         <Route path="/misc/cpu-benchmark" element={<CpuBenchmark />} />
+        <Route path="/misc/gpu-test" element={<GpuTest />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
