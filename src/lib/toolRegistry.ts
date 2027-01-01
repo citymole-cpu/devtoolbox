@@ -131,6 +131,7 @@ import {
   BatteryCharging,
   Vibrate,
   Compass,
+  Cpu,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -720,6 +721,7 @@ export const categories: CategoryInfo[] = [
       { id: 'printer-test', name: '打印机测试页', description: '纯前端在线打印机测试页生成工具（Printer Test / Print Test Page / プリンターテスト）：生成可打印的纯矢量测试页图案，包含 CMYK/RGB/50% 灰纯色块、可调级数灰阶阶梯（8/11/16 级）、100%–10% 浓度色条、0.25pt–4pt 细线阶梯与文字清晰度样本、以及毫米/英寸校准边距标尺与安全框；支持 A4/Letter/A5/Legal/B5/A3 纸张与横纵向切换、页边距与缩放溢出估算、按需勾选图案组合并一键调用浏览器打印（@media print 仅输出测试页区域）；明确提示实际效果取决于打印机与驱动设置、建议先普通纸试打，完整中英日三语界面，零外部素材、零上传、零持久化（不写入 localStorage）', path: '/misc/printer-test', icon: Printer, keywords: ['printer test', 'printer test page', 'print test page', 'color printer test', 'cmyk test page', 'grayscale print test', 'print alignment test', 'margin test page', '打印机测试', '打印机测试页', '打印测试页', '彩色打印测试', '黑白打印测试', '喷墨测试页', 'プリンターテスト', '印刷テストページ', 'テスト印刷', 'カラー印刷テスト', 'グレースケール印刷テスト'] },
       { id: 'vibration-test', name: '手机震动测试', description: '纯前端在线手机震动与马达检测工具（Vibration Test / Vibrate Test / バイブレーションテスト）：基于标准 Vibration API（navigator.vibrate）触发短震、长震、双震、心跳、三连震、SOS、渐变脉冲及自定义毫秒时长序列，内置非法值过滤、单段钳制与总时长上限校验、实时可视化震动节奏时间轴（震动/停顿/脉冲数/占空比）、循环重复开关与一键停止；自动检测当前设备与浏览器兼容性并明确提示桌面端与 iOS 限制，记录仅内存测试次数与日志（不写入 localStorage），完整中英日三语界面，零上传、零外部素材', path: '/misc/vibration-test', icon: Vibrate, keywords: ['vibration test', 'vibrate test', 'phone vibration test', 'mobile vibration test', 'online vibration test', 'haptic test', 'vibration motor test', 'navigator vibrate', '手机震动测试', '震动测试', '马达测试', '手机马达检测', '在线震动测试', '震动器测试', 'バイブレーションテスト', '振動テスト', 'スマホ振動テスト', 'バイブテスト', 'バイブ確認'] },
       { id: 'gyroscope-test', name: '陀螺仪测试', description: '纯前端在线陀螺仪与方向传感器测试工具（Gyroscope Test / Orientation Sensor Test / ジャイロスコープテスト）：实时读取 DeviceOrientation 与 DeviceMotion 数据，展示三轴角度（alpha 0–360° / beta -180–180° / gamma -90–90°）、罗盘方位、线性与含重力加速度、角速度、倾斜方向与静止/移动状态判定，配备 SVG 水平仪气泡、3D 姿态预览与合加速度走势图，支持有界采样缓冲统计（均值/峰值）、开始/暂停/重置与一键复制报告；兼容 iOS Safari 用户手势 requestPermission() 授权，并对桌面端无传感器与非 HTTPS 环境提供明确提示，完整中英日三语界面，零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/gyroscope-test', icon: Compass, keywords: ['gyroscope test', 'gyro test', 'accelerometer test', 'orientation sensor test', 'device orientation test', 'device motion test', 'tilt sensor test', 'spirit level online', '陀螺仪测试', '重力感应测试', '加速度计测试', '方向传感器测试', '手机陀螺仪检测', '水平仪测试', 'ジャイロスコープテスト', '加速度センサーテスト', 'ジャイロテスト', '傾きセンサーテスト', 'スマホセンサーテスト'] },
+      { id: 'cpu-benchmark', name: 'CPU 基准测试（CPU跑分）', description: '纯前端在线 CPU 基准测试工具（CPU Benchmark / Processor Benchmark / CPUベンチマーク）：通过整数与位运算、浮点数学、字符串与正则、数组排序与二分查找、JSON 序列化/解析 5 项确定性 JS 计算负载分块异步测试单核性能，支持 1/3/5 轮重复、JIT 预热、对数归一化与线性吞吐率双计分模式，输出各分项中位/最快/最慢耗时、变异系数（CV%）、加权总分与 S–D 参考等级，配备进度条、内存会话对比记录与一键复制报告；明确标注结果为本机浏览器 JS 单核相对估算（受设备负载与省电模式影响，非专业跑分），完整中英日三语界面，零上传、零外部依赖、零持久化（不写入 localStorage）', path: '/misc/cpu-benchmark', icon: Cpu, keywords: ['cpu benchmark', 'cpu benchmark online', 'cpu test online', 'cpu speed test', 'processor benchmark', 'single core js benchmark', 'browser cpu test', 'cpu score test', 'cpu基准测试', 'cpu跑分', 'cpu性能测试', '在线cpu测试', 'cpu单核测试', 'cpuベンチマーク', 'cpu速度テスト', 'cpu性能テスト', 'オンラインcpuテスト'] },
     ],
   },
 ]
