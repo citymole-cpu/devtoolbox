@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 479 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 480 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 479 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 480 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '479 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '480 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 479 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 480 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など479の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など480の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 479 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 480 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1499,6 +1499,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "monitor-test": {
     "name": "Monitor Test",
     "description": "Free client-side online display and monitor test suite generated purely via CSS/HTML. Includes solid colors (black, white, red, green, blue) for uniformity and backlight bleed, smooth grayscale/R/G/B/RGB spectrum gradients for color banding, dark/light contrast clipping ramps, 8/16/32-step grayscale ramps, and vertical/horizontal fine stripes, checkerboard, and geometry grid patterns for sharpness and moiré checks. Clear annotations explain what to look for on each pattern. Supports native Fullscreen API with automatic in-page overlay fallback, click/arrow/Space switching, Esc exit, and H to toggle labels. Trilingual UI (ZH/EN/JA), zero external images, zero uploads, and zero localStorage persistence."
+  },
+  "fps-test": {
+    "name": "FPS Test",
+    "description": "Free client-side online FPS and frame time test powered by requestAnimationFrame. Measures actual browser rendering FPS (instant, sliding average, overall average, and 1% low), frame time statistics (mean, median, P95, max, jitter std dev), and dropped frame count/rate with a live frame time trend chart and distribution histogram. Includes four pure client-side Canvas animation load presets (None, Light, Medium, Heavy) with an in-memory snapshot comparison table, configurable drop threshold, sliding window, and bounded buffer, plus start/pause/reset and one-click report copy. Clearly notes results are capped by display refresh rate / VSync. Trilingual UI (ZH/EN/JA), zero uploads, zero external assets, and zero localStorage persistence."
   },
   "virtual-violin": {
     "name": "Virtual Violin",
@@ -3417,6 +3421,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "monitor-test": {
     "name": "モニターテスト（ディスプレイテスト）",
     "description": "CSS/HTML でリアルタイム生成する無料のオンラインモニター総合テストツール。黒・白・赤・緑・青の単色（光漏れ・輝度ムラ確認）、グレー／赤／緑／青／RGB スペクトルの滑らかなグラデーション（バンディング確認）、暗部・明部コントラスト段階（黒つぶれ・白飛び確認）、8/16/32 段階グレースケール、垂直・水平細線／微細チェッカーボード／幾何学グリッドの鮮鋭度パターンを収録。各パターンで確認ポイントを明示し、Fullscreen API とページ内オーバーレイ自動フォールバック、クリック／左右キー／スペース切替、Esc 終了、H キー案内非表示に対応。中英日 3 言語 UI、外部画像・外部送信・localStorage 保存なし。"
+  },
+  "fps-test": {
+    "name": "FPSテスト（フレームレートテスト）",
+    "description": "requestAnimationFrame でブラウザの実際の描画 FPS（瞬間値・移動平均・全体平均・1% Low）、フレーム時間統計（平均・中央値・P95・最大・ジッター標準偏差）、ドロップフレーム数・割合をリアルタイム計測する無料オンラインツール。フレーム時間推移グラフと分布ヒストグラムに加え、なし／軽／中／重の 4 段階 Canvas アニメーション負荷とメモリ内スナップショット比較表、閾値・移動平均窓・バッファ上限調整、開始／一時停止／リセット、レポートコピーに対応。モニターのリフレッシュレート上限の影響を受ける旨を明記。中英日 3 言語 UI、外部送信・外部素材・localStorage 保存なし。"
   },
   "virtual-violin": {
     "name": "バーチャルバイオリン（オンラインバイオリン）",
