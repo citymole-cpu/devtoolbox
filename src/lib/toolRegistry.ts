@@ -129,6 +129,7 @@ import {
   AudioLines,
   ListMusic,
   BatteryCharging,
+  Vibrate,
 } from 'lucide-react'
 
 export interface ToolInfo {
@@ -716,6 +717,7 @@ export const categories: CategoryInfo[] = [
       { id: 'monitor-test', name: '显示器测试', description: '纯前端在线显示器综合测试工具（Monitor Test / Screen Test / モニターテスト）：提供纯色均匀性（黑/白/红/绿/蓝）、灰度/红/绿/蓝/RGB 全色谱平滑渐变（排查色带与断层）、暗部/亮部对比度阶梯（排查死黑与死白截断）、8/16/32 级灰阶阶梯及垂直/水平细条纹、精细棋盘格与几何网格清晰度图案，实时标注每张图案的检测重点；支持 Fullscreen API 原生全屏与页内大图自动降级、点击/左右键/空格切换、Esc 退出与 H 键隐藏标注，完整中英日三语界面，零外部图片素材、零上传、零持久化（不写入 localStorage）', path: '/misc/monitor-test', icon: Monitor, keywords: ['monitor test', 'screen test', 'display test', 'monitor color test', 'lcd test', 'monitor calibration test', 'color banding test', 'contrast test', 'grayscale test', 'sharpness test', '显示器测试', '屏幕测试', '显示器检测', '色带测试', '对比度测试', '灰阶测试', '清晰度测试', '漏光测试', 'モニターテスト', 'ディスプレイテスト', '画面テスト', 'グラデーションテスト', 'コントラストテスト', 'グレースケールテスト'] },
       { id: 'fps-test', name: '帧率测试（FPS Test）', description: '纯前端在线帧率测试工具（FPS Test / Frame Rate Test / FPSテスト）：基于 requestAnimationFrame 实时测量浏览器实际渲染 FPS（瞬时/滑动平均/整体平均/1% Low）、帧时间均值/中位/P95/最大/抖动标准差、掉帧计数与占比，提供实时帧时间走势图与帧时间分布直方图，内置无/轻/中/重四档纯前端 Canvas 动画负载及仅内存快照对比表、可调掉帧阈值/缓冲上限/滑动窗口、开始/暂停/重置与一键复制报告；明确标注受显示器刷新率上限影响，完整中英日三语界面，零上传、零外部素材、零持久化（不写入 localStorage）', path: '/misc/fps-test', icon: Activity, keywords: ['fps test', 'frame rate test', 'fps meter', 'check fps online', 'frame time test', '1 percent low fps', 'fps benchmark', 'browser fps test', '帧率测试', 'fps测试', '帧率检测', '在线帧率测试', '帧时间测试', '掉帧检测', 'fpsテスト', 'フレームレートテスト', 'フレームタイム計測', 'fps測定'] },
       { id: 'printer-test', name: '打印机测试页', description: '纯前端在线打印机测试页生成工具（Printer Test / Print Test Page / プリンターテスト）：生成可打印的纯矢量测试页图案，包含 CMYK/RGB/50% 灰纯色块、可调级数灰阶阶梯（8/11/16 级）、100%–10% 浓度色条、0.25pt–4pt 细线阶梯与文字清晰度样本、以及毫米/英寸校准边距标尺与安全框；支持 A4/Letter/A5/Legal/B5/A3 纸张与横纵向切换、页边距与缩放溢出估算、按需勾选图案组合并一键调用浏览器打印（@media print 仅输出测试页区域）；明确提示实际效果取决于打印机与驱动设置、建议先普通纸试打，完整中英日三语界面，零外部素材、零上传、零持久化（不写入 localStorage）', path: '/misc/printer-test', icon: Printer, keywords: ['printer test', 'printer test page', 'print test page', 'color printer test', 'cmyk test page', 'grayscale print test', 'print alignment test', 'margin test page', '打印机测试', '打印机测试页', '打印测试页', '彩色打印测试', '黑白打印测试', '喷墨测试页', 'プリンターテスト', '印刷テストページ', 'テスト印刷', 'カラー印刷テスト', 'グレースケール印刷テスト'] },
+      { id: 'vibration-test', name: '手机震动测试', description: '纯前端在线手机震动与马达检测工具（Vibration Test / Vibrate Test / バイブレーションテスト）：基于标准 Vibration API（navigator.vibrate）触发短震、长震、双震、心跳、三连震、SOS、渐变脉冲及自定义毫秒时长序列，内置非法值过滤、单段钳制与总时长上限校验、实时可视化震动节奏时间轴（震动/停顿/脉冲数/占空比）、循环重复开关与一键停止；自动检测当前设备与浏览器兼容性并明确提示桌面端与 iOS 限制，记录仅内存测试次数与日志（不写入 localStorage），完整中英日三语界面，零上传、零外部素材', path: '/misc/vibration-test', icon: Vibrate, keywords: ['vibration test', 'vibrate test', 'phone vibration test', 'mobile vibration test', 'online vibration test', 'haptic test', 'vibration motor test', 'navigator vibrate', '手机震动测试', '震动测试', '马达测试', '手机马达检测', '在线震动测试', '震动器测试', 'バイブレーションテスト', '振動テスト', 'スマホ振動テスト', 'バイブテスト', 'バイブ確認'] },
     ],
   },
 ]

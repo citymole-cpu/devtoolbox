@@ -108,10 +108,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '深色模式 · 护眼沉浸',
     featureSearch: 'Ctrl+K 全局快速搜索',
     heroTitle: '开发者工具箱',
-    heroSubtitle: '全套 481 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
+    heroSubtitle: '全套 482 个常用开发工具，覆盖 JSON、编解码、加解密、格式转换、图片媒体、文本处理与速查对照，100% 离线运行。',
     getExtension: '安装 Chrome 扩展',
     homeIntroTitle: '关于 DevToolBox',
-    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 481 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
+    homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 482 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
     favorites: '我的收藏',
@@ -175,10 +175,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: 'Dark Mode Support',
     featureSearch: 'Ctrl+K Quick Search',
     heroTitle: 'Developer Toolbox',
-    heroSubtitle: '481 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
+    heroSubtitle: '482 offline developer utilities: JSON, encoders, cryptography, converters, image media, and technical references.',
     getExtension: 'Get the Chrome Extension',
     homeIntroTitle: 'About DevToolBox',
-    homeIntroP1: 'DevToolBox is a free online developer toolbox with 481 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
+    homeIntroP1: 'DevToolBox is a free online developer toolbox with 482 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
     favorites: 'Favorites',
@@ -242,10 +242,10 @@ export const translations: Record<Language, TranslationDictionary> = {
     featureDarkMode: '目に優しいダークモード',
     featureSearch: 'Ctrl+K 高速インクリメンタル検索',
     heroTitle: '開発者ツールボックス',
-    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など481の必須ツールをオフラインで一括提供。',
+    heroSubtitle: 'JSON整形、暗号化、エンコード/デコード、画像処理、コマンド早見表など482の必須ツールをオフラインで一括提供。',
     getExtension: 'Chrome 拡張機能をインストール',
     homeIntroTitle: 'DevToolBox について',
-    homeIntroP1: 'DevToolBox は 481 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
+    homeIntroP1: 'DevToolBox は 482 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
 
     favorites: 'お気に入り',
@@ -1507,6 +1507,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "printer-test": {
     "name": "Printer Test Page",
     "description": "Free client-side vector printer test page generator. Creates printable test patterns including solid CMYK/RGB/50% gray color blocks, configurable grayscale step ramps (8/11/16 steps), 100%–10% density color bars, 0.25pt–4pt fine line ladders and text sharpness samples, and mm/inch calibration margin rulers with safe frames. Supports A4/Letter/A5/Legal/B5/A3 paper sizes, portrait/landscape orientation, margin and scale overflow estimation, selectable pattern combinations, and one-click printing via window.print() (@media print isolates only the test sheet). Reminds users that output depends on printer/driver settings and to test on plain paper first. Trilingual UI (ZH/EN/JA), zero external assets, zero uploads, and zero localStorage persistence."
+  },
+  "vibration-test": {
+    "name": "Vibration Test",
+    "description": "Free client-side phone vibration and motor tester powered by the standard Vibration API (navigator.vibrate). Includes presets (Short, Long, Double, Heartbeat, Triple, SOS, Gradual Pulse) and a custom millisecond sequence editor with validation (invalid token filtering, per-segment clamping, segment count and total duration caps), a live synced timeline bar with pulse and duty-cycle stats, optional loop mode, and one-click stop. Detects API availability and clearly explains desktop and iOS WebKit limitations. In-memory test counter and run log only (zero localStorage, zero uploads, zero external assets). Trilingual UI (ZH/EN/JA)."
   },
   "virtual-violin": {
     "name": "Virtual Violin",
@@ -3433,6 +3437,10 @@ export const toolTranslations: Record<Language, Record<string, { name: string; d
   "printer-test": {
     "name": "プリンターテストページ（印刷テスト）",
     "description": "ブラウザ内で生成する無料のベクター印刷テストページツール。CMYK/RGB/50%グレーのベタ色ブロック、段数切替可能なグレースケール階段（8/11/16段）、100%〜10%濃度カラーバー、0.25pt〜4pt細線サンプルと文字鮮鋭度テスト、mm/inchキャリブレーション余白定規と安全枠を収録。A4/Letter/A5/Legal/B5/A3用紙・縦横切替・余白と倍率のはみ出し推定・パターン選択印刷（@media printでテスト領域のみ出力）に対応。結果はプリンターやドライバー設定に依存するため普通紙での試し刷りを案内。中英日3言語UI、外部素材・外部送信・localStorage保存なし。"
+  },
+  "vibration-test": {
+    "name": "バイブレーションテスト（スマホ振動テスト）",
+    "description": "標準 Vibration API（navigator.vibrate）を使った無料のオンラインスマホ振動・モーター確認ツール。短振動・長振動・2回振動・鼓動・3連パルス・SOS・段階パルスとカスタムミリ秒シーケンス入力（不正値除外・区間クランプ・合計時間上限チェック付き）、リアルタイム同期タイムラインとパルス数／稼働率統計、ループ再生・ワンクリック停止に対応。環境互換性を自動判定しデスクトップおよび iOS WebKit 制限を明示。テスト回数・履歴はメモリ内のみ（localStorage 保存・外部送信・外部素材なし）。中英日 3 言語 UI。"
   },
   "virtual-violin": {
     "name": "バーチャルバイオリン（オンラインバイオリン）",
