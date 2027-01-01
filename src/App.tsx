@@ -333,6 +333,7 @@ const CpuBenchmark = lazy(() => import('./pages/misc/CpuBenchmark'))
 const GpuTest = lazy(() => import('./pages/misc/GpuTest'))
 const BluetoothTest = lazy(() => import('./pages/misc/BluetoothTest'))
 const UsbTest = lazy(() => import('./pages/misc/UsbTest'))
+const StylusTest = lazy(() => import('./pages/misc/StylusTest'))
 const GridPaperGenerator = lazy(() => import('./pages/misc/GridPaperGenerator'))
 const FileInspector = lazy(() => import('./pages/misc/FileInspector'))
 const MockDataGenerator = lazy(() => import('./pages/misc/MockDataGenerator'))
@@ -849,6 +850,7 @@ export default function App() {
         <Route path="/misc/gpu-test" element={<GpuTest />} />
         <Route path="/misc/bluetooth-test" element={<BluetoothTest />} />
         <Route path="/misc/usb-test" element={<UsbTest />} />
+        <Route path="/misc/stylus-test" element={<StylusTest />} />
         <Route path="/misc/grid-paper" element={<GridPaperGenerator />} />
         <Route path="/misc/file-inspector" element={<FileInspector />} />
         <Route path="/misc/mock-data" element={<MockDataGenerator />} />
