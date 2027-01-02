@@ -11,6 +11,7 @@ import {
 } from 'lucide-react'
 import { ToolPage } from '../../components/ToolPage'
 import { CopyButton } from '../../components/CopyButton'
+import { ToolGuide } from '../../components/ToolGuide'
 import { useI18n } from '../../components/I18nProvider'
 import { copyToClipboard, downloadFile } from '../../lib/utils'
 import {
@@ -615,6 +616,7 @@ export default function PasswordGenerator() {
           </p>
         </div>
       </div>
+      <ToolGuide toolId="password-generator" />
     </ToolPage>
   )
 }

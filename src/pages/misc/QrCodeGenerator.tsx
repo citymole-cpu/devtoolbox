@@ -14,6 +14,7 @@ import {
 } from 'lucide-react'
 import { ToolPage } from '../../components/ToolPage'
 import { CopyButton } from '../../components/CopyButton'
+import { ToolGuide } from '../../components/ToolGuide'
 import { useI18n } from '../../components/I18nProvider'
 import type { Language } from '../../lib/i18n'
 import {
@@ -888,6 +889,7 @@ export default function QrCodeGenerator() {
           </div>
         </div>
       </div>
+      <ToolGuide toolId="qr-code-generator" />
     </ToolPage>
   )
 }

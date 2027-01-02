@@ -2,6 +2,7 @@ import { useState, useCallback, useMemo } from 'react'
 import { Search, Tag, Hash, Replace, AlertCircle, Eraser, Sparkles } from 'lucide-react'
 import { ToolPage } from '../../components/ToolPage'
 import { CopyButton } from '../../components/CopyButton'
+import { ToolGuide } from '../../components/ToolGuide'
 import { useI18n } from '../../components/I18nProvider'
 import { regexTesterTranslations } from '../../lib/i18n'
 import {
@@ -420,6 +421,7 @@ export default function RegexTester() {
           </div>
         )}
       </div>
+      <ToolGuide toolId="regex-tester" />
     </ToolPage>
   )
 }

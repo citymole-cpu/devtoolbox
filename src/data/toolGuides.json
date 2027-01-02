@@ -535,5 +535,541 @@
         }
       }
     }
+  },
+  "regex-tester": {
+    "relatedToolIds": [
+      "text-replace",
+      "diff-checker",
+      "text-stats",
+      "text-sort",
+      "json-path",
+      "url-parser"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "可以直接点击顶部「常用预设」（邮箱、URL、手机号、日期、IPv4、中文、身份证）一键填入表达式、标志与示例文本，或在输入框手动编写正则表达式。",
+          "在表达式右侧勾选需要的正则标志（g 全局、i 忽略大小写、m 多行、s dotAll、u Unicode、y 粘性），默认开启 g；若语法有误，输入框下方会立即显示错误提示。",
+          "在「测试文本」区域粘贴待匹配内容，下方会实时展示高亮匹配结果、捕获组颜色图例（$0 完整匹配及 $1、$2… 分组）与匹配明细表（位置区间、分组值与单条复制）。",
+          "如需批量替换，在最下方「替换规则」输入框填写替换模板（支持 $1、$2 等捕获组引用），即可实时预览并一键复制替换后的文本。"
+        ],
+        "faqs": [
+          {
+            "q": "我输入的正则表达式和测试文本会上传到服务器吗？",
+            "a": "不会。所有正则编译、匹配扫描、分组索引计算与替换预览均在浏览器本地通过 JavaScript 原生 RegExp 引擎执行，不会发送任何网络请求。"
+          },
+          {
+            "q": "输入正则时为什么不需要自己加首尾斜杠 /…/？",
+            "a": "页面输入框两侧已经固定渲染了 / 分隔符，并由右侧复选框控制标志位（g/i/m/s/u/y）。只需填写模式本身（例如 (\\d{4})-(\\d{2})-(\\d{2})），若把首尾斜杠一起粘进去会被当作普通字符匹配。"
+          },
+          {
+            "q": "为什么会提示语法错误，或者匹配不到预期内容？",
+            "a": "常见语法错误包括未闭合的括号 () / 方括号 []、非法量词或未转义的特殊字符（如 . ? + *）。若无报错却匹配不到多行文本中的 ^ 或 $，请检查是否勾选了 m（多行）标志；若只想匹配一次以外的全部结果，请保持 g（全局）标志开启。"
+          },
+          {
+            "q": "本工具基于哪种正则引擎？有哪些功能边界？",
+            "a": "使用当前浏览器的 JavaScript RegExp 引擎，因此不支持 PCRE/Python 独有的部分语法（如 (?P<name>...)）。为防止页面卡死，单次最多展示 5000 条匹配记录；对于零宽断言产生的空匹配会以 ∅ 标记显示。若需要排查复杂回溯性能，请避免粘贴超长灾难性回溯表达式。"
+          }
+        ],
+        "example": {
+          "title": "提取并转换日期格式（捕获组 + 替换）",
+          "description": "使用预设的日期分组正则并开启 g 标志，将 YYYY-MM-DD / YYYY/MM/DD 统一替换为 YYYY-MM-DD：",
+          "input": "Pattern: (\\d{4})[-/](\\d{2})[-/](\\d{2})\nFlags: g\nText: 2026-12-08 / 2025/01/15\nReplace: $1-$2-$3",
+          "output": "2026-12-08 / 2025-01-15"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Click any preset chip at the top (Email, URL, Mobile, Date, IPv4, Chinese, ID Card) to populate a ready-made pattern, flags, and sample text, or type your own regex.",
+          "Toggle regex flags below the input (g, i, m, s, u, y — g is enabled by default). Any invalid syntax shows an immediate error banner.",
+          "Paste your sample text into the Test Text box to inspect highlighted matches, color-coded capture group legends ($0 full match, $1/$2… groups), and the detailed match table with character ranges.",
+          "Enter a replacement template in the Replace section (such as $1-$2-$3) to preview and copy the transformed output in real time."
+        ],
+        "faqs": [
+          {
+            "q": "Are my regex patterns and test strings uploaded to a server?",
+            "a": "No. Compilation, matching, capture group indexing, and replacement previews run entirely locally in your browser using the native JavaScript RegExp engine."
+          },
+          {
+            "q": "Should I include the leading and trailing slashes /.../ in the pattern field?",
+            "a": "No. The / delimiters are already shown around the input and flags are controlled by checkboxes. Enter only the pattern body (for example (\\d{4})-(\\d{2})-(\\d{2}))."
+          },
+          {
+            "q": "Why am I getting a syntax error or zero matches?",
+            "a": "Syntax errors usually come from unclosed parentheses/brackets or unescaped special characters. If there is no error but ^ or $ fails on multi-line input, enable the m flag; to find every occurrence, keep g enabled."
+          },
+          {
+            "q": "Which regex flavor is used and what are the limits?",
+            "a": "It uses JavaScript's built-in RegExp engine, so non-JS syntax (such as Python (?P<name>...)) is not supported. Results are capped at 5,000 matches to keep the tab responsive, and zero-length matches are rendered with an ∅ marker."
+          }
+        ],
+        "example": {
+          "title": "Match and normalize dates with capture groups",
+          "description": "Test a date regex with flag g and replace slash or hyphen separators using $1-$2-$3:",
+          "input": "Pattern: (\\d{4})[-/](\\d{2})[-/](\\d{2})\nFlags: g\nText: 2026-12-08 / 2025/01/15\nReplace: $1-$2-$3",
+          "output": "2026-12-08 / 2025-01-15"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "上部のプリセット（メール・URL・携帯番号・日付・IPv4・漢字・ID番号）をクリックして式・フラグ・例文を一括入力するか、任意の正規表現を入力します。",
+          "フラグ（g / i / m / s / u / y、初期値は g のみオン）を切り替えます。構文エラーがある場合は直下にエラーメッセージが即時表示されます。",
+          "テスト文字列欄にテキストを貼り付けると、一致部分のハイライト、キャプチャグループ凡例（$0 全体一致・$1/$2… グループ）、一致位置とグループ値の一覧表が更新されます。",
+          "置換プレビュー欄に $1-$2-$3 のような置換テンプレートを入力すると、置換結果をリアルタイムで確認・コピーできます。"
+        ],
+        "faqs": [
+          {
+            "q": "入力した正規表現やテスト文字列はサーバーに送信されますか？",
+            "a": "いいえ。コンパイル・一致検索・グループ解析・置換プレビューはすべてブラウザ内の JavaScript 標準 RegExp エンジンでローカル実行されます。"
+          },
+          {
+            "q": "前後のスラッシュ /.../ も入力する必要がありますか？",
+            "a": "不要です。入力欄の左右に / が表示されており、フラグはチェックボックスで指定します。パターン本体のみを入力してください。"
+          },
+          {
+            "q": "構文エラーや一致しない場合の確認ポイントは？",
+            "a": "括弧の閉じ忘れや特殊文字のエスケープ漏れが主なエラー原因です。複数行テキストで ^ / $ が一致しない場合は m フラグを、全件検索したい場合は g フラグを有効にしてください。"
+          },
+          {
+            "q": "対応する正規表現エンジンと上限は？",
+            "a": "JavaScript の RegExp に準拠するため、Python 独自の (?P<name>...) などには非対応です。ブラウザの応答性を保つため表示上限は最大 5,000 件で、ゼロ幅マッチは ∅ として表示されます。"
+          }
+        ],
+        "example": {
+          "title": "キャプチャグループで日付表記を統一",
+          "description": "フラグ g をオンにしてスラッシュ・ハイフン混在の日付を YYYY-MM-DD に置換します：",
+          "input": "Pattern: (\\d{4})[-/](\\d{2})[-/](\\d{2})\nFlags: g\nText: 2026-12-08 / 2025/01/15\nReplace: $1-$2-$3",
+          "output": "2026-12-08 / 2025-01-15"
+        }
+      }
+    }
+  },
+  "qr-code-generator": {
+    "relatedToolIds": [
+      "qr-decode",
+      "barcode-generator",
+      "svg-viewer",
+      "svg-optimizer",
+      "url-parser"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "先选择「内容类型」标签（网址链接、纯文本、Wi-Fi 网络、电子名片 vCard），也可点击顶部「快速示例」一键填入演示数据。",
+          "按所选类型填写表单字段；右侧会实时校验并绘制二维码预览，下方可展开查看实际编码载荷内容（如 WIFI:... 或 BEGIN:VCARD）。",
+          "在「样式与编码参数」中调整纠错等级（L/M/Q/H）、导出尺寸（256 / 512 / 1024 px）、前景色/背景色，并按需勾选「在二维码中心添加 Logo 占位区」。",
+          "确认预览可清晰识别后，点击「下载 PNG」保存位图，或点击「复制 SVG 代码」/「下载 SVG」获取矢量图；如需打印或放 Logo 占位，建议选择 Q 或 H 纠错等级。"
+        ],
+        "faqs": [
+          {
+            "q": "生成的二维码内容（如 Wi-Fi 密码、名片信息）会上传吗？",
+            "a": "不会。二维码矩阵编码、Canvas 预览、PNG 与 SVG 导出均在浏览器本地完成，数据不会离开你的设备。但请注意二维码本身是明文编码，任何人扫码都能读取其中的内容。"
+          },
+          {
+            "q": "各内容类型有什么格式要求？为什么提示校验失败？",
+            "a": "「网址链接」必须以 http:// 或 https:// 开头并包含有效域名（或 localhost）；「Wi-Fi」在 WPA/WEP 加密模式下必须填写密码，开放网络请切换为「无密码」；「电子名片 vCard」必须填写姓名，且邮箱若填写需为合法格式；前景色与背景色需为 #RGB 或 #RRGGBB 十六进制色值。"
+          },
+          {
+            "q": "开启中心 Logo 占位区后扫不出来怎么办？",
+            "a": "中心占位区会遮挡一部分码点（仅绘制纯色圆角方块，不嵌入外部图片）。开启时请将纠错等级设为 M、Q 或 H（优先推荐 H，约 30% 容错），并保持前景色明显深于背景色、留足对比度。"
+          },
+          {
+            "q": "为什么长文本有时会提示「内容过长或无法编码」？",
+            "a": "标准二维码容量受字符长度（尤其是中文 UTF-8 字节数）与纠错等级共同限制：纠错等级越高可用容量越小。建议精简文本、改用短链接，或适当降低纠错等级（如从 H 调至 M/L）。"
+          }
+        ],
+        "example": {
+          "title": "Wi-Fi 自动联网二维码载荷（纯演示值）",
+          "description": "切换到「Wi-Fi 网络」并填入以下演示参数（请勿在公开示例中使用真实密码），编码载荷区会输出标准 WIFI 字符串：",
+          "input": "Type: Wi-Fi\nSSID: DemoGuest-5G\nEncryption: WPA\nPassword: DemoWifiPass2026!",
+          "output": "WIFI:T:WPA;S:DemoGuest-5G;P:DemoWifiPass2026!;;"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Pick a content type tab (Website URL, Plain Text, Wi-Fi, or vCard), or click one of the Quick Examples to load sample fields.",
+          "Fill in the required fields; the right panel validates input and renders the live Canvas QR preview along with the raw encoded payload (e.g., WIFI:... or BEGIN:VCARD).",
+          "Adjust Error Correction (L/M/Q/H), Output Size (256 / 512 / 1024 px), foreground/background hex colors, and optionally toggle the solid center logo placeholder.",
+          "Click Download PNG for raster output, or Copy SVG Code / Download SVG for scalable vector graphics. Use Q or H error correction when printing or using the center placeholder."
+        ],
+        "faqs": [
+          {
+            "q": "Are my URLs, Wi-Fi credentials, or vCard contacts uploaded?",
+            "a": "No. Matrix encoding, Canvas rendering, and PNG/SVG exports happen 100% locally in your browser. Remember that QR codes store data in plain text, so anyone who scans the code can read it."
+          },
+          {
+            "q": "What validation rules apply to each input type?",
+            "a": "URLs must start with http:// or https:// and include a valid domain (or localhost). WPA/WEP Wi-Fi codes require a password (pick None for open networks). vCard requires a contact name and a valid email if entered. Colors must be valid #RGB or #RRGGBB hex values."
+          },
+          {
+            "q": "My QR code fails to scan with the center placeholder enabled — why?",
+            "a": "The center placeholder draws a solid rounded square covering middle modules (no external image is embedded). Switch error correction to M, Q, or ideally H (~30% recovery) and keep strong foreground/background contrast."
+          },
+          {
+            "q": "Why does long text show an encode failed error?",
+            "a": "Standard QR capacity decreases as payload byte length (especially multi-byte UTF-8) or error correction level increases. Shorten the content, use a shorter URL, or lower the error correction level from H to M or L."
+          }
+        ],
+        "example": {
+          "title": "Wi-Fi QR payload (demo values only)",
+          "description": "Select Wi-Fi and enter these non-production demo values to verify the encoded ZXing-compatible payload:",
+          "input": "Type: Wi-Fi\nSSID: DemoGuest-5G\nEncryption: WPA\nPassword: DemoWifiPass2026!",
+          "output": "WIFI:T:WPA;S:DemoGuest-5G;P:DemoWifiPass2026!;;"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "コンテンツ種別（URL・テキスト・Wi-Fi・電子名刺 vCard）を選択するか、上部のクイックサンプルで例を入力します。",
+          "必要な項目を入力すると、右側で入力検証とリアルタイム Canvas プレビューが行われ、実際のエンコード文字列も確認できます。",
+          "誤り訂正レベル（L/M/Q/H）、出力サイズ（256 / 512 / 1024 px）、前景色・背景色、中央ロゴ用プレースホルダーの有無を設定します。",
+          "PNG ダウンロードで画像保存、または SVG コードのコピー／SVG 保存でベクター形式を取得できます。印刷や中央プレースホルダー利用時は Q / H を推奨します。"
+        ],
+        "faqs": [
+          {
+            "q": "入力した Wi-Fi パスワードや名刺情報は外部送信されますか？",
+            "a": "いいえ。QR エンコード・Canvas 描画・PNG/SVG 出力はすべてブラウザ内で完結します。ただし QR コード自体は平文データのため、読み取れる人なら誰でも内容を確認できる点にご注意ください。"
+          },
+          {
+            "q": "入力検証エラーが出る主な条件は何ですか？",
+            "a": "URL は http:// または https:// と有効なドメイン（または localhost）が必須です。WPA/WEP の Wi-Fi はパスワード必須、vCard は氏名必須（メール入力時は形式チェックあり）、色は #RGB / #RRGGBB の HEX 形式が必要です。"
+          },
+          {
+            "q": "中央ロゴ用プレースホルダーを有効にすると読み取りにくい場合は？",
+            "a": "中央に単色の角丸四角形を描画するため、一部ドットが隠れます。誤り訂正レベルを M・Q・H（推奨は H：約 30% 復元）に上げ、前景色と背景色のコントラストを十分に確保してください。"
+          },
+          {
+            "q": "長い文章で「エンコードに失敗」と出る原因は？",
+            "a": "QR コードの容量はデータ量（日本語などの UTF-8 バイト数）と誤り訂正レベルで上限が決まります。文章を短くするか、誤り訂正レベルを下げてお試しください。"
+          }
+        ],
+        "example": {
+          "title": "Wi-Fi 接続 QR のエンコード文字列（デモ値）",
+          "description": "Wi-Fi タブで以下のテスト用ダミー値を入力すると、次のペイロード文字列が生成されます：",
+          "input": "Type: Wi-Fi\nSSID: DemoGuest-5G\nEncryption: WPA\nPassword: DemoWifiPass2026!",
+          "output": "WIFI:T:WPA;S:DemoGuest-5G;P:DemoWifiPass2026!;;"
+        }
+      }
+    }
+  },
+  "password-generator": {
+    "relatedToolIds": [
+      "password-strength",
+      "bcrypt",
+      "uuid",
+      "nanoid-ulid-generator",
+      "totp-generator"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "可以直接点击顶部「快捷预设」（强密码 16 位、易记密码 12 位、PIN 码 6 位数字），或在下方拖动滑块/输入数字自定义长度（4–64 位）与批量数量（1–10 条）。",
+          "在「字符集开关」中勾选大写字母 (A-Z)、小写字母 (a-z)、数字 (0-9) 与特殊符号 (!@#$...)，右上角会实时显示当前可用字符池大小。",
+          "按需在「安全选项」中开启「排除易混淆字符 (0, O, o, 1, l, I)」或「排除重复字符」。",
+          "每次调整选项都会通过浏览器密码学随机数接口重新生成结果，同时显示信息熵（bits）、强弱评级与预计破解时间；可单条复制、「复制全部」或「下载 .txt」，也可点击「重新生成」刷新。"
+        ],
+        "faqs": [
+          {
+            "q": "生成的密码会上传、记录或保存历史吗？",
+            "a": "不会。生成过程完全在浏览器本地调用 Web Crypto API（crypto.getRandomValues）并采用拒绝采样消除模偏差，绝不使用 Math.random()，也不会向任何服务器发送或记录生成的密码。"
+          },
+          {
+            "q": "为什么会提示「请至少选择一种字符集」或「可用字符池不足」？",
+            "a": "至少需要勾选一种字符集才能生成密码。如果开启了「排除重复字符」，目标长度不能超过当前可用字符池的去重总数（例如仅勾选数字 0-9 时最多只能生成 10 位不重复密码）。"
+          },
+          {
+            "q": "密码长度设多长比较安全？预计破解时间如何理解？",
+            "a": "页面按 10¹⁰ 次/秒（离线暴力枚举）估算破解时间，仅供参考。日常账号建议至少 12–16 位并启用大小写+数字+符号；主密码或服务器密钥建议 20 位以上。若目标网站允许，配合密码管理器使用效果最佳。"
+          },
+          {
+            "q": "「排除易混淆字符」会排除哪些字符？是否影响安全性？",
+            "a": "开启后会排除 0、O、o、1、l、I 共 6 个容易看错的字符，便于抄写或口头核对。字符池略微缩小会导致熵值轻微下降，多加 1–2 位长度即可轻松补回。"
+          }
+        ],
+        "example": {
+          "title": "可读型 12 位演示示例（非真实密码，仅供格式参考）",
+          "description": "选择「易记密码（12 位）」预设对应的参数规则；下方输出仅为演示格式，实际使用请点击上方「重新生成」获取随机密码：",
+          "input": "Length: 12 | Upper/Lower/Numbers: ON | Symbols: OFF | Exclude ambiguous (0,O,o,1,l,I): ON",
+          "output": "DEMO-ONLY: k7Rm9VpQ3xNw (illustrative format only — never reuse)"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Choose a Quick Preset (Strong 16, Readable 12, or 6-Digit PIN), or customize Password Length (4–64) and Batch Count (1–10) with the sliders or number inputs.",
+          "Toggle character sets — Uppercase (A-Z), Lowercase (a-z), Numbers (0-9), and Symbols (!@#$...) — and watch the active character pool size update live.",
+          "Optionally enable Exclude ambiguous chars (0, O, o, 1, l, I) or Exclude duplicate characters under Advanced Rules.",
+          "Inspect each generated password alongside its entropy (bits), strength rating, and estimated crack time. Copy individually, click Copy All, download as .txt, or hit Regenerate."
+        ],
+        "faqs": [
+          {
+            "q": "Are generated passwords uploaded or logged anywhere?",
+            "a": "No. Every password is generated locally in your browser using crypto.getRandomValues with unbiased rejection sampling (never Math.random), with zero network transmission or server logging."
+          },
+          {
+            "q": "Why do I see a character set or unique-length warning?",
+            "a": "At least one character set must stay enabled. When Exclude duplicate characters is checked, length cannot exceed the active pool size (for example, digits 0–9 only can produce at most 10 unique digits)."
+          },
+          {
+            "q": "How should I interpret entropy and estimated crack time?",
+            "a": "Crack time assumes an offline brute-force rate of 10¹⁰ guesses per second as a rough benchmark. Aim for 12–16+ mixed characters for everyday accounts and 20+ for vaults or critical keys."
+          },
+          {
+            "q": "Which characters are removed by Exclude ambiguous chars?",
+            "a": "It omits 0, O, o, 1, l, and I to make manual transcription easier. The pool shrinks slightly, which you can easily offset by adding 1–2 extra characters of length."
+          }
+        ],
+        "example": {
+          "title": "Readable 12-char preset (DEMO value only)",
+          "description": "Configuration used by the Readable (12) preset. The output below is strictly an illustrative placeholder — generate a fresh password above:",
+          "input": "Length: 12 | Upper/Lower/Numbers: ON | Symbols: OFF | Exclude ambiguous (0,O,o,1,l,I): ON",
+          "output": "DEMO-ONLY: k7Rm9VpQ3xNw (illustrative format only — never reuse)"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "上部のプリセット（強力 16 桁・読みやすい 12 桁・PIN 6 桁）を選ぶか、スライダー／数値入力で長さ（4〜64 文字）と生成数（1〜10 件）を調整します。",
+          "文字種（英大文字・英小文字・数字・記号）をオン／オフすると、右上に現在の有効文字プール数が表示されます。",
+          "必要に応じて「紛らわしい文字を除外 (0, O, o, 1, l, I)」や「重複文字を除外」を有効にします。",
+          "各パスワードのエントロピー（bits）、強度判定、推定解読時間が表示されます。個別コピー・すべてコピー・.txt ダウンロード・再生成ボタンを利用できます。"
+        ],
+        "faqs": [
+          {
+            "q": "生成したパスワードはサーバーに送信・保存されますか？",
+            "a": "いいえ。ブラウザ標準の Web Crypto API（crypto.getRandomValues）とリジェクションサンプリングを使い、ローカルのみで生成します。Math.random() は使用せず、外部送信も一切ありません。"
+          },
+          {
+            "q": "「重複文字を除外」でエラーが出るのはなぜですか？",
+            "a": "選択した文字種が 0 個の場合、または重複除外オン時に長さが文字プール数を超えた場合に警告が表示されます（例：数字のみでは最大 10 桁）。長さを減らすか文字種を追加してください。"
+          },
+          {
+            "q": "安全な長さの目安と推定解読時間の見方は？",
+            "a": "解読時間は毎秒 10¹⁰ 回のオフライン総当たりを想定した目安です。一般アカウントは 12〜16 文字以上（大小英数字＋記号）、重要アカウントや鍵は 20 文字以上を推奨します。"
+          },
+          {
+            "q": "紛らわしい文字の除外で何が除かれますか？",
+            "a": "0・O・o・1・l・I の 6 文字が除外されます。プールがわずかに減るため、強度を保ちたい場合は長さを 1〜2 文字増やすと効果的です。"
+          }
+        ],
+        "example": {
+          "title": "読みやすい 12 桁設定の例（デモ値・再利用不可）",
+          "description": "「読みやすい (12桁)」プリセットのルール例です。実際の利用時は上の「再生成」ボタンで新しいランダム値を作成してください：",
+          "input": "Length: 12 | Upper/Lower/Numbers: ON | Symbols: OFF | Exclude ambiguous (0,O,o,1,l,I): ON",
+          "output": "DEMO-ONLY: k7Rm9VpQ3xNw (illustrative format only — never reuse)"
+        }
+      }
+    }
+  },
+  "cron": {
+    "relatedToolIds": [
+      "timestamp",
+      "timezone-converter",
+      "world-clock",
+      "date-calculator",
+      "time-unit-converter"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "在顶部输入框粘贴标准 5 段 Cron 表达式（分 时 日 月 周），或直接点击「常用 Cron 预设」快速加载常见定时方案。",
+          "使用下方的「可视化字段构建器」切换任意字段，选择每单位 (*)、间隔 (*/N)、区间 (起-止) 或指定值（支持多选），与顶部表达式双向同步。",
+          "查看「执行计划语义」的自然语言解释；若表达式有语法错误或越界值，页面会精确高亮出错的字段并显示错误原因。",
+          "在「未来 10 次执行时间」卡片中按本地时区核对即将触发的具体日期时间，确认无误后点击顶部「复制」按钮取走表达式。"
+        ],
+        "faqs": [
+          {
+            "q": "我粘贴的 Cron 表达式会上传到服务器吗？",
+            "a": "不会。语法解析、字段校验、语义生成（基于 cronstrue）以及未来 10 次执行时间计算全部在浏览器本地完成，不会向服务器发送任何数据。"
+          },
+          {
+            "q": "标准 5 段格式各字段范围是什么？支持 6/7 段（秒/年）吗？",
+            "a": "本工具针对标准 5 段 Vixie Cron：分（0–59）、时（0–23）、日（1–31）、月（1–12 或 JAN–DEC）、周（0–7，0 与 7 均代表周日，或 SUN–SAT）。暂不支持 Spring/Quartz 等带「秒」或「年」的 6/7 段格式以及 L/W/# 扩展符。"
+          },
+          {
+            "q": "同时填写「日」和「周」时为什么触发次数比预期多？",
+            "a": "按标准 Vixie Cron 规范，当「日」和「周」两个字段同时不为 * 时采用 OR（并集）语义：满足「日」或满足「周」任一条件就会触发。例如 0 9 15 * MON 会在每月 15 号或每周一 09:00 执行。"
+          },
+          {
+            "q": "为什么提示「未来 100 年内没有匹配的日期」？",
+            "a": "表达式本身语法可能合法，但组合日期在日历上不存在（例如 0 0 31 2 * 表示 2 月 31 日）。另外请注意 2 月 29 日仅在闰年触发，31 日在小月会自动跳过；且预览时间基于当前浏览器本地时区，线上部署时请核对服务器时区。"
+          }
+        ],
+        "example": {
+          "title": "每个工作日早上 09:00 执行",
+          "description": "粘贴以下 5 段 Cron 表达式（周字段 1-5 表示周一至周五），查看自然语言语义与未来 10 次运行时间：",
+          "input": "0 9 * * 1-5",
+          "output": "每周一至周五 09:00 执行（At 09:00, Monday through Friday）"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Paste a standard 5-field Cron expression (Minute Hour Day Month Weekday) at the top, or click a Common Preset to load a template.",
+          "Use the Visual Field Builder to edit any field via Every (*), Interval (*/N), Range (a-b), or Specific values — synced two-way with the raw expression.",
+          "Review the human-readable schedule summary. If a field has invalid syntax or an out-of-range value, that exact field is highlighted with a clear error message.",
+          "Verify the Next 10 Scheduled Runs rendered in your local timezone, then click Copy to grab the finished expression."
+        ],
+        "faqs": [
+          {
+            "q": "Is my Cron expression uploaded to any server?",
+            "a": "No. Parsing, validation, human-readable translation (via cronstrue), and next-run calculations all execute locally in your browser."
+          },
+          {
+            "q": "What are the valid field ranges? Are 6- or 7-field Cron formats supported?",
+            "a": "This tool supports standard 5-field Vixie Cron: Minute (0–59), Hour (0–23), Day (1–31), Month (1–12 or JAN–DEC), and Weekday (0–7 where 0 and 7 are Sunday, or SUN–SAT). Six/seven-field Spring/Quartz formats with seconds/years and L/W/# tokens are not supported."
+          },
+          {
+            "q": "Why does restricting both Day and Weekday trigger more often than expected?",
+            "a": "Standard Vixie Cron evaluates Day-of-Month and Day-of-Week with OR semantics whenever both are non-*. For example, 0 9 15 * MON runs on the 15th of the month OR on any Monday at 09:00."
+          },
+          {
+            "q": "Why does it warn that no matching date exists within 100 years?",
+            "a": "The syntax can be valid while representing an impossible date (such as Feb 31: 0 0 31 2 *). Feb 29 only runs in leap years, day 31 skips shorter months, and previews use your browser's local timezone — double-check your server timezone in production."
+          }
+        ],
+        "example": {
+          "title": "Run every weekday at 09:00",
+          "description": "Paste this 5-field expression (1-5 means Monday through Friday) to inspect the summary and next 10 runs:",
+          "input": "0 9 * * 1-5",
+          "output": "At 09:00, only on Monday through Friday"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "上部の入力欄に標準 5 フィールドの Cron 式（分・時・日・月・曜日）を貼り付けるか、「よく使う Cron プリセット」から選択します。",
+          "ビジュアルフィールドビルダーで各フィールドのモード（毎単位 * / 間隔 */N / 範囲 / 指定値）を操作でき、上の Cron 式と双方向に同期します。",
+          "自然言語の実行スケジュール説明を確認します。構文エラーや範囲外の値がある場合は該当フィールドが赤く強調表示されます。",
+          "ローカルタイムゾーン基準の「次回 10 回の実行予定時刻」を確認し、問題なければコピーボタンで式を取得できます。"
+        ],
+        "faqs": [
+          {
+            "q": "入力した Cron 式はサーバーに送信されますか？",
+            "a": "いいえ。構文解析・検証・自然言語説明（cronstrue）・次回 10 回の実行時刻計算はすべてブラウザ内でローカル実行されます。"
+          },
+          {
+            "q": "各フィールドの範囲は？秒付きの 6 / 7 フィールド形式には対応していますか？",
+            "a": "標準の 5 フィールド（Vixie Cron）：分 (0–59)、時 (0–23)、日 (1–31)、月 (1–12 / JAN–DEC)、曜日 (0–7：0 と 7 は日曜 / SUN–SAT) に対応しています。秒・年付きの 6/7 フィールドや L / W / # 記法は非対応です。"
+          },
+          {
+            "q": "「日」と「曜日」の両方を指定すると実行回数が増えるのはなぜ？",
+            "a": "標準 Vixie Cron では日と曜日がともに * 以外の場合、OR（和集合）条件として評価されます。たとえば 0 9 15 * MON は毎月 15 日または毎週月曜の 09:00 に実行されます。"
+          },
+          {
+            "q": "「今後 100 年間に一致する日付がありません」と出る原因は？",
+            "a": "構文上は正しくてもカレンダー上に存在しない組み合わせ（例：2 月 31 日の 0 0 31 2 *）の場合に表示されます。またプレビューはブラウザのローカルタイムゾーン基準なので、サーバー側のタイムゾーン差異にもご注意ください。"
+          }
+        ],
+        "example": {
+          "title": "平日毎朝 09:00 に実行",
+          "description": "以下の 5 フィールド Cron 式（曜日の 1-5 は月〜金）を貼り付けて意味と実行予定時刻を確認できます：",
+          "input": "0 9 * * 1-5",
+          "output": "09:00 に実行、月曜日から金曜日まで（At 09:00, Monday through Friday）"
+        }
+      }
+    }
+  },
+  "diff-checker": {
+    "relatedToolIds": [
+      "json-diff",
+      "text-replace",
+      "text-sort",
+      "word-counter",
+      "semver-checker"
+    ],
+    "locales": {
+      "zh-CN": {
+        "steps": [
+          "在左右输入框分别粘贴「原始文本」与「修改后文本」，也可以直接拖入或点击「导入 .txt」加载纯文本文件，或使用顶部「示例 1：代码修改 / 示例 2：文案修改」快速体验。",
+          "在顶部工具栏选择对比模式（「按行对比」或「按词对比」），并按需勾选「忽略行尾空白」「忽略大小写」或「忽略空行」。",
+          "在下方「并排差异对比」区域查看带行号对齐的结果：绿色为新增（+）、红色为删除（-）、橙黄色为修改（~）；顶部统计徽章会同步给出增删改行数与相似度百分比。",
+          "使用「上一处差异 / 下一处差异」按钮快速跳转定位各差异块（hunk），也可以「交换左右」、「复制差异摘要」或「导出差异报告 .txt」。"
+        ],
+        "faqs": [
+          {
+            "q": "我粘贴或导入的文本文件会上传到服务器吗？",
+            "a": "不会。所有文本读取、Myers 差异算法计算、高亮渲染以及摘要报告导出全部在浏览器本地执行，文件内容不会离开你的设备。"
+          },
+          {
+            "q": "导入文件有什么格式限制？为什么提示报错？",
+            "a": "仅支持纯文本文件（.txt 或 text/* MIME 类型）。如果拖入或选择了 Word（.docx）、PDF 或图片等二进制文件，会提示仅支持导入纯文本（.txt）文件。"
+          },
+          {
+            "q": "「按行对比」和「按词对比」有什么区别？",
+            "a": "「按行对比」适合代码、配置和结构化列表，能快速定位哪一行增删改；「按词对比」会在修改行内部继续做词级细粒度高亮，适合校对文章文案、合同条款或单行微调。"
+          },
+          {
+            "q": "超大文件或差异极大的两段文本会受限制吗？",
+            "a": "工具底层采用带公共前后缀裁剪与编辑距离上限（MAX_MYERS_D = 2500）的 Myers 差异算法，以保护浏览器内存与响应速度。对于数万行级代码仓库 diff，建议使用本地 Git 或专业桌面对比工具。"
+          }
+        ],
+        "example": {
+          "title": "配置文本行级修改对比示例",
+          "description": "分别将 Left 与 Right 内容粘贴到左右输入框，在「按行对比」模式下可看到以下差异：",
+          "input": "Left:\nname=DevToolBox\nmode=line\n\nRight:\nname=DevToolBox\nmode=word\nexport=txt",
+          "output": "= name=DevToolBox\n~ mode=line -> mode=word\n+ export=txt"
+        }
+      },
+      "en-US": {
+        "steps": [
+          "Paste the Original and Modified text into the left and right panels, drag & drop or click Import .txt to load plain text files, or click Sample 1 / Sample 2 to test immediately.",
+          "Pick Line by Line or Word by Word mode in the toolbar, and optionally enable Ignore Trailing Whitespace, Ignore Case, or Ignore Empty Lines.",
+          "Inspect the Side-by-Side Comparison with aligned line numbers: green marks added lines (+), red marks removed lines (-), and amber highlights modified lines (~), alongside the live similarity percentage badge.",
+          "Jump between diff hunks with Previous Diff / Next Diff, swap sides if needed, copy the diff summary, or export a diff-report.txt file."
+        ],
+        "faqs": [
+          {
+            "q": "Are my texts or imported .txt files uploaded to a server?",
+            "a": "No. File reading, Myers diff calculation, inline highlighting, and report exports all execute strictly locally inside your browser."
+          },
+          {
+            "q": "Which file types can be imported?",
+            "a": "Only plain text files (.txt or text/* MIME types) are accepted. Dropping binary formats such as .docx, .pdf, or images displays a file type warning."
+          },
+          {
+            "q": "When should I use Line by Line vs. Word by Word mode?",
+            "a": "Line by Line works best for source code, configs, and logs. Word by Word adds finer-grained inline highlights inside changed lines, which is ideal for editing prose, copy, or subtle single-line changes."
+          },
+          {
+            "q": "Are there limits for very large or heavily changed inputs?",
+            "a": "The underlying Myers diff trims common prefixes/suffixes and caps edit distance tracing (MAX_MYERS_D = 2500) to keep the browser tab responsive. For huge multi-file repository diffs, use local git diff or a desktop tool."
+          }
+        ],
+        "example": {
+          "title": "Compare a small config snippet",
+          "description": "Paste the Left and Right blocks into the two panels in Line by Line mode to see unchanged, modified, and added rows:",
+          "input": "Left:\nname=DevToolBox\nmode=line\n\nRight:\nname=DevToolBox\nmode=word\nexport=txt",
+          "output": "= name=DevToolBox\n~ mode=line -> mode=word\n+ export=txt"
+        }
+      },
+      "ja-JP": {
+        "steps": [
+          "左右の入力欄に「元のテキスト」「変更後のテキスト」を貼り付けるか、.txt ファイルをドロップ／読込します。上部のサンプル 1・2 ですぐに試すこともできます。",
+          "ツールバーで「行単位比較」または「単語単位比較」を選び、必要に応じて行末空白の無視・大文字小文字の無視・空行の無視を有効にします。",
+          "下部の並べて比較エリアで行番号付きの差分（+ 追加は緑、- 削除は赤、~ 変更は黄）と、上部の統計バッジ・類似度（%）を確認します。",
+          "「前の差分 / 次の差分」ボタンで各差分ブロックへ移動でき、左右入れ替え・差分サマリーコピー・.txt レポート出力も利用できます。"
+        ],
+        "faqs": [
+          {
+            "q": "貼り付けた文章や .txt ファイルはサーバーに送信されますか？",
+            "a": "いいえ。ファイル読み込み・Myers 差分計算・ハイライト表示・レポート出力はすべてブラウザ内でローカル実行されます。"
+          },
+          {
+            "q": "読み込めるファイル形式に制限はありますか？",
+            "a": "プレーンテキストファイル（.txt または text/* MIME タイプ）のみ対応しています。.docx や .pdf などのバイナリファイルはエラーメッセージが表示されます。"
+          },
+          {
+            "q": "「行単位比較」と「単語単位比較」の違いは？",
+            "a": "行単位はコードや設定ファイルの変更箇所把握に適しており、単語単位は変更行の内部を細かくハイライトするため文章校正や微妙な表記修正に向いています。"
+          },
+          {
+            "q": "非常に大きなテキストや差分が多い場合の制限は？",
+            "a": "ブラウザの応答性とメモリを守るため、Myers 差分アルゴリズムに共通の接頭辞・接尾辞の削除と探索上限（MAX_MYERS_D = 2500）を設けています。巨大なリポジトリ差分にはローカルの git diff 等をご利用ください。"
+          }
+        ],
+        "example": {
+          "title": "設定テキストの行単位比較例",
+          "description": "左右の欄に Left と Right を貼り付け、行単位比較モードで差分結果を確認できます：",
+          "input": "Left:\nname=DevToolBox\nmode=line\n\nRight:\nname=DevToolBox\nmode=word\nexport=txt",
+          "output": "= name=DevToolBox\n~ mode=line -> mode=word\n+ export=txt"
+        }
+      }
+    }
   }
 }

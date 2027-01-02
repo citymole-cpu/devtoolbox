@@ -22,6 +22,7 @@ import {
   Upload,
 } from 'lucide-react'
 import { ToolPage } from '../../components/ToolPage'
+import { ToolGuide } from '../../components/ToolGuide'
 import { useI18n } from '../../components/I18nProvider'
 import { copyToClipboard, downloadFile } from '../../lib/utils'
 import {
@@ -828,6 +829,7 @@ export default function DiffChecker() {
           )}
         </div>
       </div>
+      <ToolGuide toolId="diff-checker" />
     </ToolPage>
   )
 }

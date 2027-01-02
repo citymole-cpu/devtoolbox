@@ -11,6 +11,7 @@ import {
 } from 'lucide-react'
 import { ToolPage } from '../../components/ToolPage'
 import { CopyButton } from '../../components/CopyButton'
+import { ToolGuide } from '../../components/ToolGuide'
 import { useI18n } from '../../components/I18nProvider'
 import {
   CRON_FIELD_SPECS,
@@ -728,6 +729,7 @@ export default function CronGenerator() {
           </div>
         </div>
       </div>
+      <ToolGuide toolId="cron" />
     </ToolPage>
   )
 }
