@@ -1,6 +1,6 @@
-# DevToolBox — Free Online Developer Toolbox (488 Tools)
+# DevToolBox — Free Online Developer Toolbox (485 Tools)
 
-> All-in-one free online developer toolbox: 488 browser-based tools across 11 categories for JSON, format conversion, encoding, encryption, code formatting, CSS layouts, text, images, networking, reference cheatsheets, and everyday utilities. 100% client-side — zero uploads, free to use, no sign-up required.
+> All-in-one free online developer toolbox: 485 browser-based tools across 11 categories for JSON, format conversion, encoding, encryption, code formatting, CSS layouts, text, images, networking, reference cheatsheets, and everyday utilities. 100% client-side — zero uploads, free to use, no sign-up required.
 
 **Live site:** [https://zapbits.xyz/tools/](https://zapbits.xyz/tools/)
 
@@ -9,8 +9,8 @@
 ## Why DevToolBox
 
 - **Private by design (zero upload)** — tool processing runs directly in your browser. Data you paste or select for JSON formatting, encoding, hashing, encryption, or image editing is not uploaded to a server.
-- **488 tools in 11 categories** — one searchable hub instead of juggling a dozen bookmarks for formatters, converters, generators, calculators, and testers.
-- **Fast fuzzy search** — press `Ctrl + K` (or `Cmd + K`) to jump to any of the 488 tools instantly.
+- **485 tools in 11 categories** — one searchable hub instead of juggling a dozen bookmarks for formatters, converters, generators, calculators, and testers.
+- **Fast fuzzy search** — press `Ctrl + K` (or `Cmd + K`) to jump to any of the 485 tools instantly.
 - **Free, no sign-up** — open and use directly with no account or registration required.
 - **Easy to self-host** — static Vite build with dark mode, responsive layout, and included Docker + Nginx setup.
 
@@ -29,9 +29,9 @@
 | Images & SVG | [Image Crop](https://zapbits.xyz/tools/media/image-crop/), [Image Resize](https://zapbits.xyz/tools/media/image-resize/), [Image Compress](https://zapbits.xyz/tools/media/image-compress/), [EXIF Viewer](https://zapbits.xyz/tools/media/exif/), [SVG Optimizer](https://zapbits.xyz/tools/media/svg-optimizer/) |
 | Network, SEO & configs | [HTTP Client](https://zapbits.xyz/tools/net/http-client/), [CIDR Calculator](https://zapbits.xyz/tools/net/cidr/), [Nginx Reverse Proxy](https://zapbits.xyz/tools/net/nginx-reverse-proxy-generator/), [CSP Header Generator](https://zapbits.xyz/tools/net/csp-header-generator/), [Sitemap Generator](https://zapbits.xyz/tools/net/sitemap-generator/) |
 | Reference cheatsheets | [Git Commands](https://zapbits.xyz/tools/ref/git-commands/), [.gitignore Generator](https://zapbits.xyz/tools/ref/gitignore/), [HTTP Status Codes](https://zapbits.xyz/tools/ref/http-status/), [chmod Calculator](https://zapbits.xyz/tools/ref/chmod/), [Semver Checker](https://zapbits.xyz/tools/ref/semver-checker/) |
-| Daily utilities | [Timestamp Converter](https://zapbits.xyz/tools/convert/timestamp/), [Cron Expression](https://zapbits.xyz/tools/misc/cron/), [QR Code Generator](https://zapbits.xyz/tools/misc/qrcode/), [Color Picker](https://zapbits.xyz/tools/misc/color-picker/), [Unit Converter](https://zapbits.xyz/tools/misc/unit-converter/) |
+| Daily utilities | [Timestamp Converter](https://zapbits.xyz/tools/convert/timestamp/), [Cron Expression](https://zapbits.xyz/tools/misc/cron/), [QR Code Generator](https://zapbits.xyz/tools/misc/qr-code-generator/), [Color Picker](https://zapbits.xyz/tools/misc/color-picker/), [Unit Converter](https://zapbits.xyz/tools/misc/unit-converter/) |
 
-Full catalog: **11 categories, 488 tools** — browse live at [zapbits.xyz/tools/](https://zapbits.xyz/tools/) or inspect [`src/lib/toolRegistry.ts`](src/lib/toolRegistry.ts).
+Full catalog: **11 categories, 485 tools** — browse live at [zapbits.xyz/tools/](https://zapbits.xyz/tools/) or inspect [`src/lib/toolRegistry.ts`](src/lib/toolRegistry.ts).
 
 ## Categories
 
@@ -45,7 +45,7 @@ Full catalog: **11 categories, 488 tools** — browse live at [zapbits.xyz/tools
 8. **Text Processing** (`text`, 35 tools) — [Regex Tester](https://zapbits.xyz/tools/text/regex-tester/), [Text Diff](https://zapbits.xyz/tools/text/diff/), [Case Converter](https://zapbits.xyz/tools/text/case-converter/), [Word Counter](https://zapbits.xyz/tools/text/word-counter/), [Password Generator](https://zapbits.xyz/tools/text/password-generator/)
 9. **Images & Media** (`media`, 28 tools) — [Image Crop](https://zapbits.xyz/tools/media/image-crop/), [Favicon Generator](https://zapbits.xyz/tools/media/favicon-gen/), [Barcode Generator](https://zapbits.xyz/tools/media/barcode-generator/), [Image → Base64](https://zapbits.xyz/tools/media/image-base64/), [SVG Optimizer](https://zapbits.xyz/tools/media/svg-optimizer/)
 10. **Reference** (`ref`, 18 tools) — [Git Commands](https://zapbits.xyz/tools/ref/git-commands/), [Linux Commands](https://zapbits.xyz/tools/ref/linux-commands/), [HTTP Status Codes](https://zapbits.xyz/tools/ref/http-status/), [.gitignore Generator](https://zapbits.xyz/tools/ref/gitignore/), [chmod Calculator](https://zapbits.xyz/tools/ref/chmod/)
-11. **Utilities & More** (`misc`, 308 tools — everyday helpers, calculators, browser games, virtual instruments, and hardware tests) — [Cron Expression](https://zapbits.xyz/tools/misc/cron/), [User-Agent Parser](https://zapbits.xyz/tools/misc/user-agent/), [Pomodoro Timer](https://zapbits.xyz/tools/misc/pomodoro-timer/), [Dead Pixel Test](https://zapbits.xyz/tools/misc/dead-pixel-test/), [Stylus Test](https://zapbits.xyz/tools/misc/stylus-test/)
+11. **Utilities & More** (`misc`, 305 tools — everyday helpers, calculators, browser games, virtual instruments, and hardware tests) — [Cron Expression](https://zapbits.xyz/tools/misc/cron/), [User-Agent Parser](https://zapbits.xyz/tools/misc/user-agent/), [Pomodoro Timer](https://zapbits.xyz/tools/misc/pomodoro-timer/), [Dead Pixel Test](https://zapbits.xyz/tools/misc/dead-pixel-test/), [Stylus Test](https://zapbits.xyz/tools/misc/stylus-test/)
 
 ## Self-host it
 
@@ -78,11 +78,11 @@ Found a bug or want to propose a tool? Open an issue or pull request — adding 
 
 ## 中文简介
 
-**DevToolBox** 是一个纯前端、零上传、免费、无需注册的在线开发者工具箱，目前共收录 **11 大分类、488 个工具**，全部在浏览器本地运行。
+**DevToolBox** 是一个纯前端、零上传、免费、无需注册的在线开发者工具箱，目前共收录 **11 大分类、485 个工具**，全部在浏览器本地运行。
 
 - **在线地址**：[https://zapbits.xyz/tools/](https://zapbits.xyz/tools/)
 - **纯前端零上传**：格式化、编解码、加解密、正则测试、图片处理与各类换算均在本地浏览器完成，不上传服务器。
-- **常用直达**：[JSON 格式化](https://zapbits.xyz/tools/json/formatter/) · [JSON → TypeScript](https://zapbits.xyz/tools/json/to-typescript/) · [JWT 解析](https://zapbits.xyz/tools/encode/jwt/) · [Base64 编解码](https://zapbits.xyz/tools/encode/base64/) · [正则表达式测试](https://zapbits.xyz/tools/text/regex-tester/) · [Timestamp 时间戳](https://zapbits.xyz/tools/convert/timestamp/) · [Cron 表达式](https://zapbits.xyz/tools/misc/cron/) · [二维码生成](https://zapbits.xyz/tools/misc/qrcode/) · [图片压缩](https://zapbits.xyz/tools/media/image-compress/)
+- **常用直达**：[JSON 格式化](https://zapbits.xyz/tools/json/formatter/) · [JSON → TypeScript](https://zapbits.xyz/tools/json/to-typescript/) · [JWT 解析](https://zapbits.xyz/tools/encode/jwt/) · [Base64 编解码](https://zapbits.xyz/tools/encode/base64/) · [正则表达式测试](https://zapbits.xyz/tools/text/regex-tester/) · [Timestamp 时间戳](https://zapbits.xyz/tools/convert/timestamp/) · [Cron 表达式](https://zapbits.xyz/tools/misc/cron/) · [二维码生成](https://zapbits.xyz/tools/misc/qr-code-generator/) · [图片压缩](https://zapbits.xyz/tools/media/image-compress/)
 - **本地部署**：`npm install && npm run dev`；构建静态产物：`npm run build`（输出至 `dist/`），也可使用仓库内置的 `Dockerfile` 与 `nginx.conf` 容器化部署。
 
 ---

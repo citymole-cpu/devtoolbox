@@ -211,13 +211,10 @@ const UnitConverter = lazy(() => import('./pages/misc/UnitConverter'))
 const TimeUnitConverter = lazy(() => import('./pages/misc/TimeUnitConverter'))
 const SizeConverter = lazy(() => import('./pages/misc/SizeConverter'))
 const WorldClock = lazy(() => import('./pages/misc/WorldClock'))
-const ColorConverter = lazy(() => import('./pages/misc/ColorConverter'))
 const ColorPicker = lazy(() => import('./pages/misc/ColorPicker'))
 const ContrastChecker = lazy(() => import('./pages/misc/ContrastChecker'))
 const ColorBlindnessSimulator = lazy(() => import('./pages/misc/ColorBlindnessSimulator'))
 const CronGenerator = lazy(() => import('./pages/misc/CronGenerator'))
-const PasswordGenerator = lazy(() => import('./pages/misc/PasswordGenerator'))
-const QrCode = lazy(() => import('./pages/misc/QrCode'))
 const QrCodeGenerator = lazy(() => import('./pages/misc/QrCodeGenerator'))
 const UserAgent = lazy(() => import('./pages/misc/UserAgent'))
 const ScreenResolutionChecker = lazy(() => import('./pages/misc/ScreenResolutionChecker'))
@@ -729,12 +726,12 @@ export default function App() {
         <Route path="/misc/size-converter" element={<SizeConverter />} />
         <Route path="/misc/world-clock" element={<WorldClock />} />
         <Route path="/misc/timestamp" element={<Navigate to="/convert/timestamp" replace />} />
-        <Route path="/misc/color" element={<ColorConverter />} />
+        <Route path="/misc/color" element={<Navigate to="/text/color-converter" replace />} />
         <Route path="/misc/color-picker" element={<ColorPicker />} />
         <Route path="/misc/contrast-checker" element={<ContrastChecker />} />
         <Route path="/misc/cron" element={<CronGenerator />} />
-        <Route path="/misc/password" element={<PasswordGenerator />} />
-        <Route path="/misc/qrcode" element={<QrCode />} />
+        <Route path="/misc/password" element={<Navigate to="/text/password-generator" replace />} />
+        <Route path="/misc/qrcode" element={<Navigate to="/misc/qr-code-generator" replace />} />
         <Route path="/misc/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/misc/user-agent" element={<UserAgent />} />
         <Route path="/misc/screen-resolution-checker" element={<ScreenResolutionChecker />} />

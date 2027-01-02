@@ -193,6 +193,44 @@ for (const t of unique) {
   writeFileSync(join(dir, 'index.html'), page(t))
 }
 
+// --- Static redirect pages for merged/deprecated duplicate tool URLs ---
+const MERGED_REDIRECTS = [
+  { fromId: 'color', from: '/misc/color', toId: 'color-converter', to: '/text/color-converter' },
+  { fromId: 'password', from: '/misc/password', toId: 'password-generator', to: '/text/password-generator' },
+  { fromId: 'qrcode', from: '/misc/qrcode', toId: 'qr-code-generator', to: '/misc/qr-code-generator' },
+]
+
+function redirectPage(target, fromPath) {
+  const targetUrl = urlOf(target)
+  const title = `页面已合并至 ${target.name} | DevToolBox`
+  return `<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="0; url=${targetUrl}" />
+    <link rel="canonical" href="${targetUrl}" />
+    <title>${esc(title)}</title>
+  </head>
+  <body>
+    <main>
+      <h1>${esc(title)}</h1>
+      <p>原路径 <code>${esc(fromPath)}</code> 已合并至功能更完整的 <a href="${targetUrl}">${esc(target.name)}</a>，正在自动跳转；如未自动跳转，请点击上方链接。</p>
+    </main>
+  </body>
+</html>
+`
+}
+
+for (const r of MERGED_REDIRECTS) {
+  const target = byId.get(r.toId)
+  if (!target) { console.error(`prerender: redirect target "${r.toId}" not found in toolRegistry.ts`); process.exit(1) }
+  const dir = join(root, 'dist', r.from)
+  mkdirSync(dir, { recursive: true })
+  writeFileSync(join(dir, 'index.html'), redirectPage(target, r.from))
+}
+
 // --- Homepage: static index of every tool, grouped by category ---
 {
   const cats = [...new Set(unique.map(t => t.category))]
@@ -220,6 +258,21 @@ if (sitemapTools.length !== unique.length)
   fail(`sitemap has ${sitemapTools.length} tool URLs but registry has ${unique.length} — run npm run sitemap first`)
 for (const p of sitemapTools)
   if (!existsSync(join(root, 'dist', p, 'index.html'))) fail(`missing prerendered page for sitemap URL ${p}`)
+for (const r of MERGED_REDIRECTS) {
+  if (byId.has(r.fromId)) fail(`merged old tool id "${r.fromId}" still exists in toolRegistry.ts`)
+  const target = byId.get(r.toId)
+  if (!target) fail(`redirect target "${r.toId}" missing from toolRegistry.ts`)
+  const fromSlash = `${r.from}/`
+  if (sitemapTools.includes(fromSlash)) fail(`merged old URL ${fromSlash} still present in sitemap.xml`)
+  const redirFile = join(root, 'dist', r.from, 'index.html')
+  if (!existsSync(redirFile)) fail(`missing redirect page for merged URL ${r.from}`)
+  const redirHtml = readFileSync(redirFile, 'utf8')
+  const expectedUrl = urlOf(target)
+  if (!redirHtml.includes(`rel="canonical" href="${expectedUrl}"`))
+    fail(`${r.from} redirect page canonical does not point to ${expectedUrl}`)
+  if (!redirHtml.includes(`http-equiv="refresh" content="0; url=${expectedUrl}"`))
+    fail(`${r.from} redirect page missing meta refresh to ${expectedUrl}`)
+}
 const titles = unique.map(titleOf)
 if (new Set(titles).size !== titles.length) {
   const dup = titles.filter((x, i) => titles.indexOf(x) !== i)
@@ -251,4 +304,4 @@ for (const t of [unique[0], unique[Math.floor(unique.length / 2)], unique[unique
   if (!/assets\/index-[^"]*\.js/.test(html)) fail(`${t.path} lost the SPA bundle script`)
   if (html.length < 3000) fail(`${t.path} suspiciously small (${html.length} bytes)`)
 }
-console.log(`prerender done: ${unique.length} tool pages + homepage index, assertions passed`)
+console.log(`prerender done: ${unique.length} tool pages + ${MERGED_REDIRECTS.length} redirect pages + homepage index, assertions passed`)
