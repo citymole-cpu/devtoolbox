@@ -143,16 +143,36 @@ export function Layout() {
             >
               <Outlet />
             </Suspense>
-            <footer className="mt-10 border-t py-5 text-center text-xs text-gray-400 dark:text-gray-600">
-              Need a custom tool, bot or extension?{' '}
-              <a
-                href="https://www.fiverr.com/citymole"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-gray-500 underline-offset-2 hover:text-brand-600 hover:underline dark:text-gray-400"
+            <footer className="mt-10 border-t py-5 text-center text-xs text-gray-400 dark:text-gray-600 space-y-2">
+              <nav
+                aria-label={t.sisterToolsTitle}
+                className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1"
               >
-                Hire me on Fiverr
-              </a>
+                <span className="text-gray-400 dark:text-gray-500">{t.sisterToolsTitle}:</span>
+                <a
+                  href="https://zapbits.xyz/mermaid/"
+                  className="font-medium text-gray-500 underline-offset-2 hover:text-brand-600 hover:underline dark:text-gray-400"
+                >
+                  {t.mermaidToolName}
+                </a>
+                <a
+                  href="https://zapbits.xyz/cyberchef/"
+                  className="font-medium text-gray-500 underline-offset-2 hover:text-brand-600 hover:underline dark:text-gray-400"
+                >
+                  {t.cyberchefToolName}
+                </a>
+              </nav>
+              <p>
+                Need a custom tool, bot or extension?{' '}
+                <a
+                  href="https://www.fiverr.com/citymole"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-gray-500 underline-offset-2 hover:text-brand-600 hover:underline dark:text-gray-400"
+                >
+                  Hire me on Fiverr
+                </a>
+              </p>
             </footer>
           </div>
         </main>

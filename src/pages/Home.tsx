@@ -4,7 +4,7 @@ import { categories, getToolById, type ToolInfo } from '../lib/toolRegistry'
 import { useI18n } from '../components/I18nProvider'
 import { useToolPreferences } from '../components/ToolPreferencesProvider'
 import { AdSlot } from '../components/AdSlot'
-import { Wrench, Search, Zap, Shield, Moon, Star, Clock, Trash2, Chrome } from 'lucide-react'
+import { Wrench, Search, Zap, Shield, Moon, Star, Clock, Trash2, Chrome, Layers, Workflow, Binary, ArrowUpRight } from 'lucide-react'
 
 function ToolCard({ tool }: { tool: ToolInfo }) {
   const { t, getToolName, getToolDesc } = useI18n()
@@ -206,6 +206,53 @@ export default function Home() {
         <h2 className="text-xl font-semibold mb-3">{t.homeIntroTitle}</h2>
         <p className="text-sm leading-relaxed text-gray-500 dark:text-gray-400">{t.homeIntroP1}</p>
         <p className="text-sm leading-relaxed text-gray-500 dark:text-gray-400 mt-2">{t.homeIntroP2}</p>
+      </section>
+
+      {/* 同站工具互链 */}
+      <section>
+        <div className="flex items-center gap-2.5 mb-2">
+          <Layers className="w-5 h-5 text-brand-500" />
+          <h2 className="text-lg font-semibold">{t.sisterToolsTitle}</h2>
+        </div>
+        <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
+          {t.sisterToolsSubtitle}
+        </p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <a
+            href="https://zapbits.xyz/mermaid/"
+            className="card p-4 flex items-start gap-3 group hover:border-brand-300 dark:hover:border-brand-700 hover:shadow-md transition-all duration-200"
+          >
+            <div className="p-2 rounded-lg bg-gray-50 dark:bg-gray-800 group-hover:bg-brand-50 dark:group-hover:bg-brand-950 transition-colors">
+              <Workflow className="w-5 h-5 text-gray-500 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors" />
+            </div>
+            <div className="flex-1 min-w-0">
+              <div className="font-medium text-sm flex items-center gap-1 group-hover:text-brand-700 dark:group-hover:text-brand-300 transition-colors">
+                <span>{t.mermaidToolName}</span>
+                <ArrowUpRight className="w-3.5 h-3.5 text-gray-400 group-hover:text-brand-500 transition-colors" />
+              </div>
+              <div className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">
+                {t.mermaidToolDesc}
+              </div>
+            </div>
+          </a>
+          <a
+            href="https://zapbits.xyz/cyberchef/"
+            className="card p-4 flex items-start gap-3 group hover:border-brand-300 dark:hover:border-brand-700 hover:shadow-md transition-all duration-200"
+          >
+            <div className="p-2 rounded-lg bg-gray-50 dark:bg-gray-800 group-hover:bg-brand-50 dark:group-hover:bg-brand-950 transition-colors">
+              <Binary className="w-5 h-5 text-gray-500 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors" />
+            </div>
+            <div className="flex-1 min-w-0">
+              <div className="font-medium text-sm flex items-center gap-1 group-hover:text-brand-700 dark:group-hover:text-brand-300 transition-colors">
+                <span>{t.cyberchefToolName}</span>
+                <ArrowUpRight className="w-3.5 h-3.5 text-gray-400 group-hover:text-brand-500 transition-colors" />
+              </div>
+              <div className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">
+                {t.cyberchefToolDesc}
+              </div>
+            </div>
+          </a>
+        </div>
       </section>
 
       {/* Footer */}

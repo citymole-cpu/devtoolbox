@@ -42,6 +42,14 @@ export interface TranslationDictionary {
   homeIntroP1: string;
   homeIntroP2: string;
 
+  // Sister tools (same domain)
+  sisterToolsTitle: string;
+  sisterToolsSubtitle: string;
+  mermaidToolName: string;
+  mermaidToolDesc: string;
+  cyberchefToolName: string;
+  cyberchefToolDesc: string;
+
   // Favorites & Recent
   favorites: string;
   favoritesEmpty: string;
@@ -114,6 +122,13 @@ export const translations: Record<Language, TranslationDictionary> = {
     homeIntroP1: 'DevToolBox 是一个免费在线开发者工具箱，提供 485 个常用工具，涵盖 JSON 处理、格式转换、编解码、加密哈希、代码格式化、文本处理、图片处理和开发速查。所有工具都在浏览器本地运行，数据不会上传到任何服务器，打开即用，无需注册登录。',
     homeIntroP2: '无论是格式化一段 JSON、生成二维码、计算文件哈希，还是查询 HTTP 状态码、转换时间戳，都可以在这里一键完成。支持深色模式、快捷键搜索（Ctrl+K）和中英日三语界面，手机和电脑都能用。',
 
+    sisterToolsTitle: '同站工具',
+    sisterToolsSubtitle: '同域名（zapbits.xyz）下的其他免费在线工具，打开即用。',
+    mermaidToolName: 'Mermaid 在线编辑器',
+    mermaidToolDesc: '用简洁文本语法绘制流程图、时序图、甘特图、类图与状态图，支持实时预览与导出图片。',
+    cyberchefToolName: 'CyberChef 数据处理工具',
+    cyberchefToolDesc: '在浏览器中自由组合编码、解码、加密、解密与格式转换操作的瑞士军刀式工具集。',
+
     favorites: '我的收藏',
     favoritesEmpty: '还没有收藏任何工具，点击工具卡片或工具页上的星标即可收藏。',
     recentTools: '最近使用',
@@ -181,6 +196,13 @@ export const translations: Record<Language, TranslationDictionary> = {
     homeIntroP1: 'DevToolBox is a free online developer toolbox with 485 handy tools for JSON, format conversion, encoding, encryption & hashing, code formatting, text processing, image tools and quick references. Every tool runs locally in your browser — no uploads, no sign-up, just open and use.',
     homeIntroP2: 'Format a JSON snippet, generate a QR code, hash a file, look up HTTP status codes or convert a timestamp — it is all one click away. Dark mode, Ctrl+K quick search and Chinese, English and Japanese interfaces work on desktop and mobile.',
 
+    sisterToolsTitle: 'More tools on this site',
+    sisterToolsSubtitle: 'Other free browser-based utilities on zapbits.xyz, ready to use.',
+    mermaidToolName: 'Mermaid Online Editor',
+    mermaidToolDesc: 'Write text syntax to create flowcharts, sequence diagrams, Gantt charts, class and state diagrams with live preview and image export.',
+    cyberchefToolName: 'CyberChef Data Tool',
+    cyberchefToolDesc: 'A Swiss-army-knife toolkit for chaining encoding, decoding, encryption, decryption, and data transformations in your browser.',
+
     favorites: 'Favorites',
     favoritesEmpty: 'No favorite tools yet. Click the star icon on any tool card or tool page to save it here.',
     recentTools: 'Recently Used',
@@ -247,6 +269,13 @@ export const translations: Record<Language, TranslationDictionary> = {
     homeIntroTitle: 'DevToolBox について',
     homeIntroP1: 'DevToolBox は 485 の便利なツールを備えた無料のオンラインデベロッパーツールボックスです。JSON 処理、フォーマット変換、エンコード、暗号化・ハッシュ、コード整形、テキスト処理、画像処理、リファレンスをカバーします。すべてのツールはブラウザ内でローカルに動作し、データがサーバーにアップロードされることはありません。登録不要で、開くだけで使えます。',
     homeIntroP2: 'JSON の整形、QR コードの生成、ファイルハッシュの計算、HTTP ステータスコードの確認、タイムスタンプの変換など、すべてワンクリックで完了します。ダークモード、Ctrl+K クイック検索、中国語・英語・日本語インターフェースに対応し、PC でもスマホでも使えます。',
+
+    sisterToolsTitle: '同サイトのツール',
+    sisterToolsSubtitle: '同じドメイン（zapbits.xyz）で提供している無料のオンラインツールです。',
+    mermaidToolName: 'Mermaid オンラインエディタ',
+    mermaidToolDesc: 'テキスト記法でフローチャート、シーケンス図、ガントチャート、クラス図・状態図を描画し、リアルタイムプレビューや画像書き出しができます。',
+    cyberchefToolName: 'CyberChef データ処理ツール',
+    cyberchefToolDesc: 'ブラウザ上でエンコード、デコード、暗号化、復号、データ変換の操作を自在に組み合わせられるツールセットです。',
 
     favorites: 'お気に入り',
     favoritesEmpty: 'お気に入りのツールはまだありません。ツールカードまたはツールページの星アイコンをクリックして追加できます。',

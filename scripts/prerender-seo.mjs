@@ -71,6 +71,18 @@ console.log(`prerender: ${unique.length} tools, ${unique.filter(t => t.en).lengt
 
 const OG_IMAGE_URL = 'https://zapbits.xyz/tools/og-image.png'
 const OG_IMAGE_MAX_BYTES = 300 * 1024
+const SISTER_TOOLS = [
+  {
+    name: 'Mermaid 在线编辑器',
+    url: 'https://zapbits.xyz/mermaid/',
+    description: '用简洁文本语法绘制流程图、时序图、甘特图、类图与状态图，支持实时预览与导出图片。',
+  },
+  {
+    name: 'CyberChef 数据处理工具',
+    url: 'https://zapbits.xyz/cyberchef/',
+    description: '在浏览器中自由组合编码、解码、加密、解密与格式转换操作的瑞士军刀式工具集。',
+  },
+]
 const urlOf = t => `https://zapbits.xyz/tools${t.path}/`
 const titleOf = t => {
   const enName = t.en && t.en.name && t.en.name !== t.name ? ` (${t.en.name})` : ''
@@ -238,7 +250,14 @@ for (const r of MERGED_REDIRECTS) {
 <h1>DevToolBox - 免费在线开发者工具箱</h1>
 <p>JSON 格式化、编解码、加密哈希、格式转换、文本处理、图片处理等 ${unique.length} 个免费在线工具，无需注册，绝大多数在浏览器本地运行。</p>
 ${cats.map(c => `<h2>${esc(c)}</h2>\n<ul>${unique.filter(t => t.category === c).map(t => `<li><a href="${urlOf(t)}">${esc(t.name)}</a> — ${esc(t.description)}</li>`).join('\n')}</ul>`).join('\n')}
-</main>`
+<section>
+<h2>同站工具</h2>
+<ul>${SISTER_TOOLS.map(s => `<li><a href="${s.url}">${esc(s.name)}</a> — ${esc(s.description)}</li>`).join('\n')}</ul>
+</section>
+</main>
+<footer>
+<nav aria-label="同站工具">${SISTER_TOOLS.map(s => `<a href="${s.url}">${esc(s.name)}</a>`).join(' · ')}</nav>
+</footer>`
   writeFileSync(join(root, 'dist/index.html'),
     shell.replace('</head>', '    <link rel="canonical" href="https://zapbits.xyz/tools/" />\n  </head>')
       .replace('<div id="root"></div>', `<div id="root">${body}</div>`))
@@ -291,7 +310,19 @@ const checkShareMeta = (html, label) => {
   if (!html.includes('<meta name="twitter:card" content="summary_large_image" />')) fail(`${label} missing twitter:card`)
   if (!html.includes(`<meta name="twitter:image" content="${OG_IMAGE_URL}" />`)) fail(`${label} missing twitter:image`)
 }
-checkShareMeta(readFileSync(join(root, 'dist/index.html'), 'utf8'), 'homepage dist/index.html')
+const homepageHtml = readFileSync(join(root, 'dist/index.html'), 'utf8')
+checkShareMeta(homepageHtml, 'homepage dist/index.html')
+for (const s of SISTER_TOOLS) {
+  if (!homepageHtml.includes(`href="${s.url}"`)) {
+    fail(`homepage dist/index.html missing sister tool link ${s.url}`)
+  }
+  const escapedUrl = s.url.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const anchorTags = homepageHtml.match(new RegExp(`<a[^>]+href="${escapedUrl}"[^>]*>`, 'g')) || []
+  if (!anchorTags.length) fail(`homepage dist/index.html missing anchor tag for ${s.url}`)
+  for (const tag of anchorTags) {
+    if (/nofollow/i.test(tag)) fail(`homepage dist/index.html sister tool link ${s.url} must not have nofollow`)
+  }
+}
 for (const t of unique) {
   const html = readFileSync(join(root, 'dist', t.path, 'index.html'), 'utf8')
   checkShareMeta(html, t.path)
