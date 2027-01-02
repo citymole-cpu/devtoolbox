@@ -1,6 +1,4 @@
-import { Link } from 'react-router-dom'
-import { ArrowRight, BookOpen, Code2, HelpCircle, Link2 } from 'lucide-react'
-import { getToolById, type ToolInfo } from '../lib/toolRegistry'
+import { BookOpen, Code2, HelpCircle } from 'lucide-react'
 import { useI18n } from './I18nProvider'
 import { CopyButton } from './CopyButton'
 import toolGuidesData from '../data/toolGuides.json'
@@ -42,7 +40,6 @@ const LABELS: Record<
     inputLabel: string
     outputLabel: string
     faqTitle: string
-    relatedTitle: string
   }
 > = {
   'zh-CN': {
@@ -51,7 +48,6 @@ const LABELS: Record<
     inputLabel: '输入示例',
     outputLabel: '预期输出',
     faqTitle: '常见问题（FAQ）',
-    relatedTitle: '相关工具',
   },
   'en-US': {
     stepsTitle: 'How to Use',
@@ -59,7 +55,6 @@ const LABELS: Record<
     inputLabel: 'Sample Input',
     outputLabel: 'Expected Output',
     faqTitle: 'Frequently Asked Questions',
-    relatedTitle: 'Related Tools',
   },
   'ja-JP': {
     stepsTitle: '使い方',
@@ -67,7 +62,6 @@ const LABELS: Record<
     inputLabel: '入力例',
     outputLabel: '出力結果の例',
     faqTitle: 'よくある質問（FAQ）',
-    relatedTitle: '関連ツール',
   },
 }
 
@@ -76,7 +70,7 @@ interface ToolGuideProps {
 }
 
 export function ToolGuide({ toolId }: ToolGuideProps) {
-  const { language, getToolName, getToolDesc } = useI18n()
+  const { language } = useI18n()
   const entry = guides[toolId]
   if (!entry) return null
 
@@ -84,10 +78,6 @@ export function ToolGuide({ toolId }: ToolGuideProps) {
     language === 'en-US' || language === 'ja-JP' ? language : 'zh-CN'
   const content = entry.locales[lang]
   const labels = LABELS[lang]
-
-  const relatedTools = entry.relatedToolIds
-    .map(id => getToolById(id))
-    .filter((tool): tool is ToolInfo => Boolean(tool))
 
   return (
     <section className="mt-8 flex flex-col gap-6">
@@ -171,46 +161,6 @@ export function ToolGuide({ toolId }: ToolGuideProps) {
           ))}
         </div>
       </div>
-
-      {/* Related Tools */}
-      {relatedTools.length > 0 && (
-        <div className="card p-6">
-          <div className="flex items-center gap-2 mb-4">
-            <Link2 className="w-5 h-5 text-brand-600 dark:text-brand-400" />
-            <h2 className="text-base font-semibold text-gray-900 dark:text-gray-100">
-              {labels.relatedTitle}
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {relatedTools.map(tool => {
-              const ToolIcon = tool.icon
-              const targetPath = tool.path.endsWith('/') ? tool.path : `${tool.path}/`
-              return (
-                <Link
-                  key={tool.id}
-                  to={targetPath}
-                  className="group flex items-start gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-950/50 hover:border-brand-300 dark:hover:border-brand-700 hover:bg-brand-50/40 dark:hover:bg-brand-950/30 transition-colors"
-                >
-                  <div className="p-2 rounded-lg bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 text-gray-500 dark:text-gray-400 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors flex-shrink-0">
-                    <ToolIcon className="w-4 h-4" />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center justify-between gap-1">
-                      <span className="text-sm font-medium text-gray-900 dark:text-gray-100 group-hover:text-brand-700 dark:group-hover:text-brand-300 truncate">
-                        {getToolName(tool)}
-                      </span>
-                      <ArrowRight className="w-3.5 h-3.5 text-gray-400 group-hover:text-brand-500 flex-shrink-0" />
-                    </div>
-                    <p className="mt-0.5 text-xs text-gray-500 dark:text-gray-400 line-clamp-2">
-                      {getToolDesc(tool)}
-                    </p>
-                  </div>
-                </Link>
-              )
-            })}
-          </div>
-        </div>
-      )}
     </section>
   )
 }

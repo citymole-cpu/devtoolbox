@@ -4,6 +4,7 @@ import { getToolByPath, getCategoryByToolPath } from '../lib/toolRegistry'
 import { useI18n } from './I18nProvider'
 import { useToolPreferences } from './ToolPreferencesProvider'
 import { AdSlot } from './AdSlot'
+import { RelatedTools } from './RelatedTools'
 import { ChevronRight, Home, Star } from 'lucide-react'
 
 interface ToolPageProps {
@@ -75,6 +76,9 @@ export function ToolPage({ title, description, children }: ToolPageProps) {
 
       {/* Content */}
       <div className="flex-1">{children}</div>
+
+      {/* 相关工具 */}
+      {tool && <RelatedTools tool={tool} />}
 
       {/* 广告位：工具页底部，工具内容下方（A-ADS） */}
       <AdSlot slot="tool-bottom" />
