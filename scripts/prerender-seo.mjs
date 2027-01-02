@@ -18,7 +18,7 @@
 // Assertions (exit 1 on failure, so `npm run build` fails and nothing
 // half-broken gets deployed): tool count matches sitemap tool URLs, titles
 // are unique, sampled pages contain their own title and body text.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
@@ -69,6 +69,8 @@ const byId = new Map(unique.map(t => [t.id, t]))
 if (!unique.length) { console.error('prerender: no tools parsed — registry format changed?'); process.exit(1) }
 console.log(`prerender: ${unique.length} tools, ${unique.filter(t => t.en).length} with English metadata, ${Object.keys(guides).length} with rich guides`)
 
+const OG_IMAGE_URL = 'https://zapbits.xyz/tools/og-image.png'
+const OG_IMAGE_MAX_BYTES = 300 * 1024
 const urlOf = t => `https://zapbits.xyz/tools${t.path}/`
 const titleOf = t => {
   const enName = t.en && t.en.name && t.en.name !== t.name ? ` (${t.en.name})` : ''
@@ -175,6 +177,11 @@ function page(t) {
     .replace(/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(title)}" />`)
     .replace(/<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${esc(desc)}" />`)
     .replace(/<meta property="og:url" content="[^"]*" \/>/, `<meta property="og:url" content="${url}" />`)
+    .replace(/<meta property="og:image" content="[^"]*" \/>/, `<meta property="og:image" content="${OG_IMAGE_URL}" />`)
+    .replace(/<meta property="og:image:alt" content="[^"]*" \/>/, `<meta property="og:image:alt" content="${esc(title)}" />`)
+    .replace(/<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${esc(title)}" />`)
+    .replace(/<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${esc(desc)}" />`)
+    .replace(/<meta name="twitter:image" content="[^"]*" \/>/, `<meta name="twitter:image" content="${OG_IMAGE_URL}" />`)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${jsonLd}</script>`)
     .replace('</head>', `    <meta name="keywords" content="${esc([t.name, ...(t.en ? [t.en.name] : []), ...t.keywords].join(','))}" />\n    <link rel="canonical" href="${url}" />\n  </head>`)
     .replace('<div id="root"></div>', `<div id="root">${toolBody(t)}</div>`)
@@ -217,6 +224,24 @@ const titles = unique.map(titleOf)
 if (new Set(titles).size !== titles.length) {
   const dup = titles.filter((x, i) => titles.indexOf(x) !== i)
   console.warn(`prerender: warning, ${dup.length} duplicate titles: ${[...new Set(dup)].slice(0, 5).join(' | ')}`)
+}
+const ogImagePath = join(root, 'dist/og-image.png')
+if (!existsSync(ogImagePath)) fail('dist/og-image.png is missing')
+const ogImageSize = statSync(ogImagePath).size
+if (ogImageSize === 0 || ogImageSize > OG_IMAGE_MAX_BYTES)
+  fail(`dist/og-image.png size ${ogImageSize} bytes exceeds limit (${OG_IMAGE_MAX_BYTES} bytes)`)
+
+const checkShareMeta = (html, label) => {
+  if (!html.includes(`<meta property="og:image" content="${OG_IMAGE_URL}" />`)) fail(`${label} missing og:image`)
+  if (!html.includes('<meta property="og:image:width" content="1200" />')) fail(`${label} missing og:image:width`)
+  if (!html.includes('<meta property="og:image:height" content="630" />')) fail(`${label} missing og:image:height`)
+  if (!html.includes('<meta name="twitter:card" content="summary_large_image" />')) fail(`${label} missing twitter:card`)
+  if (!html.includes(`<meta name="twitter:image" content="${OG_IMAGE_URL}" />`)) fail(`${label} missing twitter:image`)
+}
+checkShareMeta(readFileSync(join(root, 'dist/index.html'), 'utf8'), 'homepage dist/index.html')
+for (const t of unique) {
+  const html = readFileSync(join(root, 'dist', t.path, 'index.html'), 'utf8')
+  checkShareMeta(html, t.path)
 }
 for (const t of [unique[0], unique[Math.floor(unique.length / 2)], unique[unique.length - 1]]) {
   const html = readFileSync(join(root, 'dist', t.path, 'index.html'), 'utf8')

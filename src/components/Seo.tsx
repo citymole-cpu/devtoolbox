@@ -8,6 +8,9 @@ import { getToolByPath } from '../lib/toolRegistry'
 // 首页用静态文案（index.html 里另有 WebApplication 结构化数据）。
 const SITE_URL = 'https://zapbits.xyz/tools'
 const SITE_NAME = 'DevToolBox'
+const OG_IMAGE_URL = `${SITE_URL}/og-image.png`
+const OG_IMAGE_WIDTH = '1200'
+const OG_IMAGE_HEIGHT = '630'
 
 const HOME_TITLE: Record<string, string> = {
   'zh-CN': 'DevToolBox - 免费在线开发者工具箱 | 488个工具',
@@ -123,6 +126,15 @@ export function Seo() {
     setOg('og:description', description)
     setOg('og:url', canonical)
     setOg('og:type', 'website')
+    setOg('og:image', OG_IMAGE_URL)
+    setOg('og:image:width', OG_IMAGE_WIDTH)
+    setOg('og:image:height', OG_IMAGE_HEIGHT)
+    setOg('og:image:type', 'image/png')
+    setOg('og:image:alt', title)
+    setMeta('twitter:card', 'summary_large_image')
+    setMeta('twitter:title', title)
+    setMeta('twitter:description', description)
+    setMeta('twitter:image', OG_IMAGE_URL)
     setCanonical(canonical)
 
     // 路由切换回到顶部（内容区是独立滚动容器）
